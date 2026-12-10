@@ -1,0 +1,15 @@
+{
+  "name": "가나다 글자 잡기",
+  "short_name": "글자잡기",
+  "description": "소리로 들려주는 낱말을 듣고 떠다니는 글자 방울을 손으로 톡! 한글·숫자·영어를 몸으로 배우는 가족 게임",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#4d96ff",
+  "theme_color": "#4d96ff",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
