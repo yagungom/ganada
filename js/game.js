@@ -651,10 +651,19 @@ export class Engine {
         drawPic(c, pic.e, ox, oy, cell * 0.86, efont);
       }
     } else if (pic.type === 'add') {
-      c.font = font(h * 0.34); c.fillStyle = INK;
-      c.fillText(`${pic.a} + ${pic.b} = ?`, x + w / 2, y + h * 0.3);
+      const n = pic.a + pic.b, two = n > 5;
+      c.font = font(h * (two ? 0.26 : 0.34)); c.fillStyle = INK;
+      c.fillText(`${pic.a} + ${pic.b} = ?`, x + w / 2, y + h * (two ? 0.2 : 0.3));
+      if (two) { // 많으면 두 줄: 윗줄 a개, 아랫줄 + b개
+        const cell = Math.min((w - 30) / (Math.max(pic.a, pic.b + 1)), h * 0.3);
+        for (let i = 0; i < pic.a; i++) drawPic(c, pic.e, x + w / 2 - (pic.a * cell) / 2 + cell * (i + 0.5), y + h * 0.52, cell * 0.88, efont);
+        const ox = x + w / 2 - ((pic.b + 1) * cell) / 2 + cell / 2;
+        c.font = font(cell * 0.8); c.fillStyle = '#e8505a'; c.textAlign = 'center'; c.fillText('+', ox, y + h * 0.81);
+        for (let i = 0; i < pic.b; i++) drawPic(c, pic.e, ox + cell * (i + 1), y + h * 0.81, cell * 0.88, efont);
+        c.restore(); return;
+      }
       // 아래: 그림으로 세어 보기
-      const n = pic.a + pic.b, cell = Math.min((w - 40) / (n + 1), h * 0.3);
+      const cell = Math.min((w - 40) / (n + 1), h * 0.3);
       let ox = x + w / 2 - ((n + 1) * cell) / 2 + cell / 2;
       for (let i = 0; i < pic.a; i++, ox += cell) drawPic(c, pic.e, ox, y + h * 0.72, cell * 0.88, efont);
       c.font = font(cell * 0.8); c.fillStyle = '#e8505a'; c.textAlign = 'center'; c.fillText('+', ox, y + h * 0.72); ox += cell;
