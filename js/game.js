@@ -6,6 +6,7 @@
 import { SCREEN, RULES, MODES, SUBJECTS, PERSON_VIEW, MAX_PLAYERS } from './config.js';
 import { makeRound, randomPraise } from './words.js';
 import { bodiesFrom, segDist2 } from './players.js';
+import { ART, loadArt, drawPic } from './art.js';
 
 const clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
 const rnd = (a, b) => a + Math.random() * (b - a);
@@ -42,6 +43,7 @@ export class Engine {
     this.zone = null;
     this.debug = false; this.t = 0; this.shake = 0;
     this.bgCache = null;
+    loadArt(() => { this.bgCache = null; });
     this._bindTouch();
     this._last = performance.now();
     this._tick = this._tick.bind(this);
@@ -510,10 +512,15 @@ export class Engine {
 
   _drawBg() {
     const W = this.W, H = this.H;
-    const key = `${W}x${H}`;
+    const key = `${W}x${H}:${ART.bg ? 1 : 0}`;
     if (!this.bgCache || this.bgCache.key !== key) {
       const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
       const c = cv.getContext('2d');
+      if (ART.bg) { // Codex 배경 그림: 화면을 꽉 채우게
+        const img = ART.bg, s = Math.max(W / img.naturalWidth, H / img.naturalHeight);
+        c.drawImage(img, (W - img.naturalWidth * s) / 2, (H - img.naturalHeight * s) / 2, img.naturalWidth * s, img.naturalHeight * s);
+        this.bgCache = { key, cv }; this.c.drawImage(cv, 0, 0); return;
+      }
       const g = c.createLinearGradient(0, 0, 0, H);
       g.addColorStop(0, '#8fd3ff'); g.addColorStop(0.6, '#c9ecff'); g.addColorStop(1, '#fff3d6');
       c.fillStyle = g; c.fillRect(0, 0, W, H);
@@ -634,27 +641,24 @@ export class Engine {
     const c = this.c;
     c.save(); c.textAlign = 'center'; c.textBaseline = 'middle';
     if (pic.type === 'emoji') {
-      c.font = efont(h * 0.68); c.fillText(pic.e, x + w / 2, y + h / 2 + h * 0.04);
+      drawPic(c, pic.e, x + w / 2, y + h / 2, h * 0.74, efont);
     } else if (pic.type === 'count') {
       const n = pic.n, cols = n <= 3 ? n : n <= 4 ? 2 : n <= 6 ? 3 : n <= 9 ? 3 : 4, rows = Math.ceil(n / cols);
       const cell = Math.min((w - 16) / cols, (h - 16) / rows);
-      c.font = efont(cell * 0.8);
       for (let i = 0; i < n; i++) {
         const r = Math.floor(i / cols), col = i % cols, inRow = Math.min(cols, n - r * cols);
         const ox = x + w / 2 - (inRow * cell) / 2 + col * cell + cell / 2, oy = y + h / 2 - (rows * cell) / 2 + r * cell + cell / 2;
-        c.fillText(pic.e, ox, oy + cell * 0.04);
+        drawPic(c, pic.e, ox, oy, cell * 0.86, efont);
       }
     } else if (pic.type === 'add') {
       c.font = font(h * 0.34); c.fillStyle = INK;
       c.fillText(`${pic.a} + ${pic.b} = ?`, x + w / 2, y + h * 0.3);
       // 아래: 그림으로 세어 보기
       const n = pic.a + pic.b, cell = Math.min((w - 40) / (n + 1), h * 0.3);
-      c.font = efont(cell * 0.82);
       let ox = x + w / 2 - ((n + 1) * cell) / 2 + cell / 2;
-      for (let i = 0; i < pic.a; i++, ox += cell) c.fillText(pic.e, ox, y + h * 0.72);
-      c.font = font(cell * 0.8); c.fillStyle = '#e8505a'; c.fillText('+', ox, y + h * 0.72); ox += cell;
-      c.font = efont(cell * 0.82);
-      for (let i = 0; i < pic.b; i++, ox += cell) c.fillText(pic.e, ox, y + h * 0.72);
+      for (let i = 0; i < pic.a; i++, ox += cell) drawPic(c, pic.e, ox, y + h * 0.72, cell * 0.88, efont);
+      c.font = font(cell * 0.8); c.fillStyle = '#e8505a'; c.textAlign = 'center'; c.fillText('+', ox, y + h * 0.72); ox += cell;
+      for (let i = 0; i < pic.b; i++, ox += cell) drawPic(c, pic.e, ox, y + h * 0.72, cell * 0.88, efont);
     } else if (pic.type === 'order') {
       c.font = efont(h * 0.3); c.fillText('🐾', x + w / 2, y + h * 0.26);
       c.font = font(h * 0.3); c.fillStyle = INK; c.fillText(`${pic.a}→${pic.b}`, x + w / 2, y + h * 0.66);
