@@ -193,3 +193,22 @@ export function makeRound(subject, modeKey) {
 // 칭찬 (다 맞혔을 때)
 export const PRAISE = ['참 잘했어요!', '최고예요!', '멋져요!', '딩동댕!', '와, 대단해요!', '맞았어요!'];
 export const randomPraise = () => pick(PRAISE);
+
+// ───────── 녹음 목소리 목록 ─────────
+//  게임이 읽어 줄 수 있는 모든 문장 (tools/voice-lines.mjs 가 이걸로 대사표를 만들어요)
+//  문제 문장을 고치거나 낱말을 더하면 대사표를 다시 만들고 목소리도 새로 만들어야 해요 (안 만들면 그 문장만 기기 음성)
+export function voiceLines() {
+  const out = [];
+  const add = (group, lines) => { for (const ln of [].concat(lines)) out.push({ group, lang: ln.lang, text: ln.text }); };
+  for (const [g, list] of Object.entries(HANGUL)) {
+    for (const w of list) { const q = hangulQ(w); add(`한글 ${g}`, [...q.ask, ...q.done, ...q.slots.map(q.say)]); }
+  }
+  for (let v = 1; v <= 10; v++) { const q = findQ(v, 10); add('숫자 찾기', [...q.ask, ...q.done, numSay(String(v))]); }
+  for (let len = 3; len <= 5; len++) for (let a = 1; a + len - 1 <= 10; a++) { const q = orderQ(a, len); add('숫자 차례로', [...q.ask, ...q.done]); }
+  for (let s = 2; s <= 10; s++) for (let a = 1; a < s; a++) { const q = addQ(a, s - a); add('숫자 더하기', [...q.ask, ...q.done]); }
+  for (const L of Object.keys(LETTER_WORD)) { const q = letterQ(L); add('영어 알파벳', [...q.ask, ...q.done]); }
+  for (const L of ABC) add('영어 글자', letterSay(L));
+  for (const w of EN_WORDS) { const q = enWordQ(w); add('영어 낱말', [...q.ask, ...q.done]); }
+  for (const p of PRAISE) add('칭찬', { text: p, lang: 'ko' });
+  return out;
+}

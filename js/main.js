@@ -323,8 +323,9 @@ $('#btn-settings').addEventListener('click', () => {
   $('#set-mirror').checked = settings.mirror; $('#set-sfx').checked = settings.sfx; $('#set-voice').checked = settings.voice;
   $('#set-debug').checked = settings.debug; qSel.value = settings.quality;
   $('#set-online').textContent = online.enabled ? '켜짐 ✅' : '꺼짐 (config.js 설정 필요)';
-  $('#set-voices').textContent = !speaker.supported ? '이 브라우저는 읽어 주기를 못 해요'
-    : `한국어 ${speaker.hasVoice('ko') ? '✅' : '❌'} · 영어 ${speaker.hasVoice('en') ? '✅' : '❌'}`;
+  $('#set-voices').textContent = speaker.recorded ? `${speaker.credit} (없는 문장은 기기 음성)`
+    : !speaker.supported ? '이 브라우저는 읽어 주기를 못 해요'
+    : `기기 음성 · 한국어 ${speaker.hasVoice('ko') ? '✅' : '❌'} · 영어 ${speaker.hasVoice('en') ? '✅' : '❌'}`;
   $('#btn-clear-local').textContent = '지우기'; clearArmed = false;
   show('settings');
 });

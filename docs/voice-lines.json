@@ -1,0 +1,3960 @@
+{
+ "repo": "ganada",
+ "title": "가나다 글자 잡기",
+ "count": 494,
+ "chars": 3472,
+ "lines": [
+  {
+   "id": "ko-ef2b37b7",
+   "file": "assets/voice/ko-ef2b37b7.mp3",
+   "lang": "ko",
+   "text": "코를 찾아요",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-9342c037",
+   "file": "assets/voice/ko-9342c037.mp3",
+   "lang": "ko",
+   "text": "코",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-56f2a843",
+   "file": "assets/voice/ko-56f2a843.mp3",
+   "lang": "ko",
+   "text": "배를 찾아요",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-6e93ca8b",
+   "file": "assets/voice/ko-6e93ca8b.mp3",
+   "lang": "ko",
+   "text": "배",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-baa5ed3f",
+   "file": "assets/voice/ko-baa5ed3f.mp3",
+   "lang": "ko",
+   "text": "소를 찾아요",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-db33738f",
+   "file": "assets/voice/ko-db33738f.mp3",
+   "lang": "ko",
+   "text": "소",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-dfe4630b",
+   "file": "assets/voice/ko-dfe4630b.mp3",
+   "lang": "ko",
+   "text": "새를 찾아요",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-17323f03",
+   "file": "assets/voice/ko-17323f03.mp3",
+   "lang": "ko",
+   "text": "새",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-cb88aa27",
+   "file": "assets/voice/ko-cb88aa27.mp3",
+   "lang": "ko",
+   "text": "비를 찾아요",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-a290f667",
+   "file": "assets/voice/ko-a290f667.mp3",
+   "lang": "ko",
+   "text": "비",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-e3bb362b",
+   "file": "assets/voice/ko-e3bb362b.mp3",
+   "lang": "ko",
+   "text": "차를 찾아요",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-77442723",
+   "file": "assets/voice/ko-77442723.mp3",
+   "lang": "ko",
+   "text": "차",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-2dc89c17",
+   "file": "assets/voice/ko-2dc89c17.mp3",
+   "lang": "ko",
+   "text": "해를 찾아요",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-b3205097",
+   "file": "assets/voice/ko-b3205097.mp3",
+   "lang": "ko",
+   "text": "해",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-c2dd343f",
+   "file": "assets/voice/ko-c2dd343f.mp3",
+   "lang": "ko",
+   "text": "게를 찾아요",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-daada48f",
+   "file": "assets/voice/ko-daada48f.mp3",
+   "lang": "ko",
+   "text": "게",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-a3b7f58f",
+   "file": "assets/voice/ko-a3b7f58f.mp3",
+   "lang": "ko",
+   "text": "개를 찾아요",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-4aacc1df",
+   "file": "assets/voice/ko-4aacc1df.mp3",
+   "lang": "ko",
+   "text": "개",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-398ba653",
+   "file": "assets/voice/ko-398ba653.mp3",
+   "lang": "ko",
+   "text": "귀를 찾아요",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-1eafa29b",
+   "file": "assets/voice/ko-1eafa29b.mp3",
+   "lang": "ko",
+   "text": "귀",
+   "group": "한글 one",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-59d00069",
+   "file": "assets/voice/ko-59d00069.mp3",
+   "lang": "ko",
+   "text": "사과를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-83e137e9",
+   "file": "assets/voice/ko-83e137e9.mp3",
+   "lang": "ko",
+   "text": "사과",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-fb3212ef",
+   "file": "assets/voice/ko-fb3212ef.mp3",
+   "lang": "ko",
+   "text": "사",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-2aae227f",
+   "file": "assets/voice/ko-2aae227f.mp3",
+   "lang": "ko",
+   "text": "과",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-0202183d",
+   "file": "assets/voice/ko-0202183d.mp3",
+   "lang": "ko",
+   "text": "나비를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-d55965f5",
+   "file": "assets/voice/ko-d55965f5.mp3",
+   "lang": "ko",
+   "text": "나비",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-c6817113",
+   "file": "assets/voice/ko-c6817113.mp3",
+   "lang": "ko",
+   "text": "나",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-00b92381",
+   "file": "assets/voice/ko-00b92381.mp3",
+   "lang": "ko",
+   "text": "우유를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-bcd176b1",
+   "file": "assets/voice/ko-bcd176b1.mp3",
+   "lang": "ko",
+   "text": "우유",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-ef35260b",
+   "file": "assets/voice/ko-ef35260b.mp3",
+   "lang": "ko",
+   "text": "우",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-7f3608bb",
+   "file": "assets/voice/ko-7f3608bb.mp3",
+   "lang": "ko",
+   "text": "유",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-652a6ad9",
+   "file": "assets/voice/ko-652a6ad9.mp3",
+   "lang": "ko",
+   "text": "기차를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-d731c899",
+   "file": "assets/voice/ko-d731c899.mp3",
+   "lang": "ko",
+   "text": "기차",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-6ea9d48b",
+   "file": "assets/voice/ko-6ea9d48b.mp3",
+   "lang": "ko",
+   "text": "기",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-490e35c1",
+   "file": "assets/voice/ko-490e35c1.mp3",
+   "lang": "ko",
+   "text": "포도를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-7040ad71",
+   "file": "assets/voice/ko-7040ad71.mp3",
+   "lang": "ko",
+   "text": "포도",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-3b17b4af",
+   "file": "assets/voice/ko-3b17b4af.mp3",
+   "lang": "ko",
+   "text": "포",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-22806ee7",
+   "file": "assets/voice/ko-22806ee7.mp3",
+   "lang": "ko",
+   "text": "도",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-5610c309",
+   "file": "assets/voice/ko-5610c309.mp3",
+   "lang": "ko",
+   "text": "오이를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-ff031609",
+   "file": "assets/voice/ko-ff031609.mp3",
+   "lang": "ko",
+   "text": "오이",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-83347c07",
+   "file": "assets/voice/ko-83347c07.mp3",
+   "lang": "ko",
+   "text": "오",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-b3365a97",
+   "file": "assets/voice/ko-b3365a97.mp3",
+   "lang": "ko",
+   "text": "이",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-da6e6251",
+   "file": "assets/voice/ko-da6e6251.mp3",
+   "lang": "ko",
+   "text": "하마를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-53792a01",
+   "file": "assets/voice/ko-53792a01.mp3",
+   "lang": "ko",
+   "text": "하마",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-87200b53",
+   "file": "assets/voice/ko-87200b53.mp3",
+   "lang": "ko",
+   "text": "하",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-16901a03",
+   "file": "assets/voice/ko-16901a03.mp3",
+   "lang": "ko",
+   "text": "마",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-70e90ee5",
+   "file": "assets/voice/ko-70e90ee5.mp3",
+   "lang": "ko",
+   "text": "사자를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-f00616ed",
+   "file": "assets/voice/ko-f00616ed.mp3",
+   "lang": "ko",
+   "text": "사자",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-cf3686ab",
+   "file": "assets/voice/ko-cf3686ab.mp3",
+   "lang": "ko",
+   "text": "자",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-4920e045",
+   "file": "assets/voice/ko-4920e045.mp3",
+   "lang": "ko",
+   "text": "여우를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-5c30e0cd",
+   "file": "assets/voice/ko-5c30e0cd.mp3",
+   "lang": "ko",
+   "text": "여우",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-3b3a56af",
+   "file": "assets/voice/ko-3b3a56af.mp3",
+   "lang": "ko",
+   "text": "여",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-af55ae49",
+   "file": "assets/voice/ko-af55ae49.mp3",
+   "lang": "ko",
+   "text": "거미를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-aebf05c9",
+   "file": "assets/voice/ko-aebf05c9.mp3",
+   "lang": "ko",
+   "text": "거미",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-aead5f4b",
+   "file": "assets/voice/ko-aead5f4b.mp3",
+   "lang": "ko",
+   "text": "거",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-268d0d33",
+   "file": "assets/voice/ko-268d0d33.mp3",
+   "lang": "ko",
+   "text": "미",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-423c15c9",
+   "file": "assets/voice/ko-423c15c9.mp3",
+   "lang": "ko",
+   "text": "모자를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-51401b49",
+   "file": "assets/voice/ko-51401b49.mp3",
+   "lang": "ko",
+   "text": "모자",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-f68b2ea3",
+   "file": "assets/voice/ko-f68b2ea3.mp3",
+   "lang": "ko",
+   "text": "모",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-d31e5cdd",
+   "file": "assets/voice/ko-d31e5cdd.mp3",
+   "lang": "ko",
+   "text": "바지를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-b4f31515",
+   "file": "assets/voice/ko-b4f31515.mp3",
+   "lang": "ko",
+   "text": "바지",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-52939e77",
+   "file": "assets/voice/ko-52939e77.mp3",
+   "lang": "ko",
+   "text": "바",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-1f40769b",
+   "file": "assets/voice/ko-1f40769b.mp3",
+   "lang": "ko",
+   "text": "지",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-a8e76351",
+   "file": "assets/voice/ko-a8e76351.mp3",
+   "lang": "ko",
+   "text": "치마를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-87548d01",
+   "file": "assets/voice/ko-87548d01.mp3",
+   "lang": "ko",
+   "text": "치마",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-87411a53",
+   "file": "assets/voice/ko-87411a53.mp3",
+   "lang": "ko",
+   "text": "치",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-3bb63591",
+   "file": "assets/voice/ko-3bb63591.mp3",
+   "lang": "ko",
+   "text": "시계를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-7709f6c1",
+   "file": "assets/voice/ko-7709f6c1.mp3",
+   "lang": "ko",
+   "text": "시계",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-0b2f061f",
+   "file": "assets/voice/ko-0b2f061f.mp3",
+   "lang": "ko",
+   "text": "시",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-22ae15e7",
+   "file": "assets/voice/ko-22ae15e7.mp3",
+   "lang": "ko",
+   "text": "계",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-85e7a775",
+   "file": "assets/voice/ko-85e7a775.mp3",
+   "lang": "ko",
+   "text": "피자를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-50f3db7d",
+   "file": "assets/voice/ko-50f3db7d.mp3",
+   "lang": "ko",
+   "text": "피자",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-6b1fdf3f",
+   "file": "assets/voice/ko-6b1fdf3f.mp3",
+   "lang": "ko",
+   "text": "피",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-0a11a179",
+   "file": "assets/voice/ko-0a11a179.mp3",
+   "lang": "ko",
+   "text": "버스를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-32664739",
+   "file": "assets/voice/ko-32664739.mp3",
+   "lang": "ko",
+   "text": "버스",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-e2948127",
+   "file": "assets/voice/ko-e2948127.mp3",
+   "lang": "ko",
+   "text": "버",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-032ef987",
+   "file": "assets/voice/ko-032ef987.mp3",
+   "lang": "ko",
+   "text": "스",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-86b69585",
+   "file": "assets/voice/ko-86b69585.mp3",
+   "lang": "ko",
+   "text": "쿠키를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-f5a8cf8d",
+   "file": "assets/voice/ko-f5a8cf8d.mp3",
+   "lang": "ko",
+   "text": "쿠키",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-3f43cefb",
+   "file": "assets/voice/ko-3f43cefb.mp3",
+   "lang": "ko",
+   "text": "쿠",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-0318ef87",
+   "file": "assets/voice/ko-0318ef87.mp3",
+   "lang": "ko",
+   "text": "키",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-6fc4f38d",
+   "file": "assets/voice/ko-6fc4f38d.mp3",
+   "lang": "ko",
+   "text": "토끼를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-de2f93c5",
+   "file": "assets/voice/ko-de2f93c5.mp3",
+   "lang": "ko",
+   "text": "토끼",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-ff1a7c3b",
+   "file": "assets/voice/ko-ff1a7c3b.mp3",
+   "lang": "ko",
+   "text": "토",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-aa8144ff",
+   "file": "assets/voice/ko-aa8144ff.mp3",
+   "lang": "ko",
+   "text": "끼",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-4ac9c501",
+   "file": "assets/voice/ko-4ac9c501.mp3",
+   "lang": "ko",
+   "text": "오리를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-37132c31",
+   "file": "assets/voice/ko-37132c31.mp3",
+   "lang": "ko",
+   "text": "오리",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-fa8fedef",
+   "file": "assets/voice/ko-fa8fedef.mp3",
+   "lang": "ko",
+   "text": "리",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-f93aac99",
+   "file": "assets/voice/ko-f93aac99.mp3",
+   "lang": "ko",
+   "text": "고래를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-106dddd9",
+   "file": "assets/voice/ko-106dddd9.mp3",
+   "lang": "ko",
+   "text": "고래",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-3eae41fb",
+   "file": "assets/voice/ko-3eae41fb.mp3",
+   "lang": "ko",
+   "text": "고",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-c6862a13",
+   "file": "assets/voice/ko-c6862a13.mp3",
+   "lang": "ko",
+   "text": "래",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-c4e42e3d",
+   "file": "assets/voice/ko-c4e42e3d.mp3",
+   "lang": "ko",
+   "text": "아기를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-4af7f3f5",
+   "file": "assets/voice/ko-4af7f3f5.mp3",
+   "lang": "ko",
+   "text": "아기",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-a3396767",
+   "file": "assets/voice/ko-a3396767.mp3",
+   "lang": "ko",
+   "text": "아",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-d00b0451",
+   "file": "assets/voice/ko-d00b0451.mp3",
+   "lang": "ko",
+   "text": "가지를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-a403ec01",
+   "file": "assets/voice/ko-a403ec01.mp3",
+   "lang": "ko",
+   "text": "가지",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-5eace15b",
+   "file": "assets/voice/ko-5eace15b.mp3",
+   "lang": "ko",
+   "text": "가",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-c73e23e1",
+   "file": "assets/voice/ko-c73e23e1.mp3",
+   "lang": "ko",
+   "text": "기타를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-7f11c211",
+   "file": "assets/voice/ko-7f11c211.mp3",
+   "lang": "ko",
+   "text": "기타",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-1f191b9b",
+   "file": "assets/voice/ko-1f191b9b.mp3",
+   "lang": "ko",
+   "text": "타",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-04de52e5",
+   "file": "assets/voice/ko-04de52e5.mp3",
+   "lang": "ko",
+   "text": "구두를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-61946aed",
+   "file": "assets/voice/ko-61946aed.mp3",
+   "lang": "ko",
+   "text": "구두",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-baaf052f",
+   "file": "assets/voice/ko-baaf052f.mp3",
+   "lang": "ko",
+   "text": "구",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-8e8764eb",
+   "file": "assets/voice/ko-8e8764eb.mp3",
+   "lang": "ko",
+   "text": "두",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-dccde699",
+   "file": "assets/voice/ko-dccde699.mp3",
+   "lang": "ko",
+   "text": "비누를 찾아요",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-4c1ba7d9",
+   "file": "assets/voice/ko-4c1ba7d9.mp3",
+   "lang": "ko",
+   "text": "비누",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-627dada7",
+   "file": "assets/voice/ko-627dada7.mp3",
+   "lang": "ko",
+   "text": "누",
+   "group": "한글 two",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-01af88ef",
+   "file": "assets/voice/ko-01af88ef.mp3",
+   "lang": "ko",
+   "text": "바나나를 찾아요",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-41b819bf",
+   "file": "assets/voice/ko-41b819bf.mp3",
+   "lang": "ko",
+   "text": "바나나",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-7ad00243",
+   "file": "assets/voice/ko-7ad00243.mp3",
+   "lang": "ko",
+   "text": "토마토를 찾아요",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-a1b6e48b",
+   "file": "assets/voice/ko-a1b6e48b.mp3",
+   "lang": "ko",
+   "text": "토마토",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-fb639287",
+   "file": "assets/voice/ko-fb639287.mp3",
+   "lang": "ko",
+   "text": "고구마를 찾아요",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-1e359cc7",
+   "file": "assets/voice/ko-1e359cc7.mp3",
+   "lang": "ko",
+   "text": "고구마",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-21ae7bc7",
+   "file": "assets/voice/ko-21ae7bc7.mp3",
+   "lang": "ko",
+   "text": "코끼리를 찾아요",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-bdeb1687",
+   "file": "assets/voice/ko-bdeb1687.mp3",
+   "lang": "ko",
+   "text": "코끼리",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-1c07e4af",
+   "file": "assets/voice/ko-1c07e4af.mp3",
+   "lang": "ko",
+   "text": "개구리를 찾아요",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-d4bfcaff",
+   "file": "assets/voice/ko-d4bfcaff.mp3",
+   "lang": "ko",
+   "text": "개구리",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-cff7910b",
+   "file": "assets/voice/ko-cff7910b.mp3",
+   "lang": "ko",
+   "text": "너구리를 찾아요",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-33878503",
+   "file": "assets/voice/ko-33878503.mp3",
+   "lang": "ko",
+   "text": "너구리",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-568253c3",
+   "file": "assets/voice/ko-568253c3.mp3",
+   "lang": "ko",
+   "text": "너",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-610ce983",
+   "file": "assets/voice/ko-610ce983.mp3",
+   "lang": "ko",
+   "text": "도토리를 찾아요",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-2f5b644b",
+   "file": "assets/voice/ko-2f5b644b.mp3",
+   "lang": "ko",
+   "text": "도토리",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-73734e43",
+   "file": "assets/voice/ko-73734e43.mp3",
+   "lang": "ko",
+   "text": "무지개를 찾아요",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-22ebe08b",
+   "file": "assets/voice/ko-22ebe08b.mp3",
+   "lang": "ko",
+   "text": "무지개",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-728bf1d7",
+   "file": "assets/voice/ko-728bf1d7.mp3",
+   "lang": "ko",
+   "text": "무",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-7bc46953",
+   "file": "assets/voice/ko-7bc46953.mp3",
+   "lang": "ko",
+   "text": "피아노를 찾아요",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-70728f9b",
+   "file": "assets/voice/ko-70728f9b.mp3",
+   "lang": "ko",
+   "text": "피아노",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-a682d1b3",
+   "file": "assets/voice/ko-a682d1b3.mp3",
+   "lang": "ko",
+   "text": "노",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-b57a4d0f",
+   "file": "assets/voice/ko-b57a4d0f.mp3",
+   "lang": "ko",
+   "text": "카메라를 찾아요",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-35fe435f",
+   "file": "assets/voice/ko-35fe435f.mp3",
+   "lang": "ko",
+   "text": "카메라",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-b3415f97",
+   "file": "assets/voice/ko-b3415f97.mp3",
+   "lang": "ko",
+   "text": "카",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-928a9137",
+   "file": "assets/voice/ko-928a9137.mp3",
+   "lang": "ko",
+   "text": "메",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-aa85fdff",
+   "file": "assets/voice/ko-aa85fdff.mp3",
+   "lang": "ko",
+   "text": "라",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-f44ce97f",
+   "file": "assets/voice/ko-f44ce97f.mp3",
+   "lang": "ko",
+   "text": "라디오를 찾아요",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-cc1bec4f",
+   "file": "assets/voice/ko-cc1bec4f.mp3",
+   "lang": "ko",
+   "text": "라디오",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-52889977",
+   "file": "assets/voice/ko-52889977.mp3",
+   "lang": "ko",
+   "text": "디",
+   "group": "한글 three",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-26e78ab0",
+   "file": "assets/voice/ko-26e78ab0.mp3",
+   "lang": "ko",
+   "text": "수박을 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-928369f2",
+   "file": "assets/voice/ko-928369f2.mp3",
+   "lang": "ko",
+   "text": "수박",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-472dd193",
+   "file": "assets/voice/ko-472dd193.mp3",
+   "lang": "ko",
+   "text": "수",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-51939ce4",
+   "file": "assets/voice/ko-51939ce4.mp3",
+   "lang": "ko",
+   "text": "박",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-3d38a964",
+   "file": "assets/voice/ko-3d38a964.mp3",
+   "lang": "ko",
+   "text": "사탕을 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-aae7c14e",
+   "file": "assets/voice/ko-aae7c14e.mp3",
+   "lang": "ko",
+   "text": "사탕",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-12190724",
+   "file": "assets/voice/ko-12190724.mp3",
+   "lang": "ko",
+   "text": "탕",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-302a2719",
+   "file": "assets/voice/ko-302a2719.mp3",
+   "lang": "ko",
+   "text": "우산을 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-4cda3861",
+   "file": "assets/voice/ko-4cda3861.mp3",
+   "lang": "ko",
+   "text": "우산",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-ef32000b",
+   "file": "assets/voice/ko-ef32000b.mp3",
+   "lang": "ko",
+   "text": "산",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-df4491ed",
+   "file": "assets/voice/ko-df4491ed.mp3",
+   "lang": "ko",
+   "text": "연필을 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-e83b031d",
+   "file": "assets/voice/ko-e83b031d.mp3",
+   "lang": "ko",
+   "text": "연필",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-2f3a43cb",
+   "file": "assets/voice/ko-2f3a43cb.mp3",
+   "lang": "ko",
+   "text": "연",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-a3203767",
+   "file": "assets/voice/ko-a3203767.mp3",
+   "lang": "ko",
+   "text": "필",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-d9038c39",
+   "file": "assets/voice/ko-d9038c39.mp3",
+   "lang": "ko",
+   "text": "사슴을 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-cbfdff41",
+   "file": "assets/voice/ko-cbfdff41.mp3",
+   "lang": "ko",
+   "text": "사슴",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-f32ee057",
+   "file": "assets/voice/ko-f32ee057.mp3",
+   "lang": "ko",
+   "text": "슴",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-87445efb",
+   "file": "assets/voice/ko-87445efb.mp3",
+   "lang": "ko",
+   "text": "곰을 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-2eae28cb",
+   "file": "assets/voice/ko-2eae28cb.mp3",
+   "lang": "ko",
+   "text": "곰",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-8ee6914a",
+   "file": "assets/voice/ko-8ee6914a.mp3",
+   "lang": "ko",
+   "text": "공을 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-31ae2d84",
+   "file": "assets/voice/ko-31ae2d84.mp3",
+   "lang": "ko",
+   "text": "공",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-7252af04",
+   "file": "assets/voice/ko-7252af04.mp3",
+   "lang": "ko",
+   "text": "꽃을 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-9fabb4ae",
+   "file": "assets/voice/ko-9fabb4ae.mp3",
+   "lang": "ko",
+   "text": "꽃",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-e343f78f",
+   "file": "assets/voice/ko-e343f78f.mp3",
+   "lang": "ko",
+   "text": "별을 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-2294e5e7",
+   "file": "assets/voice/ko-2294e5e7.mp3",
+   "lang": "ko",
+   "text": "별",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-c3e93517",
+   "file": "assets/voice/ko-c3e93517.mp3",
+   "lang": "ko",
+   "text": "달을 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-3a7f01af",
+   "file": "assets/voice/ko-3a7f01af.mp3",
+   "lang": "ko",
+   "text": "달",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-cb379c36",
+   "file": "assets/voice/ko-cb379c36.mp3",
+   "lang": "ko",
+   "text": "집을 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-0e405bd8",
+   "file": "assets/voice/ko-0e405bd8.mp3",
+   "lang": "ko",
+   "text": "집",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-badc9a7a",
+   "file": "assets/voice/ko-badc9a7a.mp3",
+   "lang": "ko",
+   "text": "책을 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-a2446ad4",
+   "file": "assets/voice/ko-a2446ad4.mp3",
+   "lang": "ko",
+   "text": "책",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-6a8797ca",
+   "file": "assets/voice/ko-6a8797ca.mp3",
+   "lang": "ko",
+   "text": "빵을 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-b1910e04",
+   "file": "assets/voice/ko-b1910e04.mp3",
+   "lang": "ko",
+   "text": "빵",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-0d2febb9",
+   "file": "assets/voice/ko-0d2febb9.mp3",
+   "lang": "ko",
+   "text": "딸기를 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-2b3bd4f9",
+   "file": "assets/voice/ko-2b3bd4f9.mp3",
+   "lang": "ko",
+   "text": "딸기",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-6688b8f3",
+   "file": "assets/voice/ko-6688b8f3.mp3",
+   "lang": "ko",
+   "text": "딸",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-7080f57a",
+   "file": "assets/voice/ko-7080f57a.mp3",
+   "lang": "ko",
+   "text": "당근을 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-61d3c7d4",
+   "file": "assets/voice/ko-61d3c7d4.mp3",
+   "lang": "ko",
+   "text": "당근",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-257ee0a0",
+   "file": "assets/voice/ko-257ee0a0.mp3",
+   "lang": "ko",
+   "text": "당",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-2aafb57f",
+   "file": "assets/voice/ko-2aafb57f.mp3",
+   "lang": "ko",
+   "text": "근",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-618fcb36",
+   "file": "assets/voice/ko-618fcb36.mp3",
+   "lang": "ko",
+   "text": "양말을 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-6bd890d8",
+   "file": "assets/voice/ko-6bd890d8.mp3",
+   "lang": "ko",
+   "text": "양말",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-ce39ab18",
+   "file": "assets/voice/ko-ce39ab18.mp3",
+   "lang": "ko",
+   "text": "양",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-0e900d6b",
+   "file": "assets/voice/ko-0e900d6b.mp3",
+   "lang": "ko",
+   "text": "말",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-2e638d1c",
+   "file": "assets/voice/ko-2e638d1c.mp3",
+   "lang": "ko",
+   "text": "거북이를 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-d229653e",
+   "file": "assets/voice/ko-d229653e.mp3",
+   "lang": "ko",
+   "text": "거북이",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-dd960c48",
+   "file": "assets/voice/ko-dd960c48.mp3",
+   "lang": "ko",
+   "text": "북",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-231d5424",
+   "file": "assets/voice/ko-231d5424.mp3",
+   "lang": "ko",
+   "text": "호랑이를 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-428d9db6",
+   "file": "assets/voice/ko-428d9db6.mp3",
+   "lang": "ko",
+   "text": "호랑이",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-671b1ff3",
+   "file": "assets/voice/ko-671b1ff3.mp3",
+   "lang": "ko",
+   "text": "호",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-cd863518",
+   "file": "assets/voice/ko-cd863518.mp3",
+   "lang": "ko",
+   "text": "랑",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-849c9d4e",
+   "file": "assets/voice/ko-849c9d4e.mp3",
+   "lang": "ko",
+   "text": "병아리를 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-e9277b28",
+   "file": "assets/voice/ko-e9277b28.mp3",
+   "lang": "ko",
+   "text": "병아리",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-0d94c4d8",
+   "file": "assets/voice/ko-0d94c4d8.mp3",
+   "lang": "ko",
+   "text": "병",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-eac77cfc",
+   "file": "assets/voice/ko-eac77cfc.mp3",
+   "lang": "ko",
+   "text": "고양이를 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-71ebfa9e",
+   "file": "assets/voice/ko-71ebfa9e.mp3",
+   "lang": "ko",
+   "text": "고양이",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-4e097db6",
+   "file": "assets/voice/ko-4e097db6.mp3",
+   "lang": "ko",
+   "text": "강아지를 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-90a16f60",
+   "file": "assets/voice/ko-90a16f60.mp3",
+   "lang": "ko",
+   "text": "강아지",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-51accce4",
+   "file": "assets/voice/ko-51accce4.mp3",
+   "lang": "ko",
+   "text": "강",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-826aa1a0",
+   "file": "assets/voice/ko-826aa1a0.mp3",
+   "lang": "ko",
+   "text": "자동차를 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-12d93dfa",
+   "file": "assets/voice/ko-12d93dfa.mp3",
+   "lang": "ko",
+   "text": "자동차",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-05804140",
+   "file": "assets/voice/ko-05804140.mp3",
+   "lang": "ko",
+   "text": "동",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-1600ea0c",
+   "file": "assets/voice/ko-1600ea0c.mp3",
+   "lang": "ko",
+   "text": "비행기를 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-e96ce56e",
+   "file": "assets/voice/ko-e96ce56e.mp3",
+   "lang": "ko",
+   "text": "비행기",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-d62087b0",
+   "file": "assets/voice/ko-d62087b0.mp3",
+   "lang": "ko",
+   "text": "행",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-26b01e03",
+   "file": "assets/voice/ko-26b01e03.mp3",
+   "lang": "ko",
+   "text": "햄버거를 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-3bab92cb",
+   "file": "assets/voice/ko-3bab92cb.mp3",
+   "lang": "ko",
+   "text": "햄버거",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-e3209c27",
+   "file": "assets/voice/ko-e3209c27.mp3",
+   "lang": "ko",
+   "text": "햄",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-e4aad15b",
+   "file": "assets/voice/ko-e4aad15b.mp3",
+   "lang": "ko",
+   "text": "다람쥐를 찾아요",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-eaddf8d3",
+   "file": "assets/voice/ko-eaddf8d3.mp3",
+   "lang": "ko",
+   "text": "다람쥐",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-427f0e47",
+   "file": "assets/voice/ko-427f0e47.mp3",
+   "lang": "ko",
+   "text": "다",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-da86498f",
+   "file": "assets/voice/ko-da86498f.mp3",
+   "lang": "ko",
+   "text": "람",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-8f3f93eb",
+   "file": "assets/voice/ko-8f3f93eb.mp3",
+   "lang": "ko",
+   "text": "쥐",
+   "group": "한글 batchim",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-30837261",
+   "file": "assets/voice/ko-30837261.mp3",
+   "lang": "ko",
+   "text": "하나를 찾아요",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-8387a091",
+   "file": "assets/voice/ko-8387a091.mp3",
+   "lang": "ko",
+   "text": "하나",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-934be2a3",
+   "file": "assets/voice/ko-934be2a3.mp3",
+   "lang": "ko",
+   "text": "둘을 찾아요",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-86875853",
+   "file": "assets/voice/ko-86875853.mp3",
+   "lang": "ko",
+   "text": "둘",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-0979c94c",
+   "file": "assets/voice/ko-0979c94c.mp3",
+   "lang": "ko",
+   "text": "셋을 찾아요",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-98330a16",
+   "file": "assets/voice/ko-98330a16.mp3",
+   "lang": "ko",
+   "text": "셋",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-d286fc88",
+   "file": "assets/voice/ko-d286fc88.mp3",
+   "lang": "ko",
+   "text": "넷을 찾아요",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-7382816a",
+   "file": "assets/voice/ko-7382816a.mp3",
+   "lang": "ko",
+   "text": "넷",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-d6b56456",
+   "file": "assets/voice/ko-d6b56456.mp3",
+   "lang": "ko",
+   "text": "다섯을 찾아요",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-173380b8",
+   "file": "assets/voice/ko-173380b8.mp3",
+   "lang": "ko",
+   "text": "다섯",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-1b74bede",
+   "file": "assets/voice/ko-1b74bede.mp3",
+   "lang": "ko",
+   "text": "여섯을 찾아요",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-bd3c7e80",
+   "file": "assets/voice/ko-bd3c7e80.mp3",
+   "lang": "ko",
+   "text": "여섯",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-9bb50568",
+   "file": "assets/voice/ko-9bb50568.mp3",
+   "lang": "ko",
+   "text": "일곱을 찾아요",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-9564490a",
+   "file": "assets/voice/ko-9564490a.mp3",
+   "lang": "ko",
+   "text": "일곱",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-0f78058e",
+   "file": "assets/voice/ko-0f78058e.mp3",
+   "lang": "ko",
+   "text": "여덟을 찾아요",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-2db7f8d0",
+   "file": "assets/voice/ko-2db7f8d0.mp3",
+   "lang": "ko",
+   "text": "여덟",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-1e0f6288",
+   "file": "assets/voice/ko-1e0f6288.mp3",
+   "lang": "ko",
+   "text": "아홉을 찾아요",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-21d1eb6a",
+   "file": "assets/voice/ko-21d1eb6a.mp3",
+   "lang": "ko",
+   "text": "아홉",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-eb2ee3df",
+   "file": "assets/voice/ko-eb2ee3df.mp3",
+   "lang": "ko",
+   "text": "열을 찾아요",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-333a4a17",
+   "file": "assets/voice/ko-333a4a17.mp3",
+   "lang": "ko",
+   "text": "열",
+   "group": "숫자 찾기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-4a85ea23",
+   "file": "assets/voice/ko-4a85ea23.mp3",
+   "lang": "ko",
+   "text": "하나부터 셋까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-e5f81e18",
+   "file": "assets/voice/ko-e5f81e18.mp3",
+   "lang": "ko",
+   "text": "하나, 둘, 셋",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-69dc111d",
+   "file": "assets/voice/ko-69dc111d.mp3",
+   "lang": "ko",
+   "text": "둘부터 넷까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-1698061d",
+   "file": "assets/voice/ko-1698061d.mp3",
+   "lang": "ko",
+   "text": "둘, 셋, 넷",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-1aa3e19c",
+   "file": "assets/voice/ko-1aa3e19c.mp3",
+   "lang": "ko",
+   "text": "셋부터 다섯까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-5c2d8f9e",
+   "file": "assets/voice/ko-5c2d8f9e.mp3",
+   "lang": "ko",
+   "text": "셋, 넷, 다섯",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-c90a7b20",
+   "file": "assets/voice/ko-c90a7b20.mp3",
+   "lang": "ko",
+   "text": "넷부터 여섯까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-826552e2",
+   "file": "assets/voice/ko-826552e2.mp3",
+   "lang": "ko",
+   "text": "넷, 다섯, 여섯",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-4420b29c",
+   "file": "assets/voice/ko-4420b29c.mp3",
+   "lang": "ko",
+   "text": "다섯부터 일곱까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-fff89532",
+   "file": "assets/voice/ko-fff89532.mp3",
+   "lang": "ko",
+   "text": "다섯, 여섯, 일곱",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-ba07188e",
+   "file": "assets/voice/ko-ba07188e.mp3",
+   "lang": "ko",
+   "text": "여섯부터 여덟까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-c77ace3a",
+   "file": "assets/voice/ko-c77ace3a.mp3",
+   "lang": "ko",
+   "text": "여섯, 일곱, 여덟",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-a5f76912",
+   "file": "assets/voice/ko-a5f76912.mp3",
+   "lang": "ko",
+   "text": "일곱부터 아홉까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-c7d8e690",
+   "file": "assets/voice/ko-c7d8e690.mp3",
+   "lang": "ko",
+   "text": "일곱, 여덟, 아홉",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-8b74032f",
+   "file": "assets/voice/ko-8b74032f.mp3",
+   "lang": "ko",
+   "text": "여덟부터 열까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-2ee39d59",
+   "file": "assets/voice/ko-2ee39d59.mp3",
+   "lang": "ko",
+   "text": "여덟, 아홉, 열",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-2ffa82f7",
+   "file": "assets/voice/ko-2ffa82f7.mp3",
+   "lang": "ko",
+   "text": "하나부터 넷까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-27b75239",
+   "file": "assets/voice/ko-27b75239.mp3",
+   "lang": "ko",
+   "text": "하나, 둘, 셋, 넷",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-57823733",
+   "file": "assets/voice/ko-57823733.mp3",
+   "lang": "ko",
+   "text": "둘부터 다섯까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-f67faf58",
+   "file": "assets/voice/ko-f67faf58.mp3",
+   "lang": "ko",
+   "text": "둘, 셋, 넷, 다섯",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-496bde44",
+   "file": "assets/voice/ko-496bde44.mp3",
+   "lang": "ko",
+   "text": "셋부터 여섯까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-d5c6bd7f",
+   "file": "assets/voice/ko-d5c6bd7f.mp3",
+   "lang": "ko",
+   "text": "셋, 넷, 다섯, 여섯",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-186c2322",
+   "file": "assets/voice/ko-186c2322.mp3",
+   "lang": "ko",
+   "text": "넷부터 일곱까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-b57710d5",
+   "file": "assets/voice/ko-b57710d5.mp3",
+   "lang": "ko",
+   "text": "넷, 다섯, 여섯, 일곱",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-00cb3f26",
+   "file": "assets/voice/ko-00cb3f26.mp3",
+   "lang": "ko",
+   "text": "다섯부터 여덟까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-43c29f7b",
+   "file": "assets/voice/ko-43c29f7b.mp3",
+   "lang": "ko",
+   "text": "다섯, 여섯, 일곱, 여덟",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-28355414",
+   "file": "assets/voice/ko-28355414.mp3",
+   "lang": "ko",
+   "text": "여섯부터 아홉까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-c9490d1d",
+   "file": "assets/voice/ko-c9490d1d.mp3",
+   "lang": "ko",
+   "text": "여섯, 일곱, 여덟, 아홉",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-0392d219",
+   "file": "assets/voice/ko-0392d219.mp3",
+   "lang": "ko",
+   "text": "일곱부터 열까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-d7af2858",
+   "file": "assets/voice/ko-d7af2858.mp3",
+   "lang": "ko",
+   "text": "일곱, 여덟, 아홉, 열",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-1285f261",
+   "file": "assets/voice/ko-1285f261.mp3",
+   "lang": "ko",
+   "text": "하나부터 다섯까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-6e47149c",
+   "file": "assets/voice/ko-6e47149c.mp3",
+   "lang": "ko",
+   "text": "하나, 둘, 셋, 넷, 다섯",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-875e8adb",
+   "file": "assets/voice/ko-875e8adb.mp3",
+   "lang": "ko",
+   "text": "둘부터 여섯까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-307bbaa5",
+   "file": "assets/voice/ko-307bbaa5.mp3",
+   "lang": "ko",
+   "text": "둘, 셋, 넷, 다섯, 여섯",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-7ed8c78e",
+   "file": "assets/voice/ko-7ed8c78e.mp3",
+   "lang": "ko",
+   "text": "셋부터 일곱까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-338cb6cc",
+   "file": "assets/voice/ko-338cb6cc.mp3",
+   "lang": "ko",
+   "text": "셋, 넷, 다섯, 여섯, 일곱",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-abac9f10",
+   "file": "assets/voice/ko-abac9f10.mp3",
+   "lang": "ko",
+   "text": "넷부터 여덟까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-80bb4d18",
+   "file": "assets/voice/ko-80bb4d18.mp3",
+   "lang": "ko",
+   "text": "넷, 다섯, 여섯, 일곱, 여덟",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-811f661c",
+   "file": "assets/voice/ko-811f661c.mp3",
+   "lang": "ko",
+   "text": "다섯부터 아홉까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-23dcf1c8",
+   "file": "assets/voice/ko-23dcf1c8.mp3",
+   "lang": "ko",
+   "text": "다섯, 여섯, 일곱, 여덟, 아홉",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-269124df",
+   "file": "assets/voice/ko-269124df.mp3",
+   "lang": "ko",
+   "text": "여섯부터 열까지 차례로 잡아요",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-97f94837",
+   "file": "assets/voice/ko-97f94837.mp3",
+   "lang": "ko",
+   "text": "여섯, 일곱, 여덟, 아홉, 열",
+   "group": "숫자 차례로",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-c4232122",
+   "file": "assets/voice/ko-c4232122.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 하나는?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-403c2689",
+   "file": "assets/voice/ko-403c2689.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 하나는 둘",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-3df81980",
+   "file": "assets/voice/ko-3df81980.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 둘은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-6142da72",
+   "file": "assets/voice/ko-6142da72.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 둘은 셋",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-a28f190c",
+   "file": "assets/voice/ko-a28f190c.mp3",
+   "lang": "ko",
+   "text": "둘 더하기 하나는?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-27a9c3be",
+   "file": "assets/voice/ko-27a9c3be.mp3",
+   "lang": "ko",
+   "text": "둘 더하기 하나는 셋",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-555962b1",
+   "file": "assets/voice/ko-555962b1.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 셋은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-724c44f1",
+   "file": "assets/voice/ko-724c44f1.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 셋은 넷",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-9b7fb02e",
+   "file": "assets/voice/ko-9b7fb02e.mp3",
+   "lang": "ko",
+   "text": "둘 더하기 둘은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-e24ed8f8",
+   "file": "assets/voice/ko-e24ed8f8.mp3",
+   "lang": "ko",
+   "text": "둘 더하기 둘은 넷",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-3ea08903",
+   "file": "assets/voice/ko-3ea08903.mp3",
+   "lang": "ko",
+   "text": "셋 더하기 하나는?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-5a3433c7",
+   "file": "assets/voice/ko-5a3433c7.mp3",
+   "lang": "ko",
+   "text": "셋 더하기 하나는 넷",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-8a548c55",
+   "file": "assets/voice/ko-8a548c55.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 넷은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-586bc421",
+   "file": "assets/voice/ko-586bc421.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 넷은 다섯",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-5c90f513",
+   "file": "assets/voice/ko-5c90f513.mp3",
+   "lang": "ko",
+   "text": "둘 더하기 셋은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-2b9ff54f",
+   "file": "assets/voice/ko-2b9ff54f.mp3",
+   "lang": "ko",
+   "text": "둘 더하기 셋은 다섯",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-5f4f433b",
+   "file": "assets/voice/ko-5f4f433b.mp3",
+   "lang": "ko",
+   "text": "셋 더하기 둘은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-982e6657",
+   "file": "assets/voice/ko-982e6657.mp3",
+   "lang": "ko",
+   "text": "셋 더하기 둘은 다섯",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-36386457",
+   "file": "assets/voice/ko-36386457.mp3",
+   "lang": "ko",
+   "text": "넷 더하기 하나는?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-6ffb023b",
+   "file": "assets/voice/ko-6ffb023b.mp3",
+   "lang": "ko",
+   "text": "넷 더하기 하나는 다섯",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-87975b73",
+   "file": "assets/voice/ko-87975b73.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 다섯은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-e6d4bd97",
+   "file": "assets/voice/ko-e6d4bd97.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 다섯은 여섯",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-fb225247",
+   "file": "assets/voice/ko-fb225247.mp3",
+   "lang": "ko",
+   "text": "둘 더하기 넷은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-a29ab823",
+   "file": "assets/voice/ko-a29ab823.mp3",
+   "lang": "ko",
+   "text": "둘 더하기 넷은 여섯",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-fc6756b6",
+   "file": "assets/voice/ko-fc6756b6.mp3",
+   "lang": "ko",
+   "text": "셋 더하기 셋은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-9874c84a",
+   "file": "assets/voice/ko-9874c84a.mp3",
+   "lang": "ko",
+   "text": "셋 더하기 셋은 여섯",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-d057b71f",
+   "file": "assets/voice/ko-d057b71f.mp3",
+   "lang": "ko",
+   "text": "넷 더하기 둘은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-7e40cdeb",
+   "file": "assets/voice/ko-7e40cdeb.mp3",
+   "lang": "ko",
+   "text": "넷 더하기 둘은 여섯",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-eab7520d",
+   "file": "assets/voice/ko-eab7520d.mp3",
+   "lang": "ko",
+   "text": "다섯 더하기 하나는?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-a89252f1",
+   "file": "assets/voice/ko-a89252f1.mp3",
+   "lang": "ko",
+   "text": "다섯 더하기 하나는 여섯",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-7f1acf6b",
+   "file": "assets/voice/ko-7f1acf6b.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 여섯은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-39720e11",
+   "file": "assets/voice/ko-39720e11.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 여섯은 일곱",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-744f7139",
+   "file": "assets/voice/ko-744f7139.mp3",
+   "lang": "ko",
+   "text": "둘 더하기 다섯은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-89119e6b",
+   "file": "assets/voice/ko-89119e6b.mp3",
+   "lang": "ko",
+   "text": "둘 더하기 다섯은 일곱",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-a1b1763a",
+   "file": "assets/voice/ko-a1b1763a.mp3",
+   "lang": "ko",
+   "text": "셋 더하기 넷은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-33b9fc24",
+   "file": "assets/voice/ko-33b9fc24.mp3",
+   "lang": "ko",
+   "text": "셋 더하기 넷은 일곱",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-c527603a",
+   "file": "assets/voice/ko-c527603a.mp3",
+   "lang": "ko",
+   "text": "넷 더하기 셋은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-f9141224",
+   "file": "assets/voice/ko-f9141224.mp3",
+   "lang": "ko",
+   "text": "넷 더하기 셋은 일곱",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-21d016e9",
+   "file": "assets/voice/ko-21d016e9.mp3",
+   "lang": "ko",
+   "text": "다섯 더하기 둘은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-1c63d03b",
+   "file": "assets/voice/ko-1c63d03b.mp3",
+   "lang": "ko",
+   "text": "다섯 더하기 둘은 일곱",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-9dd11125",
+   "file": "assets/voice/ko-9dd11125.mp3",
+   "lang": "ko",
+   "text": "여섯 더하기 하나는?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-a1835477",
+   "file": "assets/voice/ko-a1835477.mp3",
+   "lang": "ko",
+   "text": "여섯 더하기 하나는 일곱",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-b1504255",
+   "file": "assets/voice/ko-b1504255.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 일곱은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-a26c11d9",
+   "file": "assets/voice/ko-a26c11d9.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 일곱은 여덟",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-fa4420a1",
+   "file": "assets/voice/ko-fa4420a1.mp3",
+   "lang": "ko",
+   "text": "둘 더하기 여섯은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-1180f40d",
+   "file": "assets/voice/ko-1180f40d.mp3",
+   "lang": "ko",
+   "text": "둘 더하기 여섯은 여덟",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-06c8db52",
+   "file": "assets/voice/ko-06c8db52.mp3",
+   "lang": "ko",
+   "text": "셋 더하기 다섯은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-184d711e",
+   "file": "assets/voice/ko-184d711e.mp3",
+   "lang": "ko",
+   "text": "셋 더하기 다섯은 여덟",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-26c050b6",
+   "file": "assets/voice/ko-26c050b6.mp3",
+   "lang": "ko",
+   "text": "넷 더하기 넷은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-559bcb1a",
+   "file": "assets/voice/ko-559bcb1a.mp3",
+   "lang": "ko",
+   "text": "넷 더하기 넷은 여덟",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-488727d8",
+   "file": "assets/voice/ko-488727d8.mp3",
+   "lang": "ko",
+   "text": "다섯 더하기 셋은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-08e086cc",
+   "file": "assets/voice/ko-08e086cc.mp3",
+   "lang": "ko",
+   "text": "다섯 더하기 셋은 여덟",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-28512261",
+   "file": "assets/voice/ko-28512261.mp3",
+   "lang": "ko",
+   "text": "여섯 더하기 둘은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-2df224cd",
+   "file": "assets/voice/ko-2df224cd.mp3",
+   "lang": "ko",
+   "text": "여섯 더하기 둘은 여덟",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-63cd8cb7",
+   "file": "assets/voice/ko-63cd8cb7.mp3",
+   "lang": "ko",
+   "text": "일곱 더하기 하나는?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-d80f4f83",
+   "file": "assets/voice/ko-d80f4f83.mp3",
+   "lang": "ko",
+   "text": "일곱 더하기 하나는 여덟",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-b2af151b",
+   "file": "assets/voice/ko-b2af151b.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 여덟은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-34df15d1",
+   "file": "assets/voice/ko-34df15d1.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 여덟은 아홉",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-655e107f",
+   "file": "assets/voice/ko-655e107f.mp3",
+   "lang": "ko",
+   "text": "둘 더하기 일곱은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-10833d15",
+   "file": "assets/voice/ko-10833d15.mp3",
+   "lang": "ko",
+   "text": "둘 더하기 일곱은 아홉",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-c294a3aa",
+   "file": "assets/voice/ko-c294a3aa.mp3",
+   "lang": "ko",
+   "text": "셋 더하기 여섯은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-2fe86b44",
+   "file": "assets/voice/ko-2fe86b44.mp3",
+   "lang": "ko",
+   "text": "셋 더하기 여섯은 아홉",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-d620c69e",
+   "file": "assets/voice/ko-d620c69e.mp3",
+   "lang": "ko",
+   "text": "넷 더하기 다섯은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-6de4abe8",
+   "file": "assets/voice/ko-6de4abe8.mp3",
+   "lang": "ko",
+   "text": "넷 더하기 다섯은 아홉",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-387fd9ec",
+   "file": "assets/voice/ko-387fd9ec.mp3",
+   "lang": "ko",
+   "text": "다섯 더하기 넷은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-69892982",
+   "file": "assets/voice/ko-69892982.mp3",
+   "lang": "ko",
+   "text": "다섯 더하기 넷은 아홉",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-85c47350",
+   "file": "assets/voice/ko-85c47350.mp3",
+   "lang": "ko",
+   "text": "여섯 더하기 셋은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-48cc8736",
+   "file": "assets/voice/ko-48cc8736.mp3",
+   "lang": "ko",
+   "text": "여섯 더하기 셋은 아홉",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-98d386bf",
+   "file": "assets/voice/ko-98d386bf.mp3",
+   "lang": "ko",
+   "text": "일곱 더하기 둘은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-83c92655",
+   "file": "assets/voice/ko-83c92655.mp3",
+   "lang": "ko",
+   "text": "일곱 더하기 둘은 아홉",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-33186d75",
+   "file": "assets/voice/ko-33186d75.mp3",
+   "lang": "ko",
+   "text": "여덟 더하기 하나는?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-14e764e7",
+   "file": "assets/voice/ko-14e764e7.mp3",
+   "lang": "ko",
+   "text": "여덟 더하기 하나는 아홉",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-b76142b5",
+   "file": "assets/voice/ko-b76142b5.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 아홉은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-fe2b1d84",
+   "file": "assets/voice/ko-fe2b1d84.mp3",
+   "lang": "ko",
+   "text": "하나 더하기 아홉은 열",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-c298c411",
+   "file": "assets/voice/ko-c298c411.mp3",
+   "lang": "ko",
+   "text": "둘 더하기 여덟은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-486d6fd8",
+   "file": "assets/voice/ko-486d6fd8.mp3",
+   "lang": "ko",
+   "text": "둘 더하기 여덟은 열",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-b5a78460",
+   "file": "assets/voice/ko-b5a78460.mp3",
+   "lang": "ko",
+   "text": "셋 더하기 일곱은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-9c96a59b",
+   "file": "assets/voice/ko-9c96a59b.mp3",
+   "lang": "ko",
+   "text": "셋 더하기 일곱은 열",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-a98976c6",
+   "file": "assets/voice/ko-a98976c6.mp3",
+   "lang": "ko",
+   "text": "넷 더하기 여섯은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-174985c9",
+   "file": "assets/voice/ko-174985c9.mp3",
+   "lang": "ko",
+   "text": "넷 더하기 여섯은 열",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-de4cd978",
+   "file": "assets/voice/ko-de4cd978.mp3",
+   "lang": "ko",
+   "text": "다섯 더하기 다섯은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-6ff73e33",
+   "file": "assets/voice/ko-6ff73e33.mp3",
+   "lang": "ko",
+   "text": "다섯 더하기 다섯은 열",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-629d8af4",
+   "file": "assets/voice/ko-629d8af4.mp3",
+   "lang": "ko",
+   "text": "여섯 더하기 넷은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-502cfd97",
+   "file": "assets/voice/ko-502cfd97.mp3",
+   "lang": "ko",
+   "text": "여섯 더하기 넷은 열",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-bd95da5a",
+   "file": "assets/voice/ko-bd95da5a.mp3",
+   "lang": "ko",
+   "text": "일곱 더하기 셋은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-1234bac5",
+   "file": "assets/voice/ko-1234bac5.mp3",
+   "lang": "ko",
+   "text": "일곱 더하기 셋은 열",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-0efd5f11",
+   "file": "assets/voice/ko-0efd5f11.mp3",
+   "lang": "ko",
+   "text": "여덟 더하기 둘은?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-8c50b2d8",
+   "file": "assets/voice/ko-8c50b2d8.mp3",
+   "lang": "ko",
+   "text": "여덟 더하기 둘은 열",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-9693a657",
+   "file": "assets/voice/ko-9693a657.mp3",
+   "lang": "ko",
+   "text": "아홉 더하기 하나는?",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-ab12a266",
+   "file": "assets/voice/ko-ab12a266.mp3",
+   "lang": "ko",
+   "text": "아홉 더하기 하나는 열",
+   "group": "숫자 더하기",
+   "style": "teacher"
+  },
+  {
+   "id": "en-588bbbd1",
+   "file": "assets/voice/en-588bbbd1.mp3",
+   "lang": "en",
+   "text": "A. A for apple.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-97d38cec",
+   "file": "assets/voice/en-97d38cec.mp3",
+   "lang": "en",
+   "text": "A. apple!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-431d43d3",
+   "file": "assets/voice/en-431d43d3.mp3",
+   "lang": "en",
+   "text": "B. B for bear.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-b945c727",
+   "file": "assets/voice/en-b945c727.mp3",
+   "lang": "en",
+   "text": "B. bear!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-df52bc45",
+   "file": "assets/voice/en-df52bc45.mp3",
+   "lang": "en",
+   "text": "C. C for cat.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-a005fef2",
+   "file": "assets/voice/en-a005fef2.mp3",
+   "lang": "en",
+   "text": "C. cat!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-cded3685",
+   "file": "assets/voice/en-cded3685.mp3",
+   "lang": "en",
+   "text": "D. D for dog.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-fc5ab3a5",
+   "file": "assets/voice/en-fc5ab3a5.mp3",
+   "lang": "en",
+   "text": "D. dog!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-c93395e6",
+   "file": "assets/voice/en-c93395e6.mp3",
+   "lang": "en",
+   "text": "E. E for egg.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-617c56bb",
+   "file": "assets/voice/en-617c56bb.mp3",
+   "lang": "en",
+   "text": "E. egg!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-547a1b5b",
+   "file": "assets/voice/en-547a1b5b.mp3",
+   "lang": "en",
+   "text": "F. F for fish.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-b2f47a4f",
+   "file": "assets/voice/en-b2f47a4f.mp3",
+   "lang": "en",
+   "text": "F. fish!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-efd9a1c3",
+   "file": "assets/voice/en-efd9a1c3.mp3",
+   "lang": "en",
+   "text": "G. G for grapes.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-323a8c94",
+   "file": "assets/voice/en-323a8c94.mp3",
+   "lang": "en",
+   "text": "G. grapes!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-a5f9b104",
+   "file": "assets/voice/en-a5f9b104.mp3",
+   "lang": "en",
+   "text": "H. H for hat.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-04a169e4",
+   "file": "assets/voice/en-04a169e4.mp3",
+   "lang": "en",
+   "text": "H. hat!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-4703e384",
+   "file": "assets/voice/en-4703e384.mp3",
+   "lang": "en",
+   "text": "I. I for ice.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-a8b20d61",
+   "file": "assets/voice/en-a8b20d61.mp3",
+   "lang": "en",
+   "text": "I. ice!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-317cd97f",
+   "file": "assets/voice/en-317cd97f.mp3",
+   "lang": "en",
+   "text": "J. J for juice.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-f52ddb05",
+   "file": "assets/voice/en-f52ddb05.mp3",
+   "lang": "en",
+   "text": "J. juice!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-1b495e80",
+   "file": "assets/voice/en-1b495e80.mp3",
+   "lang": "en",
+   "text": "K. K for key.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-9701975f",
+   "file": "assets/voice/en-9701975f.mp3",
+   "lang": "en",
+   "text": "K. key!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-e262f433",
+   "file": "assets/voice/en-e262f433.mp3",
+   "lang": "en",
+   "text": "L. L for lion.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-68da62cd",
+   "file": "assets/voice/en-68da62cd.mp3",
+   "lang": "en",
+   "text": "L. lion!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-041a7a90",
+   "file": "assets/voice/en-041a7a90.mp3",
+   "lang": "en",
+   "text": "M. M for monkey.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-f8c88509",
+   "file": "assets/voice/en-f8c88509.mp3",
+   "lang": "en",
+   "text": "M. monkey!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-762be0d0",
+   "file": "assets/voice/en-762be0d0.mp3",
+   "lang": "en",
+   "text": "N. N for nose.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-67cfd750",
+   "file": "assets/voice/en-67cfd750.mp3",
+   "lang": "en",
+   "text": "N. nose!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-cb7a1096",
+   "file": "assets/voice/en-cb7a1096.mp3",
+   "lang": "en",
+   "text": "O. O for octopus.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-0867f7a9",
+   "file": "assets/voice/en-0867f7a9.mp3",
+   "lang": "en",
+   "text": "O. octopus!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-02a91643",
+   "file": "assets/voice/en-02a91643.mp3",
+   "lang": "en",
+   "text": "P. P for pig.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-fe88fc77",
+   "file": "assets/voice/en-fe88fc77.mp3",
+   "lang": "en",
+   "text": "P. pig!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-3b12d30f",
+   "file": "assets/voice/en-3b12d30f.mp3",
+   "lang": "en",
+   "text": "Q. Q for queen.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-8dafbf9e",
+   "file": "assets/voice/en-8dafbf9e.mp3",
+   "lang": "en",
+   "text": "Q. queen!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-fdbb986d",
+   "file": "assets/voice/en-fdbb986d.mp3",
+   "lang": "en",
+   "text": "R. R for rabbit.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-31977209",
+   "file": "assets/voice/en-31977209.mp3",
+   "lang": "en",
+   "text": "R. rabbit!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-e10b2bd3",
+   "file": "assets/voice/en-e10b2bd3.mp3",
+   "lang": "en",
+   "text": "S. S for sun.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-6b182290",
+   "file": "assets/voice/en-6b182290.mp3",
+   "lang": "en",
+   "text": "S. sun!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-ec85f3c2",
+   "file": "assets/voice/en-ec85f3c2.mp3",
+   "lang": "en",
+   "text": "T. T for tiger.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-ad6b3d3e",
+   "file": "assets/voice/en-ad6b3d3e.mp3",
+   "lang": "en",
+   "text": "T. tiger!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-9ae68e63",
+   "file": "assets/voice/en-9ae68e63.mp3",
+   "lang": "en",
+   "text": "U. U for umbrella.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-01e29d36",
+   "file": "assets/voice/en-01e29d36.mp3",
+   "lang": "en",
+   "text": "U. umbrella!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-95888ee6",
+   "file": "assets/voice/en-95888ee6.mp3",
+   "lang": "en",
+   "text": "V. V for violin.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-fb1f7cee",
+   "file": "assets/voice/en-fb1f7cee.mp3",
+   "lang": "en",
+   "text": "V. violin!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-5ac85a32",
+   "file": "assets/voice/en-5ac85a32.mp3",
+   "lang": "en",
+   "text": "W. W for whale.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-689d3781",
+   "file": "assets/voice/en-689d3781.mp3",
+   "lang": "en",
+   "text": "W. whale!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-3c3a7b10",
+   "file": "assets/voice/en-3c3a7b10.mp3",
+   "lang": "en",
+   "text": "Y. Y for yo-yo.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-a793b4c5",
+   "file": "assets/voice/en-a793b4c5.mp3",
+   "lang": "en",
+   "text": "Y. yo-yo!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-84a424b7",
+   "file": "assets/voice/en-84a424b7.mp3",
+   "lang": "en",
+   "text": "Z. Z for zebra.",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-5d822aa5",
+   "file": "assets/voice/en-5d822aa5.mp3",
+   "lang": "en",
+   "text": "Z. zebra!",
+   "group": "영어 알파벳",
+   "style": "teacher"
+  },
+  {
+   "id": "en-3a6e8bb5",
+   "file": "assets/voice/en-3a6e8bb5.mp3",
+   "lang": "en",
+   "text": "A.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-18679a6a",
+   "file": "assets/voice/en-18679a6a.mp3",
+   "lang": "en",
+   "text": "B.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-3a6a0e87",
+   "file": "assets/voice/en-3a6a0e87.mp3",
+   "lang": "en",
+   "text": "C.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-b8760dd4",
+   "file": "assets/voice/en-b8760dd4.mp3",
+   "lang": "en",
+   "text": "D.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-1a78e6b1",
+   "file": "assets/voice/en-1a78e6b1.mp3",
+   "lang": "en",
+   "text": "E.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-98715e46",
+   "file": "assets/voice/en-98715e46.mp3",
+   "lang": "en",
+   "text": "F.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-ba73d263",
+   "file": "assets/voice/en-ba73d263.mp3",
+   "lang": "en",
+   "text": "G.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-387fd1b0",
+   "file": "assets/voice/en-387fd1b0.mp3",
+   "lang": "en",
+   "text": "H.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-ba82dced",
+   "file": "assets/voice/en-ba82dced.mp3",
+   "lang": "en",
+   "text": "I.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-387b5482",
+   "file": "assets/voice/en-387b5482.mp3",
+   "lang": "en",
+   "text": "J.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-1a7d63df",
+   "file": "assets/voice/en-1a7d63df.mp3",
+   "lang": "en",
+   "text": "K.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-188a2cac",
+   "file": "assets/voice/en-188a2cac.mp3",
+   "lang": "en",
+   "text": "L.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-3a8ca0c9",
+   "file": "assets/voice/en-3a8ca0c9.mp3",
+   "lang": "en",
+   "text": "M.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-9884e5fe",
+   "file": "assets/voice/en-9884e5fe.mp3",
+   "lang": "en",
+   "text": "N.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-ba875a1b",
+   "file": "assets/voice/en-ba875a1b.mp3",
+   "lang": "en",
+   "text": "O.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-b89422e8",
+   "file": "assets/voice/en-b89422e8.mp3",
+   "lang": "en",
+   "text": "P.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-9a963245",
+   "file": "assets/voice/en-9a963245.mp3",
+   "lang": "en",
+   "text": "Q.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-388edc3a",
+   "file": "assets/voice/en-388edc3a.mp3",
+   "lang": "en",
+   "text": "R.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-9a91b517",
+   "file": "assets/voice/en-9a91b517.mp3",
+   "lang": "en",
+   "text": "S.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-189db464",
+   "file": "assets/voice/en-189db464.mp3",
+   "lang": "en",
+   "text": "T.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-3aa02881",
+   "file": "assets/voice/en-3aa02881.mp3",
+   "lang": "en",
+   "text": "U.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-b898a016",
+   "file": "assets/voice/en-b898a016.mp3",
+   "lang": "en",
+   "text": "V.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-1a9b78f3",
+   "file": "assets/voice/en-1a9b78f3.mp3",
+   "lang": "en",
+   "text": "W.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-98a77840",
+   "file": "assets/voice/en-98a77840.mp3",
+   "lang": "en",
+   "text": "X.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-1aaa837d",
+   "file": "assets/voice/en-1aaa837d.mp3",
+   "lang": "en",
+   "text": "Y.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-98a2fb12",
+   "file": "assets/voice/en-98a2fb12.mp3",
+   "lang": "en",
+   "text": "Z.",
+   "group": "영어 글자",
+   "style": "teacher"
+  },
+  {
+   "id": "en-ee3e2a65",
+   "file": "assets/voice/en-ee3e2a65.mp3",
+   "lang": "en",
+   "text": "cat!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-1f098c5f",
+   "file": "assets/voice/en-1f098c5f.mp3",
+   "lang": "en",
+   "text": "C, A, T. cat!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-daf5a713",
+   "file": "assets/voice/en-daf5a713.mp3",
+   "lang": "en",
+   "text": "dog!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-317f1977",
+   "file": "assets/voice/en-317f1977.mp3",
+   "lang": "en",
+   "text": "D, O, G. dog!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-020d1c1f",
+   "file": "assets/voice/en-020d1c1f.mp3",
+   "lang": "en",
+   "text": "sun!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-a0591fef",
+   "file": "assets/voice/en-a0591fef.mp3",
+   "lang": "en",
+   "text": "S, U, N. sun!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-ad73eb0f",
+   "file": "assets/voice/en-ad73eb0f.mp3",
+   "lang": "en",
+   "text": "bus!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-f4c60b37",
+   "file": "assets/voice/en-f4c60b37.mp3",
+   "lang": "en",
+   "text": "B, U, S. bus!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-d2d8ad85",
+   "file": "assets/voice/en-d2d8ad85.mp3",
+   "lang": "en",
+   "text": "cup!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-43995a37",
+   "file": "assets/voice/en-43995a37.mp3",
+   "lang": "en",
+   "text": "C, U, P. cup!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-0a3e0176",
+   "file": "assets/voice/en-0a3e0176.mp3",
+   "lang": "en",
+   "text": "egg!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-9a26bd1d",
+   "file": "assets/voice/en-9a26bd1d.mp3",
+   "lang": "en",
+   "text": "E, G, G. egg!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-b0f2566d",
+   "file": "assets/voice/en-b0f2566d.mp3",
+   "lang": "en",
+   "text": "pig!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-d061224f",
+   "file": "assets/voice/en-d061224f.mp3",
+   "lang": "en",
+   "text": "P, I, G. pig!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-a850f08e",
+   "file": "assets/voice/en-a850f08e.mp3",
+   "lang": "en",
+   "text": "hat!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-db51d431",
+   "file": "assets/voice/en-db51d431.mp3",
+   "lang": "en",
+   "text": "H, A, T. hat!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-519f4b3d",
+   "file": "assets/voice/en-519f4b3d.mp3",
+   "lang": "en",
+   "text": "bee!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-c4d956ef",
+   "file": "assets/voice/en-c4d956ef.mp3",
+   "lang": "en",
+   "text": "B, E, E. bee!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-403e6bb6",
+   "file": "assets/voice/en-403e6bb6.mp3",
+   "lang": "en",
+   "text": "fox!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-a700a8bd",
+   "file": "assets/voice/en-a700a8bd.mp3",
+   "lang": "en",
+   "text": "F, O, X. fox!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-3ab60596",
+   "file": "assets/voice/en-3ab60596.mp3",
+   "lang": "en",
+   "text": "ant!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-9de87b5d",
+   "file": "assets/voice/en-9de87b5d.mp3",
+   "lang": "en",
+   "text": "A, N, T. ant!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-35a15dc0",
+   "file": "assets/voice/en-35a15dc0.mp3",
+   "lang": "en",
+   "text": "bed!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-875a4eed",
+   "file": "assets/voice/en-875a4eed.mp3",
+   "lang": "en",
+   "text": "B, E, D. bed!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-b3b002fa",
+   "file": "assets/voice/en-b3b002fa.mp3",
+   "lang": "en",
+   "text": "box!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-77b42915",
+   "file": "assets/voice/en-77b42915.mp3",
+   "lang": "en",
+   "text": "B, O, X. box!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-fa42ba77",
+   "file": "assets/voice/en-fa42ba77.mp3",
+   "lang": "en",
+   "text": "car!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-4a2f21af",
+   "file": "assets/voice/en-4a2f21af.mp3",
+   "lang": "en",
+   "text": "C, A, R. car!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-25277898",
+   "file": "assets/voice/en-25277898.mp3",
+   "lang": "en",
+   "text": "key!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-f1b11e1d",
+   "file": "assets/voice/en-f1b11e1d.mp3",
+   "lang": "en",
+   "text": "K, E, Y. key!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-d485cbe8",
+   "file": "assets/voice/en-d485cbe8.mp3",
+   "lang": "en",
+   "text": "cow!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-4f6fa439",
+   "file": "assets/voice/en-4f6fa439.mp3",
+   "lang": "en",
+   "text": "C, O, W. cow!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-0b2ff1cc",
+   "file": "assets/voice/en-0b2ff1cc.mp3",
+   "lang": "en",
+   "text": "bat!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-5b3ac125",
+   "file": "assets/voice/en-5b3ac125.mp3",
+   "lang": "en",
+   "text": "B, A, T. bat!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-01dad79f",
+   "file": "assets/voice/en-01dad79f.mp3",
+   "lang": "en",
+   "text": "owl!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-8b3e3437",
+   "file": "assets/voice/en-8b3e3437.mp3",
+   "lang": "en",
+   "text": "O, W, L. owl!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-f9f84cb4",
+   "file": "assets/voice/en-f9f84cb4.mp3",
+   "lang": "en",
+   "text": "hen!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-aa859ded",
+   "file": "assets/voice/en-aa859ded.mp3",
+   "lang": "en",
+   "text": "H, E, N. hen!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-b5425adb",
+   "file": "assets/voice/en-b5425adb.mp3",
+   "lang": "en",
+   "text": "bug!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-2aa0588f",
+   "file": "assets/voice/en-2aa0588f.mp3",
+   "lang": "en",
+   "text": "B, U, G. bug!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-fa4f6166",
+   "file": "assets/voice/en-fa4f6166.mp3",
+   "lang": "en",
+   "text": "eye!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-009d8951",
+   "file": "assets/voice/en-009d8951.mp3",
+   "lang": "en",
+   "text": "E, Y, E. eye!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-73a5d061",
+   "file": "assets/voice/en-73a5d061.mp3",
+   "lang": "en",
+   "text": "ear!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-3b926477",
+   "file": "assets/voice/en-3b926477.mp3",
+   "lang": "en",
+   "text": "E, A, R. ear!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-014ce77d",
+   "file": "assets/voice/en-014ce77d.mp3",
+   "lang": "en",
+   "text": "leg!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-dd6e0997",
+   "file": "assets/voice/en-dd6e0997.mp3",
+   "lang": "en",
+   "text": "L, E, G. leg!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-5c74c85e",
+   "file": "assets/voice/en-5c74c85e.mp3",
+   "lang": "en",
+   "text": "van!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "en-ba38d531",
+   "file": "assets/voice/en-ba38d531.mp3",
+   "lang": "en",
+   "text": "V, A, N. van!",
+   "group": "영어 낱말",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-19f23590",
+   "file": "assets/voice/ko-19f23590.mp3",
+   "lang": "ko",
+   "text": "참 잘했어요!",
+   "group": "칭찬",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-ee949870",
+   "file": "assets/voice/ko-ee949870.mp3",
+   "lang": "ko",
+   "text": "최고예요!",
+   "group": "칭찬",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-7331fd21",
+   "file": "assets/voice/ko-7331fd21.mp3",
+   "lang": "ko",
+   "text": "멋져요!",
+   "group": "칭찬",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-4ddf6021",
+   "file": "assets/voice/ko-4ddf6021.mp3",
+   "lang": "ko",
+   "text": "딩동댕!",
+   "group": "칭찬",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-6229810a",
+   "file": "assets/voice/ko-6229810a.mp3",
+   "lang": "ko",
+   "text": "와, 대단해요!",
+   "group": "칭찬",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-8b459212",
+   "file": "assets/voice/ko-8b459212.mp3",
+   "lang": "ko",
+   "text": "맞았어요!",
+   "group": "칭찬",
+   "style": "teacher"
+  },
+  {
+   "id": "ko-8e6074fd",
+   "file": "assets/voice/ko-8e6074fd.mp3",
+   "lang": "ko",
+   "text": "10문제 모두 맞혔어요! 정말 잘했어요!",
+   "group": "끝",
+   "style": "cheer"
+  },
+  {
+   "id": "en-54e216f5",
+   "file": "assets/voice/en-54e216f5.mp3",
+   "lang": "en",
+   "text": "Apple!",
+   "group": "설정 들어 보기",
+   "style": "teacher"
+  }
+ ]
+}
