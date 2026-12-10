@@ -54,7 +54,7 @@
 
 ## 그림
 
-- 문제 그림 96개(시트 16장 `assets/pics/pics-01~16`)와 배경(`assets/bg/meadow`)은 Codex가 그려요. VS Code의 Codex에게 **"docs/CODEX.md 대로 해 줘"** 만 붙여넣으면 됩니다 (목록·프롬프트: `docs/PROMPTS.md`)
+- 문제 그림 96개(시트 16장 `assets/pics/pics-01~16`)와 배경(`assets/bg/meadow`)은 Codex가 그렸어요 (2026-12-10 적용, webp). VS Code의 Codex에게 **"docs/CODEX.md 대로 해 줘"** 만 붙여넣으면 됩니다 (목록·프롬프트: `docs/PROMPTS.md`)
 - 그림 파일이 없으면 이모지(기기 글꼴)·코드 그림으로 돌아가요. 그림이 push되면 자동으로 바뀜
 - 시트 칸 순서와 그림 이름은 `js/art.js` 의 `SHEETS`, 이모지 → 그림 연결은 `EMOJI_ID`
 
