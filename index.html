@@ -16,7 +16,9 @@
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/fx.css">
   <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/fx.js"></script>
   <!-- 방문 통계 (Vercel Web Analytics: 쿠키 없음, 같은 도메인에서만 불러옴) -->
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
@@ -36,7 +38,7 @@
         <div class="tn-setup">
           <div class="logo tn-logo">
             <h1><span class="l1">가나다</span><span class="l2">글자 잡기</span></h1>
-            <p class="tagline">소리를 듣고 <b>글자 방울을 톡톡!</b> 한글·숫자·영어</p>
+            <p class="tagline" data-rotate="*가나다* · *123* · *ABC* 골라서 놀아요|틀려도 괜찮아요, *반짝* 힌트!|온 가족이 *함께* 잡아요">소리를 듣고 <b>글자 방울을 톡톡!</b> 한글·숫자·영어</p>
           </div>
           <div class="gn-cards">
             <div class="card gn-card">
@@ -133,7 +135,7 @@
       <section id="scr-result" class="screen passthrough">
         <div class="card tn-result">
           <div class="tn-res-title" id="res-title"></div>
-          <div class="tn-res-stats" id="res-stats"></div>
+          <div class="tn-res-stats" id="res-stats" data-countup></div>
           <div class="res-online" id="res-online" aria-live="polite"></div>
           <div class="row">
             <button type="button" class="btn btn-primary" id="btn-retry">한 판 더</button>
