@@ -498,5 +498,5 @@
 | ko-4ddf6021 | ko | teacher | 칭찬 | 딩동댕! |
 | ko-6229810a | ko | teacher | 칭찬 | 와, 대단해요! |
 | ko-8b459212 | ko | teacher | 칭찬 | 맞았어요! |
-| ko-8e6074fd | ko | cheer | 끝 | 10문제 모두 맞혔어요! 정말 잘했어요! |
+| ko-6a44918c | ko | cheer | 끝 | 열 문제 모두 맞혔어요! 정말 잘했어요! |
 | en-54e216f5 | en | teacher | 설정 들어 보기 | Apple! |
