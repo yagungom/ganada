@@ -193,6 +193,8 @@ export function makeRound(subject, modeKey) {
 // 칭찬 (다 맞혔을 때)
 export const PRAISE = ['참 잘했어요!', '최고예요!', '멋져요!', '딩동댕!', '와, 대단해요!', '맞았어요!'];
 export const randomPraise = () => pick(PRAISE);
+// 한 판을 다 맞혔을 때 읽어 주는 말. 숫자는 소리로 읽을 때 고유어로 (10문제 → '열 문제', '십 문제' 아님)
+export const finishSpeech = (n) => `${KNUM[n] || n} 문제 모두 맞혔어요! 정말 잘했어요!`;
 
 // ───────── 녹음 목소리 목록 ─────────
 //  게임이 읽어 줄 수 있는 모든 문장 (tools/voice-lines.mjs 가 이걸로 대사표를 만들어요)

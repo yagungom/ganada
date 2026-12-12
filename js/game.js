@@ -4,7 +4,7 @@
 //  틀려도 감점 없이 방울이 살짝 흔들리고 다시 찾으면 돼요. 오래 못 찾으면 찾을 글자가 반짝이며 다시 읽어 줌
 //  협동: 카메라에 보이는 사람 모두의 손이 방울을 잡을 수 있어요
 import { SCREEN, RULES, MODES, SUBJECTS, PERSON_VIEW, MAX_PLAYERS } from './config.js';
-import { makeRound, randomPraise } from './words.js';
+import { makeRound, randomPraise, finishSpeech } from './words.js';
 import { bodiesFrom, segDist2 } from './players.js';
 import { ART, loadArt, drawPic } from './art.js';
 
@@ -157,7 +157,7 @@ export class Engine {
     this.sound.allDone(); this._confetti(); this.shake = 6;
     const total = this.times.reduce((a, b) => a + b, 0);
     const ranked = this.times.length === RULES.QUESTIONS && this.times.every((t) => t >= RULES.MIN_Q_SEC && t <= RULES.MAX_Q_SEC);
-    this.speaker?.say([{ text: `${RULES.QUESTIONS}문제 모두 맞혔어요! 정말 잘했어요!`, lang: 'ko' }]);
+    this.speaker?.say([{ text: finishSpeech(RULES.QUESTIONS), lang: 'ko' }]);
     if (this.camera) this.balloons = this._subjectBalloons();
     this.emit('over', {
       subject: this.subject, mode: this.modeKey, input: this.camera ? 'camera' : 'touch',

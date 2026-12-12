@@ -6,7 +6,7 @@
  "lines": [
   {
    "id": "ko-ef2b37b7",
-   "file": "assets/voice/ko-ef2b37b7.mp3",
+   "file": "assets/voice/woman/ko-ef2b37b7.mp3",
    "lang": "ko",
    "text": "코를 찾아요",
    "group": "한글 one",
@@ -14,7 +14,7 @@
   },
   {
    "id": "ko-9342c037",
-   "file": "assets/voice/ko-9342c037.mp3",
+   "file": "assets/voice/woman/ko-9342c037.mp3",
    "lang": "ko",
    "text": "코",
    "group": "한글 one",
@@ -22,7 +22,7 @@
   },
   {
    "id": "ko-56f2a843",
-   "file": "assets/voice/ko-56f2a843.mp3",
+   "file": "assets/voice/woman/ko-56f2a843.mp3",
    "lang": "ko",
    "text": "배를 찾아요",
    "group": "한글 one",
@@ -30,7 +30,7 @@
   },
   {
    "id": "ko-6e93ca8b",
-   "file": "assets/voice/ko-6e93ca8b.mp3",
+   "file": "assets/voice/woman/ko-6e93ca8b.mp3",
    "lang": "ko",
    "text": "배",
    "group": "한글 one",
@@ -38,7 +38,7 @@
   },
   {
    "id": "ko-baa5ed3f",
-   "file": "assets/voice/ko-baa5ed3f.mp3",
+   "file": "assets/voice/woman/ko-baa5ed3f.mp3",
    "lang": "ko",
    "text": "소를 찾아요",
    "group": "한글 one",
@@ -46,7 +46,7 @@
   },
   {
    "id": "ko-db33738f",
-   "file": "assets/voice/ko-db33738f.mp3",
+   "file": "assets/voice/woman/ko-db33738f.mp3",
    "lang": "ko",
    "text": "소",
    "group": "한글 one",
@@ -54,7 +54,7 @@
   },
   {
    "id": "ko-dfe4630b",
-   "file": "assets/voice/ko-dfe4630b.mp3",
+   "file": "assets/voice/woman/ko-dfe4630b.mp3",
    "lang": "ko",
    "text": "새를 찾아요",
    "group": "한글 one",
@@ -62,7 +62,7 @@
   },
   {
    "id": "ko-17323f03",
-   "file": "assets/voice/ko-17323f03.mp3",
+   "file": "assets/voice/woman/ko-17323f03.mp3",
    "lang": "ko",
    "text": "새",
    "group": "한글 one",
@@ -70,7 +70,7 @@
   },
   {
    "id": "ko-cb88aa27",
-   "file": "assets/voice/ko-cb88aa27.mp3",
+   "file": "assets/voice/woman/ko-cb88aa27.mp3",
    "lang": "ko",
    "text": "비를 찾아요",
    "group": "한글 one",
@@ -78,7 +78,7 @@
   },
   {
    "id": "ko-a290f667",
-   "file": "assets/voice/ko-a290f667.mp3",
+   "file": "assets/voice/woman/ko-a290f667.mp3",
    "lang": "ko",
    "text": "비",
    "group": "한글 one",
@@ -86,7 +86,7 @@
   },
   {
    "id": "ko-e3bb362b",
-   "file": "assets/voice/ko-e3bb362b.mp3",
+   "file": "assets/voice/woman/ko-e3bb362b.mp3",
    "lang": "ko",
    "text": "차를 찾아요",
    "group": "한글 one",
@@ -94,7 +94,7 @@
   },
   {
    "id": "ko-77442723",
-   "file": "assets/voice/ko-77442723.mp3",
+   "file": "assets/voice/woman/ko-77442723.mp3",
    "lang": "ko",
    "text": "차",
    "group": "한글 one",
@@ -102,7 +102,7 @@
   },
   {
    "id": "ko-2dc89c17",
-   "file": "assets/voice/ko-2dc89c17.mp3",
+   "file": "assets/voice/woman/ko-2dc89c17.mp3",
    "lang": "ko",
    "text": "해를 찾아요",
    "group": "한글 one",
@@ -110,7 +110,7 @@
   },
   {
    "id": "ko-b3205097",
-   "file": "assets/voice/ko-b3205097.mp3",
+   "file": "assets/voice/woman/ko-b3205097.mp3",
    "lang": "ko",
    "text": "해",
    "group": "한글 one",
@@ -118,7 +118,7 @@
   },
   {
    "id": "ko-c2dd343f",
-   "file": "assets/voice/ko-c2dd343f.mp3",
+   "file": "assets/voice/woman/ko-c2dd343f.mp3",
    "lang": "ko",
    "text": "게를 찾아요",
    "group": "한글 one",
@@ -126,7 +126,7 @@
   },
   {
    "id": "ko-daada48f",
-   "file": "assets/voice/ko-daada48f.mp3",
+   "file": "assets/voice/woman/ko-daada48f.mp3",
    "lang": "ko",
    "text": "게",
    "group": "한글 one",
@@ -134,7 +134,7 @@
   },
   {
    "id": "ko-a3b7f58f",
-   "file": "assets/voice/ko-a3b7f58f.mp3",
+   "file": "assets/voice/woman/ko-a3b7f58f.mp3",
    "lang": "ko",
    "text": "개를 찾아요",
    "group": "한글 one",
@@ -142,7 +142,7 @@
   },
   {
    "id": "ko-4aacc1df",
-   "file": "assets/voice/ko-4aacc1df.mp3",
+   "file": "assets/voice/woman/ko-4aacc1df.mp3",
    "lang": "ko",
    "text": "개",
    "group": "한글 one",
@@ -150,7 +150,7 @@
   },
   {
    "id": "ko-398ba653",
-   "file": "assets/voice/ko-398ba653.mp3",
+   "file": "assets/voice/woman/ko-398ba653.mp3",
    "lang": "ko",
    "text": "귀를 찾아요",
    "group": "한글 one",
@@ -158,7 +158,7 @@
   },
   {
    "id": "ko-1eafa29b",
-   "file": "assets/voice/ko-1eafa29b.mp3",
+   "file": "assets/voice/woman/ko-1eafa29b.mp3",
    "lang": "ko",
    "text": "귀",
    "group": "한글 one",
@@ -166,7 +166,7 @@
   },
   {
    "id": "ko-59d00069",
-   "file": "assets/voice/ko-59d00069.mp3",
+   "file": "assets/voice/woman/ko-59d00069.mp3",
    "lang": "ko",
    "text": "사과를 찾아요",
    "group": "한글 two",
@@ -174,7 +174,7 @@
   },
   {
    "id": "ko-83e137e9",
-   "file": "assets/voice/ko-83e137e9.mp3",
+   "file": "assets/voice/woman/ko-83e137e9.mp3",
    "lang": "ko",
    "text": "사과",
    "group": "한글 two",
@@ -182,7 +182,7 @@
   },
   {
    "id": "ko-fb3212ef",
-   "file": "assets/voice/ko-fb3212ef.mp3",
+   "file": "assets/voice/woman/ko-fb3212ef.mp3",
    "lang": "ko",
    "text": "사",
    "group": "한글 two",
@@ -190,7 +190,7 @@
   },
   {
    "id": "ko-2aae227f",
-   "file": "assets/voice/ko-2aae227f.mp3",
+   "file": "assets/voice/woman/ko-2aae227f.mp3",
    "lang": "ko",
    "text": "과",
    "group": "한글 two",
@@ -198,7 +198,7 @@
   },
   {
    "id": "ko-0202183d",
-   "file": "assets/voice/ko-0202183d.mp3",
+   "file": "assets/voice/woman/ko-0202183d.mp3",
    "lang": "ko",
    "text": "나비를 찾아요",
    "group": "한글 two",
@@ -206,7 +206,7 @@
   },
   {
    "id": "ko-d55965f5",
-   "file": "assets/voice/ko-d55965f5.mp3",
+   "file": "assets/voice/woman/ko-d55965f5.mp3",
    "lang": "ko",
    "text": "나비",
    "group": "한글 two",
@@ -214,7 +214,7 @@
   },
   {
    "id": "ko-c6817113",
-   "file": "assets/voice/ko-c6817113.mp3",
+   "file": "assets/voice/woman/ko-c6817113.mp3",
    "lang": "ko",
    "text": "나",
    "group": "한글 two",
@@ -222,7 +222,7 @@
   },
   {
    "id": "ko-00b92381",
-   "file": "assets/voice/ko-00b92381.mp3",
+   "file": "assets/voice/woman/ko-00b92381.mp3",
    "lang": "ko",
    "text": "우유를 찾아요",
    "group": "한글 two",
@@ -230,7 +230,7 @@
   },
   {
    "id": "ko-bcd176b1",
-   "file": "assets/voice/ko-bcd176b1.mp3",
+   "file": "assets/voice/woman/ko-bcd176b1.mp3",
    "lang": "ko",
    "text": "우유",
    "group": "한글 two",
@@ -238,7 +238,7 @@
   },
   {
    "id": "ko-ef35260b",
-   "file": "assets/voice/ko-ef35260b.mp3",
+   "file": "assets/voice/woman/ko-ef35260b.mp3",
    "lang": "ko",
    "text": "우",
    "group": "한글 two",
@@ -246,7 +246,7 @@
   },
   {
    "id": "ko-7f3608bb",
-   "file": "assets/voice/ko-7f3608bb.mp3",
+   "file": "assets/voice/woman/ko-7f3608bb.mp3",
    "lang": "ko",
    "text": "유",
    "group": "한글 two",
@@ -254,7 +254,7 @@
   },
   {
    "id": "ko-652a6ad9",
-   "file": "assets/voice/ko-652a6ad9.mp3",
+   "file": "assets/voice/woman/ko-652a6ad9.mp3",
    "lang": "ko",
    "text": "기차를 찾아요",
    "group": "한글 two",
@@ -262,7 +262,7 @@
   },
   {
    "id": "ko-d731c899",
-   "file": "assets/voice/ko-d731c899.mp3",
+   "file": "assets/voice/woman/ko-d731c899.mp3",
    "lang": "ko",
    "text": "기차",
    "group": "한글 two",
@@ -270,7 +270,7 @@
   },
   {
    "id": "ko-6ea9d48b",
-   "file": "assets/voice/ko-6ea9d48b.mp3",
+   "file": "assets/voice/woman/ko-6ea9d48b.mp3",
    "lang": "ko",
    "text": "기",
    "group": "한글 two",
@@ -278,7 +278,7 @@
   },
   {
    "id": "ko-490e35c1",
-   "file": "assets/voice/ko-490e35c1.mp3",
+   "file": "assets/voice/woman/ko-490e35c1.mp3",
    "lang": "ko",
    "text": "포도를 찾아요",
    "group": "한글 two",
@@ -286,7 +286,7 @@
   },
   {
    "id": "ko-7040ad71",
-   "file": "assets/voice/ko-7040ad71.mp3",
+   "file": "assets/voice/woman/ko-7040ad71.mp3",
    "lang": "ko",
    "text": "포도",
    "group": "한글 two",
@@ -294,7 +294,7 @@
   },
   {
    "id": "ko-3b17b4af",
-   "file": "assets/voice/ko-3b17b4af.mp3",
+   "file": "assets/voice/woman/ko-3b17b4af.mp3",
    "lang": "ko",
    "text": "포",
    "group": "한글 two",
@@ -302,7 +302,7 @@
   },
   {
    "id": "ko-22806ee7",
-   "file": "assets/voice/ko-22806ee7.mp3",
+   "file": "assets/voice/woman/ko-22806ee7.mp3",
    "lang": "ko",
    "text": "도",
    "group": "한글 two",
@@ -310,7 +310,7 @@
   },
   {
    "id": "ko-5610c309",
-   "file": "assets/voice/ko-5610c309.mp3",
+   "file": "assets/voice/woman/ko-5610c309.mp3",
    "lang": "ko",
    "text": "오이를 찾아요",
    "group": "한글 two",
@@ -318,7 +318,7 @@
   },
   {
    "id": "ko-ff031609",
-   "file": "assets/voice/ko-ff031609.mp3",
+   "file": "assets/voice/woman/ko-ff031609.mp3",
    "lang": "ko",
    "text": "오이",
    "group": "한글 two",
@@ -326,7 +326,7 @@
   },
   {
    "id": "ko-83347c07",
-   "file": "assets/voice/ko-83347c07.mp3",
+   "file": "assets/voice/woman/ko-83347c07.mp3",
    "lang": "ko",
    "text": "오",
    "group": "한글 two",
@@ -334,7 +334,7 @@
   },
   {
    "id": "ko-b3365a97",
-   "file": "assets/voice/ko-b3365a97.mp3",
+   "file": "assets/voice/woman/ko-b3365a97.mp3",
    "lang": "ko",
    "text": "이",
    "group": "한글 two",
@@ -342,7 +342,7 @@
   },
   {
    "id": "ko-da6e6251",
-   "file": "assets/voice/ko-da6e6251.mp3",
+   "file": "assets/voice/woman/ko-da6e6251.mp3",
    "lang": "ko",
    "text": "하마를 찾아요",
    "group": "한글 two",
@@ -350,7 +350,7 @@
   },
   {
    "id": "ko-53792a01",
-   "file": "assets/voice/ko-53792a01.mp3",
+   "file": "assets/voice/woman/ko-53792a01.mp3",
    "lang": "ko",
    "text": "하마",
    "group": "한글 two",
@@ -358,7 +358,7 @@
   },
   {
    "id": "ko-87200b53",
-   "file": "assets/voice/ko-87200b53.mp3",
+   "file": "assets/voice/woman/ko-87200b53.mp3",
    "lang": "ko",
    "text": "하",
    "group": "한글 two",
@@ -366,7 +366,7 @@
   },
   {
    "id": "ko-16901a03",
-   "file": "assets/voice/ko-16901a03.mp3",
+   "file": "assets/voice/woman/ko-16901a03.mp3",
    "lang": "ko",
    "text": "마",
    "group": "한글 two",
@@ -374,7 +374,7 @@
   },
   {
    "id": "ko-70e90ee5",
-   "file": "assets/voice/ko-70e90ee5.mp3",
+   "file": "assets/voice/woman/ko-70e90ee5.mp3",
    "lang": "ko",
    "text": "사자를 찾아요",
    "group": "한글 two",
@@ -382,7 +382,7 @@
   },
   {
    "id": "ko-f00616ed",
-   "file": "assets/voice/ko-f00616ed.mp3",
+   "file": "assets/voice/woman/ko-f00616ed.mp3",
    "lang": "ko",
    "text": "사자",
    "group": "한글 two",
@@ -390,7 +390,7 @@
   },
   {
    "id": "ko-cf3686ab",
-   "file": "assets/voice/ko-cf3686ab.mp3",
+   "file": "assets/voice/woman/ko-cf3686ab.mp3",
    "lang": "ko",
    "text": "자",
    "group": "한글 two",
@@ -398,7 +398,7 @@
   },
   {
    "id": "ko-4920e045",
-   "file": "assets/voice/ko-4920e045.mp3",
+   "file": "assets/voice/woman/ko-4920e045.mp3",
    "lang": "ko",
    "text": "여우를 찾아요",
    "group": "한글 two",
@@ -406,7 +406,7 @@
   },
   {
    "id": "ko-5c30e0cd",
-   "file": "assets/voice/ko-5c30e0cd.mp3",
+   "file": "assets/voice/woman/ko-5c30e0cd.mp3",
    "lang": "ko",
    "text": "여우",
    "group": "한글 two",
@@ -414,7 +414,7 @@
   },
   {
    "id": "ko-3b3a56af",
-   "file": "assets/voice/ko-3b3a56af.mp3",
+   "file": "assets/voice/woman/ko-3b3a56af.mp3",
    "lang": "ko",
    "text": "여",
    "group": "한글 two",
@@ -422,7 +422,7 @@
   },
   {
    "id": "ko-af55ae49",
-   "file": "assets/voice/ko-af55ae49.mp3",
+   "file": "assets/voice/woman/ko-af55ae49.mp3",
    "lang": "ko",
    "text": "거미를 찾아요",
    "group": "한글 two",
@@ -430,7 +430,7 @@
   },
   {
    "id": "ko-aebf05c9",
-   "file": "assets/voice/ko-aebf05c9.mp3",
+   "file": "assets/voice/woman/ko-aebf05c9.mp3",
    "lang": "ko",
    "text": "거미",
    "group": "한글 two",
@@ -438,7 +438,7 @@
   },
   {
    "id": "ko-aead5f4b",
-   "file": "assets/voice/ko-aead5f4b.mp3",
+   "file": "assets/voice/woman/ko-aead5f4b.mp3",
    "lang": "ko",
    "text": "거",
    "group": "한글 two",
@@ -446,7 +446,7 @@
   },
   {
    "id": "ko-268d0d33",
-   "file": "assets/voice/ko-268d0d33.mp3",
+   "file": "assets/voice/woman/ko-268d0d33.mp3",
    "lang": "ko",
    "text": "미",
    "group": "한글 two",
@@ -454,7 +454,7 @@
   },
   {
    "id": "ko-423c15c9",
-   "file": "assets/voice/ko-423c15c9.mp3",
+   "file": "assets/voice/woman/ko-423c15c9.mp3",
    "lang": "ko",
    "text": "모자를 찾아요",
    "group": "한글 two",
@@ -462,7 +462,7 @@
   },
   {
    "id": "ko-51401b49",
-   "file": "assets/voice/ko-51401b49.mp3",
+   "file": "assets/voice/woman/ko-51401b49.mp3",
    "lang": "ko",
    "text": "모자",
    "group": "한글 two",
@@ -470,7 +470,7 @@
   },
   {
    "id": "ko-f68b2ea3",
-   "file": "assets/voice/ko-f68b2ea3.mp3",
+   "file": "assets/voice/woman/ko-f68b2ea3.mp3",
    "lang": "ko",
    "text": "모",
    "group": "한글 two",
@@ -478,7 +478,7 @@
   },
   {
    "id": "ko-d31e5cdd",
-   "file": "assets/voice/ko-d31e5cdd.mp3",
+   "file": "assets/voice/woman/ko-d31e5cdd.mp3",
    "lang": "ko",
    "text": "바지를 찾아요",
    "group": "한글 two",
@@ -486,7 +486,7 @@
   },
   {
    "id": "ko-b4f31515",
-   "file": "assets/voice/ko-b4f31515.mp3",
+   "file": "assets/voice/woman/ko-b4f31515.mp3",
    "lang": "ko",
    "text": "바지",
    "group": "한글 two",
@@ -494,7 +494,7 @@
   },
   {
    "id": "ko-52939e77",
-   "file": "assets/voice/ko-52939e77.mp3",
+   "file": "assets/voice/woman/ko-52939e77.mp3",
    "lang": "ko",
    "text": "바",
    "group": "한글 two",
@@ -502,7 +502,7 @@
   },
   {
    "id": "ko-1f40769b",
-   "file": "assets/voice/ko-1f40769b.mp3",
+   "file": "assets/voice/woman/ko-1f40769b.mp3",
    "lang": "ko",
    "text": "지",
    "group": "한글 two",
@@ -510,7 +510,7 @@
   },
   {
    "id": "ko-a8e76351",
-   "file": "assets/voice/ko-a8e76351.mp3",
+   "file": "assets/voice/woman/ko-a8e76351.mp3",
    "lang": "ko",
    "text": "치마를 찾아요",
    "group": "한글 two",
@@ -518,7 +518,7 @@
   },
   {
    "id": "ko-87548d01",
-   "file": "assets/voice/ko-87548d01.mp3",
+   "file": "assets/voice/woman/ko-87548d01.mp3",
    "lang": "ko",
    "text": "치마",
    "group": "한글 two",
@@ -526,7 +526,7 @@
   },
   {
    "id": "ko-87411a53",
-   "file": "assets/voice/ko-87411a53.mp3",
+   "file": "assets/voice/woman/ko-87411a53.mp3",
    "lang": "ko",
    "text": "치",
    "group": "한글 two",
@@ -534,7 +534,7 @@
   },
   {
    "id": "ko-3bb63591",
-   "file": "assets/voice/ko-3bb63591.mp3",
+   "file": "assets/voice/woman/ko-3bb63591.mp3",
    "lang": "ko",
    "text": "시계를 찾아요",
    "group": "한글 two",
@@ -542,7 +542,7 @@
   },
   {
    "id": "ko-7709f6c1",
-   "file": "assets/voice/ko-7709f6c1.mp3",
+   "file": "assets/voice/woman/ko-7709f6c1.mp3",
    "lang": "ko",
    "text": "시계",
    "group": "한글 two",
@@ -550,7 +550,7 @@
   },
   {
    "id": "ko-0b2f061f",
-   "file": "assets/voice/ko-0b2f061f.mp3",
+   "file": "assets/voice/woman/ko-0b2f061f.mp3",
    "lang": "ko",
    "text": "시",
    "group": "한글 two",
@@ -558,7 +558,7 @@
   },
   {
    "id": "ko-22ae15e7",
-   "file": "assets/voice/ko-22ae15e7.mp3",
+   "file": "assets/voice/woman/ko-22ae15e7.mp3",
    "lang": "ko",
    "text": "계",
    "group": "한글 two",
@@ -566,7 +566,7 @@
   },
   {
    "id": "ko-85e7a775",
-   "file": "assets/voice/ko-85e7a775.mp3",
+   "file": "assets/voice/woman/ko-85e7a775.mp3",
    "lang": "ko",
    "text": "피자를 찾아요",
    "group": "한글 two",
@@ -574,7 +574,7 @@
   },
   {
    "id": "ko-50f3db7d",
-   "file": "assets/voice/ko-50f3db7d.mp3",
+   "file": "assets/voice/woman/ko-50f3db7d.mp3",
    "lang": "ko",
    "text": "피자",
    "group": "한글 two",
@@ -582,7 +582,7 @@
   },
   {
    "id": "ko-6b1fdf3f",
-   "file": "assets/voice/ko-6b1fdf3f.mp3",
+   "file": "assets/voice/woman/ko-6b1fdf3f.mp3",
    "lang": "ko",
    "text": "피",
    "group": "한글 two",
@@ -590,7 +590,7 @@
   },
   {
    "id": "ko-0a11a179",
-   "file": "assets/voice/ko-0a11a179.mp3",
+   "file": "assets/voice/woman/ko-0a11a179.mp3",
    "lang": "ko",
    "text": "버스를 찾아요",
    "group": "한글 two",
@@ -598,7 +598,7 @@
   },
   {
    "id": "ko-32664739",
-   "file": "assets/voice/ko-32664739.mp3",
+   "file": "assets/voice/woman/ko-32664739.mp3",
    "lang": "ko",
    "text": "버스",
    "group": "한글 two",
@@ -606,7 +606,7 @@
   },
   {
    "id": "ko-e2948127",
-   "file": "assets/voice/ko-e2948127.mp3",
+   "file": "assets/voice/woman/ko-e2948127.mp3",
    "lang": "ko",
    "text": "버",
    "group": "한글 two",
@@ -614,7 +614,7 @@
   },
   {
    "id": "ko-032ef987",
-   "file": "assets/voice/ko-032ef987.mp3",
+   "file": "assets/voice/woman/ko-032ef987.mp3",
    "lang": "ko",
    "text": "스",
    "group": "한글 two",
@@ -622,7 +622,7 @@
   },
   {
    "id": "ko-86b69585",
-   "file": "assets/voice/ko-86b69585.mp3",
+   "file": "assets/voice/woman/ko-86b69585.mp3",
    "lang": "ko",
    "text": "쿠키를 찾아요",
    "group": "한글 two",
@@ -630,7 +630,7 @@
   },
   {
    "id": "ko-f5a8cf8d",
-   "file": "assets/voice/ko-f5a8cf8d.mp3",
+   "file": "assets/voice/woman/ko-f5a8cf8d.mp3",
    "lang": "ko",
    "text": "쿠키",
    "group": "한글 two",
@@ -638,7 +638,7 @@
   },
   {
    "id": "ko-3f43cefb",
-   "file": "assets/voice/ko-3f43cefb.mp3",
+   "file": "assets/voice/woman/ko-3f43cefb.mp3",
    "lang": "ko",
    "text": "쿠",
    "group": "한글 two",
@@ -646,7 +646,7 @@
   },
   {
    "id": "ko-0318ef87",
-   "file": "assets/voice/ko-0318ef87.mp3",
+   "file": "assets/voice/woman/ko-0318ef87.mp3",
    "lang": "ko",
    "text": "키",
    "group": "한글 two",
@@ -654,7 +654,7 @@
   },
   {
    "id": "ko-6fc4f38d",
-   "file": "assets/voice/ko-6fc4f38d.mp3",
+   "file": "assets/voice/woman/ko-6fc4f38d.mp3",
    "lang": "ko",
    "text": "토끼를 찾아요",
    "group": "한글 two",
@@ -662,7 +662,7 @@
   },
   {
    "id": "ko-de2f93c5",
-   "file": "assets/voice/ko-de2f93c5.mp3",
+   "file": "assets/voice/woman/ko-de2f93c5.mp3",
    "lang": "ko",
    "text": "토끼",
    "group": "한글 two",
@@ -670,7 +670,7 @@
   },
   {
    "id": "ko-ff1a7c3b",
-   "file": "assets/voice/ko-ff1a7c3b.mp3",
+   "file": "assets/voice/woman/ko-ff1a7c3b.mp3",
    "lang": "ko",
    "text": "토",
    "group": "한글 two",
@@ -678,7 +678,7 @@
   },
   {
    "id": "ko-aa8144ff",
-   "file": "assets/voice/ko-aa8144ff.mp3",
+   "file": "assets/voice/woman/ko-aa8144ff.mp3",
    "lang": "ko",
    "text": "끼",
    "group": "한글 two",
@@ -686,7 +686,7 @@
   },
   {
    "id": "ko-4ac9c501",
-   "file": "assets/voice/ko-4ac9c501.mp3",
+   "file": "assets/voice/woman/ko-4ac9c501.mp3",
    "lang": "ko",
    "text": "오리를 찾아요",
    "group": "한글 two",
@@ -694,7 +694,7 @@
   },
   {
    "id": "ko-37132c31",
-   "file": "assets/voice/ko-37132c31.mp3",
+   "file": "assets/voice/woman/ko-37132c31.mp3",
    "lang": "ko",
    "text": "오리",
    "group": "한글 two",
@@ -702,7 +702,7 @@
   },
   {
    "id": "ko-fa8fedef",
-   "file": "assets/voice/ko-fa8fedef.mp3",
+   "file": "assets/voice/woman/ko-fa8fedef.mp3",
    "lang": "ko",
    "text": "리",
    "group": "한글 two",
@@ -710,7 +710,7 @@
   },
   {
    "id": "ko-f93aac99",
-   "file": "assets/voice/ko-f93aac99.mp3",
+   "file": "assets/voice/woman/ko-f93aac99.mp3",
    "lang": "ko",
    "text": "고래를 찾아요",
    "group": "한글 two",
@@ -718,7 +718,7 @@
   },
   {
    "id": "ko-106dddd9",
-   "file": "assets/voice/ko-106dddd9.mp3",
+   "file": "assets/voice/woman/ko-106dddd9.mp3",
    "lang": "ko",
    "text": "고래",
    "group": "한글 two",
@@ -726,7 +726,7 @@
   },
   {
    "id": "ko-3eae41fb",
-   "file": "assets/voice/ko-3eae41fb.mp3",
+   "file": "assets/voice/woman/ko-3eae41fb.mp3",
    "lang": "ko",
    "text": "고",
    "group": "한글 two",
@@ -734,7 +734,7 @@
   },
   {
    "id": "ko-c6862a13",
-   "file": "assets/voice/ko-c6862a13.mp3",
+   "file": "assets/voice/woman/ko-c6862a13.mp3",
    "lang": "ko",
    "text": "래",
    "group": "한글 two",
@@ -742,7 +742,7 @@
   },
   {
    "id": "ko-c4e42e3d",
-   "file": "assets/voice/ko-c4e42e3d.mp3",
+   "file": "assets/voice/woman/ko-c4e42e3d.mp3",
    "lang": "ko",
    "text": "아기를 찾아요",
    "group": "한글 two",
@@ -750,7 +750,7 @@
   },
   {
    "id": "ko-4af7f3f5",
-   "file": "assets/voice/ko-4af7f3f5.mp3",
+   "file": "assets/voice/woman/ko-4af7f3f5.mp3",
    "lang": "ko",
    "text": "아기",
    "group": "한글 two",
@@ -758,7 +758,7 @@
   },
   {
    "id": "ko-a3396767",
-   "file": "assets/voice/ko-a3396767.mp3",
+   "file": "assets/voice/woman/ko-a3396767.mp3",
    "lang": "ko",
    "text": "아",
    "group": "한글 two",
@@ -766,7 +766,7 @@
   },
   {
    "id": "ko-d00b0451",
-   "file": "assets/voice/ko-d00b0451.mp3",
+   "file": "assets/voice/woman/ko-d00b0451.mp3",
    "lang": "ko",
    "text": "가지를 찾아요",
    "group": "한글 two",
@@ -774,7 +774,7 @@
   },
   {
    "id": "ko-a403ec01",
-   "file": "assets/voice/ko-a403ec01.mp3",
+   "file": "assets/voice/woman/ko-a403ec01.mp3",
    "lang": "ko",
    "text": "가지",
    "group": "한글 two",
@@ -782,7 +782,7 @@
   },
   {
    "id": "ko-5eace15b",
-   "file": "assets/voice/ko-5eace15b.mp3",
+   "file": "assets/voice/woman/ko-5eace15b.mp3",
    "lang": "ko",
    "text": "가",
    "group": "한글 two",
@@ -790,7 +790,7 @@
   },
   {
    "id": "ko-c73e23e1",
-   "file": "assets/voice/ko-c73e23e1.mp3",
+   "file": "assets/voice/woman/ko-c73e23e1.mp3",
    "lang": "ko",
    "text": "기타를 찾아요",
    "group": "한글 two",
@@ -798,7 +798,7 @@
   },
   {
    "id": "ko-7f11c211",
-   "file": "assets/voice/ko-7f11c211.mp3",
+   "file": "assets/voice/woman/ko-7f11c211.mp3",
    "lang": "ko",
    "text": "기타",
    "group": "한글 two",
@@ -806,7 +806,7 @@
   },
   {
    "id": "ko-1f191b9b",
-   "file": "assets/voice/ko-1f191b9b.mp3",
+   "file": "assets/voice/woman/ko-1f191b9b.mp3",
    "lang": "ko",
    "text": "타",
    "group": "한글 two",
@@ -814,7 +814,7 @@
   },
   {
    "id": "ko-04de52e5",
-   "file": "assets/voice/ko-04de52e5.mp3",
+   "file": "assets/voice/woman/ko-04de52e5.mp3",
    "lang": "ko",
    "text": "구두를 찾아요",
    "group": "한글 two",
@@ -822,7 +822,7 @@
   },
   {
    "id": "ko-61946aed",
-   "file": "assets/voice/ko-61946aed.mp3",
+   "file": "assets/voice/woman/ko-61946aed.mp3",
    "lang": "ko",
    "text": "구두",
    "group": "한글 two",
@@ -830,7 +830,7 @@
   },
   {
    "id": "ko-baaf052f",
-   "file": "assets/voice/ko-baaf052f.mp3",
+   "file": "assets/voice/woman/ko-baaf052f.mp3",
    "lang": "ko",
    "text": "구",
    "group": "한글 two",
@@ -838,7 +838,7 @@
   },
   {
    "id": "ko-8e8764eb",
-   "file": "assets/voice/ko-8e8764eb.mp3",
+   "file": "assets/voice/woman/ko-8e8764eb.mp3",
    "lang": "ko",
    "text": "두",
    "group": "한글 two",
@@ -846,7 +846,7 @@
   },
   {
    "id": "ko-dccde699",
-   "file": "assets/voice/ko-dccde699.mp3",
+   "file": "assets/voice/woman/ko-dccde699.mp3",
    "lang": "ko",
    "text": "비누를 찾아요",
    "group": "한글 two",
@@ -854,7 +854,7 @@
   },
   {
    "id": "ko-4c1ba7d9",
-   "file": "assets/voice/ko-4c1ba7d9.mp3",
+   "file": "assets/voice/woman/ko-4c1ba7d9.mp3",
    "lang": "ko",
    "text": "비누",
    "group": "한글 two",
@@ -862,7 +862,7 @@
   },
   {
    "id": "ko-627dada7",
-   "file": "assets/voice/ko-627dada7.mp3",
+   "file": "assets/voice/woman/ko-627dada7.mp3",
    "lang": "ko",
    "text": "누",
    "group": "한글 two",
@@ -870,7 +870,7 @@
   },
   {
    "id": "ko-01af88ef",
-   "file": "assets/voice/ko-01af88ef.mp3",
+   "file": "assets/voice/woman/ko-01af88ef.mp3",
    "lang": "ko",
    "text": "바나나를 찾아요",
    "group": "한글 three",
@@ -878,7 +878,7 @@
   },
   {
    "id": "ko-41b819bf",
-   "file": "assets/voice/ko-41b819bf.mp3",
+   "file": "assets/voice/woman/ko-41b819bf.mp3",
    "lang": "ko",
    "text": "바나나",
    "group": "한글 three",
@@ -886,7 +886,7 @@
   },
   {
    "id": "ko-7ad00243",
-   "file": "assets/voice/ko-7ad00243.mp3",
+   "file": "assets/voice/woman/ko-7ad00243.mp3",
    "lang": "ko",
    "text": "토마토를 찾아요",
    "group": "한글 three",
@@ -894,7 +894,7 @@
   },
   {
    "id": "ko-a1b6e48b",
-   "file": "assets/voice/ko-a1b6e48b.mp3",
+   "file": "assets/voice/woman/ko-a1b6e48b.mp3",
    "lang": "ko",
    "text": "토마토",
    "group": "한글 three",
@@ -902,7 +902,7 @@
   },
   {
    "id": "ko-fb639287",
-   "file": "assets/voice/ko-fb639287.mp3",
+   "file": "assets/voice/woman/ko-fb639287.mp3",
    "lang": "ko",
    "text": "고구마를 찾아요",
    "group": "한글 three",
@@ -910,7 +910,7 @@
   },
   {
    "id": "ko-1e359cc7",
-   "file": "assets/voice/ko-1e359cc7.mp3",
+   "file": "assets/voice/woman/ko-1e359cc7.mp3",
    "lang": "ko",
    "text": "고구마",
    "group": "한글 three",
@@ -918,7 +918,7 @@
   },
   {
    "id": "ko-21ae7bc7",
-   "file": "assets/voice/ko-21ae7bc7.mp3",
+   "file": "assets/voice/woman/ko-21ae7bc7.mp3",
    "lang": "ko",
    "text": "코끼리를 찾아요",
    "group": "한글 three",
@@ -926,7 +926,7 @@
   },
   {
    "id": "ko-bdeb1687",
-   "file": "assets/voice/ko-bdeb1687.mp3",
+   "file": "assets/voice/woman/ko-bdeb1687.mp3",
    "lang": "ko",
    "text": "코끼리",
    "group": "한글 three",
@@ -934,7 +934,7 @@
   },
   {
    "id": "ko-1c07e4af",
-   "file": "assets/voice/ko-1c07e4af.mp3",
+   "file": "assets/voice/woman/ko-1c07e4af.mp3",
    "lang": "ko",
    "text": "개구리를 찾아요",
    "group": "한글 three",
@@ -942,7 +942,7 @@
   },
   {
    "id": "ko-d4bfcaff",
-   "file": "assets/voice/ko-d4bfcaff.mp3",
+   "file": "assets/voice/woman/ko-d4bfcaff.mp3",
    "lang": "ko",
    "text": "개구리",
    "group": "한글 three",
@@ -950,7 +950,7 @@
   },
   {
    "id": "ko-cff7910b",
-   "file": "assets/voice/ko-cff7910b.mp3",
+   "file": "assets/voice/woman/ko-cff7910b.mp3",
    "lang": "ko",
    "text": "너구리를 찾아요",
    "group": "한글 three",
@@ -958,7 +958,7 @@
   },
   {
    "id": "ko-33878503",
-   "file": "assets/voice/ko-33878503.mp3",
+   "file": "assets/voice/woman/ko-33878503.mp3",
    "lang": "ko",
    "text": "너구리",
    "group": "한글 three",
@@ -966,7 +966,7 @@
   },
   {
    "id": "ko-568253c3",
-   "file": "assets/voice/ko-568253c3.mp3",
+   "file": "assets/voice/woman/ko-568253c3.mp3",
    "lang": "ko",
    "text": "너",
    "group": "한글 three",
@@ -974,7 +974,7 @@
   },
   {
    "id": "ko-610ce983",
-   "file": "assets/voice/ko-610ce983.mp3",
+   "file": "assets/voice/woman/ko-610ce983.mp3",
    "lang": "ko",
    "text": "도토리를 찾아요",
    "group": "한글 three",
@@ -982,7 +982,7 @@
   },
   {
    "id": "ko-2f5b644b",
-   "file": "assets/voice/ko-2f5b644b.mp3",
+   "file": "assets/voice/woman/ko-2f5b644b.mp3",
    "lang": "ko",
    "text": "도토리",
    "group": "한글 three",
@@ -990,7 +990,7 @@
   },
   {
    "id": "ko-73734e43",
-   "file": "assets/voice/ko-73734e43.mp3",
+   "file": "assets/voice/woman/ko-73734e43.mp3",
    "lang": "ko",
    "text": "무지개를 찾아요",
    "group": "한글 three",
@@ -998,7 +998,7 @@
   },
   {
    "id": "ko-22ebe08b",
-   "file": "assets/voice/ko-22ebe08b.mp3",
+   "file": "assets/voice/woman/ko-22ebe08b.mp3",
    "lang": "ko",
    "text": "무지개",
    "group": "한글 three",
@@ -1006,7 +1006,7 @@
   },
   {
    "id": "ko-728bf1d7",
-   "file": "assets/voice/ko-728bf1d7.mp3",
+   "file": "assets/voice/woman/ko-728bf1d7.mp3",
    "lang": "ko",
    "text": "무",
    "group": "한글 three",
@@ -1014,7 +1014,7 @@
   },
   {
    "id": "ko-7bc46953",
-   "file": "assets/voice/ko-7bc46953.mp3",
+   "file": "assets/voice/woman/ko-7bc46953.mp3",
    "lang": "ko",
    "text": "피아노를 찾아요",
    "group": "한글 three",
@@ -1022,7 +1022,7 @@
   },
   {
    "id": "ko-70728f9b",
-   "file": "assets/voice/ko-70728f9b.mp3",
+   "file": "assets/voice/woman/ko-70728f9b.mp3",
    "lang": "ko",
    "text": "피아노",
    "group": "한글 three",
@@ -1030,7 +1030,7 @@
   },
   {
    "id": "ko-a682d1b3",
-   "file": "assets/voice/ko-a682d1b3.mp3",
+   "file": "assets/voice/woman/ko-a682d1b3.mp3",
    "lang": "ko",
    "text": "노",
    "group": "한글 three",
@@ -1038,7 +1038,7 @@
   },
   {
    "id": "ko-b57a4d0f",
-   "file": "assets/voice/ko-b57a4d0f.mp3",
+   "file": "assets/voice/woman/ko-b57a4d0f.mp3",
    "lang": "ko",
    "text": "카메라를 찾아요",
    "group": "한글 three",
@@ -1046,7 +1046,7 @@
   },
   {
    "id": "ko-35fe435f",
-   "file": "assets/voice/ko-35fe435f.mp3",
+   "file": "assets/voice/woman/ko-35fe435f.mp3",
    "lang": "ko",
    "text": "카메라",
    "group": "한글 three",
@@ -1054,7 +1054,7 @@
   },
   {
    "id": "ko-b3415f97",
-   "file": "assets/voice/ko-b3415f97.mp3",
+   "file": "assets/voice/woman/ko-b3415f97.mp3",
    "lang": "ko",
    "text": "카",
    "group": "한글 three",
@@ -1062,7 +1062,7 @@
   },
   {
    "id": "ko-928a9137",
-   "file": "assets/voice/ko-928a9137.mp3",
+   "file": "assets/voice/woman/ko-928a9137.mp3",
    "lang": "ko",
    "text": "메",
    "group": "한글 three",
@@ -1070,7 +1070,7 @@
   },
   {
    "id": "ko-aa85fdff",
-   "file": "assets/voice/ko-aa85fdff.mp3",
+   "file": "assets/voice/woman/ko-aa85fdff.mp3",
    "lang": "ko",
    "text": "라",
    "group": "한글 three",
@@ -1078,7 +1078,7 @@
   },
   {
    "id": "ko-f44ce97f",
-   "file": "assets/voice/ko-f44ce97f.mp3",
+   "file": "assets/voice/woman/ko-f44ce97f.mp3",
    "lang": "ko",
    "text": "라디오를 찾아요",
    "group": "한글 three",
@@ -1086,7 +1086,7 @@
   },
   {
    "id": "ko-cc1bec4f",
-   "file": "assets/voice/ko-cc1bec4f.mp3",
+   "file": "assets/voice/woman/ko-cc1bec4f.mp3",
    "lang": "ko",
    "text": "라디오",
    "group": "한글 three",
@@ -1094,7 +1094,7 @@
   },
   {
    "id": "ko-52889977",
-   "file": "assets/voice/ko-52889977.mp3",
+   "file": "assets/voice/woman/ko-52889977.mp3",
    "lang": "ko",
    "text": "디",
    "group": "한글 three",
@@ -1102,7 +1102,7 @@
   },
   {
    "id": "ko-26e78ab0",
-   "file": "assets/voice/ko-26e78ab0.mp3",
+   "file": "assets/voice/woman/ko-26e78ab0.mp3",
    "lang": "ko",
    "text": "수박을 찾아요",
    "group": "한글 batchim",
@@ -1110,7 +1110,7 @@
   },
   {
    "id": "ko-928369f2",
-   "file": "assets/voice/ko-928369f2.mp3",
+   "file": "assets/voice/woman/ko-928369f2.mp3",
    "lang": "ko",
    "text": "수박",
    "group": "한글 batchim",
@@ -1118,7 +1118,7 @@
   },
   {
    "id": "ko-472dd193",
-   "file": "assets/voice/ko-472dd193.mp3",
+   "file": "assets/voice/woman/ko-472dd193.mp3",
    "lang": "ko",
    "text": "수",
    "group": "한글 batchim",
@@ -1126,7 +1126,7 @@
   },
   {
    "id": "ko-51939ce4",
-   "file": "assets/voice/ko-51939ce4.mp3",
+   "file": "assets/voice/woman/ko-51939ce4.mp3",
    "lang": "ko",
    "text": "박",
    "group": "한글 batchim",
@@ -1134,7 +1134,7 @@
   },
   {
    "id": "ko-3d38a964",
-   "file": "assets/voice/ko-3d38a964.mp3",
+   "file": "assets/voice/woman/ko-3d38a964.mp3",
    "lang": "ko",
    "text": "사탕을 찾아요",
    "group": "한글 batchim",
@@ -1142,7 +1142,7 @@
   },
   {
    "id": "ko-aae7c14e",
-   "file": "assets/voice/ko-aae7c14e.mp3",
+   "file": "assets/voice/woman/ko-aae7c14e.mp3",
    "lang": "ko",
    "text": "사탕",
    "group": "한글 batchim",
@@ -1150,7 +1150,7 @@
   },
   {
    "id": "ko-12190724",
-   "file": "assets/voice/ko-12190724.mp3",
+   "file": "assets/voice/woman/ko-12190724.mp3",
    "lang": "ko",
    "text": "탕",
    "group": "한글 batchim",
@@ -1158,7 +1158,7 @@
   },
   {
    "id": "ko-302a2719",
-   "file": "assets/voice/ko-302a2719.mp3",
+   "file": "assets/voice/woman/ko-302a2719.mp3",
    "lang": "ko",
    "text": "우산을 찾아요",
    "group": "한글 batchim",
@@ -1166,7 +1166,7 @@
   },
   {
    "id": "ko-4cda3861",
-   "file": "assets/voice/ko-4cda3861.mp3",
+   "file": "assets/voice/woman/ko-4cda3861.mp3",
    "lang": "ko",
    "text": "우산",
    "group": "한글 batchim",
@@ -1174,7 +1174,7 @@
   },
   {
    "id": "ko-ef32000b",
-   "file": "assets/voice/ko-ef32000b.mp3",
+   "file": "assets/voice/woman/ko-ef32000b.mp3",
    "lang": "ko",
    "text": "산",
    "group": "한글 batchim",
@@ -1182,7 +1182,7 @@
   },
   {
    "id": "ko-df4491ed",
-   "file": "assets/voice/ko-df4491ed.mp3",
+   "file": "assets/voice/woman/ko-df4491ed.mp3",
    "lang": "ko",
    "text": "연필을 찾아요",
    "group": "한글 batchim",
@@ -1190,7 +1190,7 @@
   },
   {
    "id": "ko-e83b031d",
-   "file": "assets/voice/ko-e83b031d.mp3",
+   "file": "assets/voice/woman/ko-e83b031d.mp3",
    "lang": "ko",
    "text": "연필",
    "group": "한글 batchim",
@@ -1198,7 +1198,7 @@
   },
   {
    "id": "ko-2f3a43cb",
-   "file": "assets/voice/ko-2f3a43cb.mp3",
+   "file": "assets/voice/woman/ko-2f3a43cb.mp3",
    "lang": "ko",
    "text": "연",
    "group": "한글 batchim",
@@ -1206,7 +1206,7 @@
   },
   {
    "id": "ko-a3203767",
-   "file": "assets/voice/ko-a3203767.mp3",
+   "file": "assets/voice/woman/ko-a3203767.mp3",
    "lang": "ko",
    "text": "필",
    "group": "한글 batchim",
@@ -1214,7 +1214,7 @@
   },
   {
    "id": "ko-d9038c39",
-   "file": "assets/voice/ko-d9038c39.mp3",
+   "file": "assets/voice/woman/ko-d9038c39.mp3",
    "lang": "ko",
    "text": "사슴을 찾아요",
    "group": "한글 batchim",
@@ -1222,7 +1222,7 @@
   },
   {
    "id": "ko-cbfdff41",
-   "file": "assets/voice/ko-cbfdff41.mp3",
+   "file": "assets/voice/woman/ko-cbfdff41.mp3",
    "lang": "ko",
    "text": "사슴",
    "group": "한글 batchim",
@@ -1230,7 +1230,7 @@
   },
   {
    "id": "ko-f32ee057",
-   "file": "assets/voice/ko-f32ee057.mp3",
+   "file": "assets/voice/woman/ko-f32ee057.mp3",
    "lang": "ko",
    "text": "슴",
    "group": "한글 batchim",
@@ -1238,7 +1238,7 @@
   },
   {
    "id": "ko-87445efb",
-   "file": "assets/voice/ko-87445efb.mp3",
+   "file": "assets/voice/woman/ko-87445efb.mp3",
    "lang": "ko",
    "text": "곰을 찾아요",
    "group": "한글 batchim",
@@ -1246,7 +1246,7 @@
   },
   {
    "id": "ko-2eae28cb",
-   "file": "assets/voice/ko-2eae28cb.mp3",
+   "file": "assets/voice/woman/ko-2eae28cb.mp3",
    "lang": "ko",
    "text": "곰",
    "group": "한글 batchim",
@@ -1254,7 +1254,7 @@
   },
   {
    "id": "ko-8ee6914a",
-   "file": "assets/voice/ko-8ee6914a.mp3",
+   "file": "assets/voice/woman/ko-8ee6914a.mp3",
    "lang": "ko",
    "text": "공을 찾아요",
    "group": "한글 batchim",
@@ -1262,7 +1262,7 @@
   },
   {
    "id": "ko-31ae2d84",
-   "file": "assets/voice/ko-31ae2d84.mp3",
+   "file": "assets/voice/woman/ko-31ae2d84.mp3",
    "lang": "ko",
    "text": "공",
    "group": "한글 batchim",
@@ -1270,7 +1270,7 @@
   },
   {
    "id": "ko-7252af04",
-   "file": "assets/voice/ko-7252af04.mp3",
+   "file": "assets/voice/woman/ko-7252af04.mp3",
    "lang": "ko",
    "text": "꽃을 찾아요",
    "group": "한글 batchim",
@@ -1278,7 +1278,7 @@
   },
   {
    "id": "ko-9fabb4ae",
-   "file": "assets/voice/ko-9fabb4ae.mp3",
+   "file": "assets/voice/woman/ko-9fabb4ae.mp3",
    "lang": "ko",
    "text": "꽃",
    "group": "한글 batchim",
@@ -1286,7 +1286,7 @@
   },
   {
    "id": "ko-e343f78f",
-   "file": "assets/voice/ko-e343f78f.mp3",
+   "file": "assets/voice/woman/ko-e343f78f.mp3",
    "lang": "ko",
    "text": "별을 찾아요",
    "group": "한글 batchim",
@@ -1294,7 +1294,7 @@
   },
   {
    "id": "ko-2294e5e7",
-   "file": "assets/voice/ko-2294e5e7.mp3",
+   "file": "assets/voice/woman/ko-2294e5e7.mp3",
    "lang": "ko",
    "text": "별",
    "group": "한글 batchim",
@@ -1302,7 +1302,7 @@
   },
   {
    "id": "ko-c3e93517",
-   "file": "assets/voice/ko-c3e93517.mp3",
+   "file": "assets/voice/woman/ko-c3e93517.mp3",
    "lang": "ko",
    "text": "달을 찾아요",
    "group": "한글 batchim",
@@ -1310,7 +1310,7 @@
   },
   {
    "id": "ko-3a7f01af",
-   "file": "assets/voice/ko-3a7f01af.mp3",
+   "file": "assets/voice/woman/ko-3a7f01af.mp3",
    "lang": "ko",
    "text": "달",
    "group": "한글 batchim",
@@ -1318,7 +1318,7 @@
   },
   {
    "id": "ko-cb379c36",
-   "file": "assets/voice/ko-cb379c36.mp3",
+   "file": "assets/voice/woman/ko-cb379c36.mp3",
    "lang": "ko",
    "text": "집을 찾아요",
    "group": "한글 batchim",
@@ -1326,7 +1326,7 @@
   },
   {
    "id": "ko-0e405bd8",
-   "file": "assets/voice/ko-0e405bd8.mp3",
+   "file": "assets/voice/woman/ko-0e405bd8.mp3",
    "lang": "ko",
    "text": "집",
    "group": "한글 batchim",
@@ -1334,7 +1334,7 @@
   },
   {
    "id": "ko-badc9a7a",
-   "file": "assets/voice/ko-badc9a7a.mp3",
+   "file": "assets/voice/woman/ko-badc9a7a.mp3",
    "lang": "ko",
    "text": "책을 찾아요",
    "group": "한글 batchim",
@@ -1342,7 +1342,7 @@
   },
   {
    "id": "ko-a2446ad4",
-   "file": "assets/voice/ko-a2446ad4.mp3",
+   "file": "assets/voice/woman/ko-a2446ad4.mp3",
    "lang": "ko",
    "text": "책",
    "group": "한글 batchim",
@@ -1350,7 +1350,7 @@
   },
   {
    "id": "ko-6a8797ca",
-   "file": "assets/voice/ko-6a8797ca.mp3",
+   "file": "assets/voice/woman/ko-6a8797ca.mp3",
    "lang": "ko",
    "text": "빵을 찾아요",
    "group": "한글 batchim",
@@ -1358,7 +1358,7 @@
   },
   {
    "id": "ko-b1910e04",
-   "file": "assets/voice/ko-b1910e04.mp3",
+   "file": "assets/voice/woman/ko-b1910e04.mp3",
    "lang": "ko",
    "text": "빵",
    "group": "한글 batchim",
@@ -1366,7 +1366,7 @@
   },
   {
    "id": "ko-0d2febb9",
-   "file": "assets/voice/ko-0d2febb9.mp3",
+   "file": "assets/voice/woman/ko-0d2febb9.mp3",
    "lang": "ko",
    "text": "딸기를 찾아요",
    "group": "한글 batchim",
@@ -1374,7 +1374,7 @@
   },
   {
    "id": "ko-2b3bd4f9",
-   "file": "assets/voice/ko-2b3bd4f9.mp3",
+   "file": "assets/voice/woman/ko-2b3bd4f9.mp3",
    "lang": "ko",
    "text": "딸기",
    "group": "한글 batchim",
@@ -1382,7 +1382,7 @@
   },
   {
    "id": "ko-6688b8f3",
-   "file": "assets/voice/ko-6688b8f3.mp3",
+   "file": "assets/voice/woman/ko-6688b8f3.mp3",
    "lang": "ko",
    "text": "딸",
    "group": "한글 batchim",
@@ -1390,7 +1390,7 @@
   },
   {
    "id": "ko-7080f57a",
-   "file": "assets/voice/ko-7080f57a.mp3",
+   "file": "assets/voice/woman/ko-7080f57a.mp3",
    "lang": "ko",
    "text": "당근을 찾아요",
    "group": "한글 batchim",
@@ -1398,7 +1398,7 @@
   },
   {
    "id": "ko-61d3c7d4",
-   "file": "assets/voice/ko-61d3c7d4.mp3",
+   "file": "assets/voice/woman/ko-61d3c7d4.mp3",
    "lang": "ko",
    "text": "당근",
    "group": "한글 batchim",
@@ -1406,7 +1406,7 @@
   },
   {
    "id": "ko-257ee0a0",
-   "file": "assets/voice/ko-257ee0a0.mp3",
+   "file": "assets/voice/woman/ko-257ee0a0.mp3",
    "lang": "ko",
    "text": "당",
    "group": "한글 batchim",
@@ -1414,7 +1414,7 @@
   },
   {
    "id": "ko-2aafb57f",
-   "file": "assets/voice/ko-2aafb57f.mp3",
+   "file": "assets/voice/woman/ko-2aafb57f.mp3",
    "lang": "ko",
    "text": "근",
    "group": "한글 batchim",
@@ -1422,7 +1422,7 @@
   },
   {
    "id": "ko-618fcb36",
-   "file": "assets/voice/ko-618fcb36.mp3",
+   "file": "assets/voice/woman/ko-618fcb36.mp3",
    "lang": "ko",
    "text": "양말을 찾아요",
    "group": "한글 batchim",
@@ -1430,7 +1430,7 @@
   },
   {
    "id": "ko-6bd890d8",
-   "file": "assets/voice/ko-6bd890d8.mp3",
+   "file": "assets/voice/woman/ko-6bd890d8.mp3",
    "lang": "ko",
    "text": "양말",
    "group": "한글 batchim",
@@ -1438,7 +1438,7 @@
   },
   {
    "id": "ko-ce39ab18",
-   "file": "assets/voice/ko-ce39ab18.mp3",
+   "file": "assets/voice/woman/ko-ce39ab18.mp3",
    "lang": "ko",
    "text": "양",
    "group": "한글 batchim",
@@ -1446,7 +1446,7 @@
   },
   {
    "id": "ko-0e900d6b",
-   "file": "assets/voice/ko-0e900d6b.mp3",
+   "file": "assets/voice/woman/ko-0e900d6b.mp3",
    "lang": "ko",
    "text": "말",
    "group": "한글 batchim",
@@ -1454,7 +1454,7 @@
   },
   {
    "id": "ko-2e638d1c",
-   "file": "assets/voice/ko-2e638d1c.mp3",
+   "file": "assets/voice/woman/ko-2e638d1c.mp3",
    "lang": "ko",
    "text": "거북이를 찾아요",
    "group": "한글 batchim",
@@ -1462,7 +1462,7 @@
   },
   {
    "id": "ko-d229653e",
-   "file": "assets/voice/ko-d229653e.mp3",
+   "file": "assets/voice/woman/ko-d229653e.mp3",
    "lang": "ko",
    "text": "거북이",
    "group": "한글 batchim",
@@ -1470,7 +1470,7 @@
   },
   {
    "id": "ko-dd960c48",
-   "file": "assets/voice/ko-dd960c48.mp3",
+   "file": "assets/voice/woman/ko-dd960c48.mp3",
    "lang": "ko",
    "text": "북",
    "group": "한글 batchim",
@@ -1478,7 +1478,7 @@
   },
   {
    "id": "ko-231d5424",
-   "file": "assets/voice/ko-231d5424.mp3",
+   "file": "assets/voice/woman/ko-231d5424.mp3",
    "lang": "ko",
    "text": "호랑이를 찾아요",
    "group": "한글 batchim",
@@ -1486,7 +1486,7 @@
   },
   {
    "id": "ko-428d9db6",
-   "file": "assets/voice/ko-428d9db6.mp3",
+   "file": "assets/voice/woman/ko-428d9db6.mp3",
    "lang": "ko",
    "text": "호랑이",
    "group": "한글 batchim",
@@ -1494,7 +1494,7 @@
   },
   {
    "id": "ko-671b1ff3",
-   "file": "assets/voice/ko-671b1ff3.mp3",
+   "file": "assets/voice/woman/ko-671b1ff3.mp3",
    "lang": "ko",
    "text": "호",
    "group": "한글 batchim",
@@ -1502,7 +1502,7 @@
   },
   {
    "id": "ko-cd863518",
-   "file": "assets/voice/ko-cd863518.mp3",
+   "file": "assets/voice/woman/ko-cd863518.mp3",
    "lang": "ko",
    "text": "랑",
    "group": "한글 batchim",
@@ -1510,7 +1510,7 @@
   },
   {
    "id": "ko-849c9d4e",
-   "file": "assets/voice/ko-849c9d4e.mp3",
+   "file": "assets/voice/woman/ko-849c9d4e.mp3",
    "lang": "ko",
    "text": "병아리를 찾아요",
    "group": "한글 batchim",
@@ -1518,7 +1518,7 @@
   },
   {
    "id": "ko-e9277b28",
-   "file": "assets/voice/ko-e9277b28.mp3",
+   "file": "assets/voice/woman/ko-e9277b28.mp3",
    "lang": "ko",
    "text": "병아리",
    "group": "한글 batchim",
@@ -1526,7 +1526,7 @@
   },
   {
    "id": "ko-0d94c4d8",
-   "file": "assets/voice/ko-0d94c4d8.mp3",
+   "file": "assets/voice/woman/ko-0d94c4d8.mp3",
    "lang": "ko",
    "text": "병",
    "group": "한글 batchim",
@@ -1534,7 +1534,7 @@
   },
   {
    "id": "ko-eac77cfc",
-   "file": "assets/voice/ko-eac77cfc.mp3",
+   "file": "assets/voice/woman/ko-eac77cfc.mp3",
    "lang": "ko",
    "text": "고양이를 찾아요",
    "group": "한글 batchim",
@@ -1542,7 +1542,7 @@
   },
   {
    "id": "ko-71ebfa9e",
-   "file": "assets/voice/ko-71ebfa9e.mp3",
+   "file": "assets/voice/woman/ko-71ebfa9e.mp3",
    "lang": "ko",
    "text": "고양이",
    "group": "한글 batchim",
@@ -1550,7 +1550,7 @@
   },
   {
    "id": "ko-4e097db6",
-   "file": "assets/voice/ko-4e097db6.mp3",
+   "file": "assets/voice/woman/ko-4e097db6.mp3",
    "lang": "ko",
    "text": "강아지를 찾아요",
    "group": "한글 batchim",
@@ -1558,7 +1558,7 @@
   },
   {
    "id": "ko-90a16f60",
-   "file": "assets/voice/ko-90a16f60.mp3",
+   "file": "assets/voice/woman/ko-90a16f60.mp3",
    "lang": "ko",
    "text": "강아지",
    "group": "한글 batchim",
@@ -1566,7 +1566,7 @@
   },
   {
    "id": "ko-51accce4",
-   "file": "assets/voice/ko-51accce4.mp3",
+   "file": "assets/voice/woman/ko-51accce4.mp3",
    "lang": "ko",
    "text": "강",
    "group": "한글 batchim",
@@ -1574,7 +1574,7 @@
   },
   {
    "id": "ko-826aa1a0",
-   "file": "assets/voice/ko-826aa1a0.mp3",
+   "file": "assets/voice/woman/ko-826aa1a0.mp3",
    "lang": "ko",
    "text": "자동차를 찾아요",
    "group": "한글 batchim",
@@ -1582,7 +1582,7 @@
   },
   {
    "id": "ko-12d93dfa",
-   "file": "assets/voice/ko-12d93dfa.mp3",
+   "file": "assets/voice/woman/ko-12d93dfa.mp3",
    "lang": "ko",
    "text": "자동차",
    "group": "한글 batchim",
@@ -1590,7 +1590,7 @@
   },
   {
    "id": "ko-05804140",
-   "file": "assets/voice/ko-05804140.mp3",
+   "file": "assets/voice/woman/ko-05804140.mp3",
    "lang": "ko",
    "text": "동",
    "group": "한글 batchim",
@@ -1598,7 +1598,7 @@
   },
   {
    "id": "ko-1600ea0c",
-   "file": "assets/voice/ko-1600ea0c.mp3",
+   "file": "assets/voice/woman/ko-1600ea0c.mp3",
    "lang": "ko",
    "text": "비행기를 찾아요",
    "group": "한글 batchim",
@@ -1606,7 +1606,7 @@
   },
   {
    "id": "ko-e96ce56e",
-   "file": "assets/voice/ko-e96ce56e.mp3",
+   "file": "assets/voice/woman/ko-e96ce56e.mp3",
    "lang": "ko",
    "text": "비행기",
    "group": "한글 batchim",
@@ -1614,7 +1614,7 @@
   },
   {
    "id": "ko-d62087b0",
-   "file": "assets/voice/ko-d62087b0.mp3",
+   "file": "assets/voice/woman/ko-d62087b0.mp3",
    "lang": "ko",
    "text": "행",
    "group": "한글 batchim",
@@ -1622,7 +1622,7 @@
   },
   {
    "id": "ko-26b01e03",
-   "file": "assets/voice/ko-26b01e03.mp3",
+   "file": "assets/voice/woman/ko-26b01e03.mp3",
    "lang": "ko",
    "text": "햄버거를 찾아요",
    "group": "한글 batchim",
@@ -1630,7 +1630,7 @@
   },
   {
    "id": "ko-3bab92cb",
-   "file": "assets/voice/ko-3bab92cb.mp3",
+   "file": "assets/voice/woman/ko-3bab92cb.mp3",
    "lang": "ko",
    "text": "햄버거",
    "group": "한글 batchim",
@@ -1638,7 +1638,7 @@
   },
   {
    "id": "ko-e3209c27",
-   "file": "assets/voice/ko-e3209c27.mp3",
+   "file": "assets/voice/woman/ko-e3209c27.mp3",
    "lang": "ko",
    "text": "햄",
    "group": "한글 batchim",
@@ -1646,7 +1646,7 @@
   },
   {
    "id": "ko-e4aad15b",
-   "file": "assets/voice/ko-e4aad15b.mp3",
+   "file": "assets/voice/woman/ko-e4aad15b.mp3",
    "lang": "ko",
    "text": "다람쥐를 찾아요",
    "group": "한글 batchim",
@@ -1654,7 +1654,7 @@
   },
   {
    "id": "ko-eaddf8d3",
-   "file": "assets/voice/ko-eaddf8d3.mp3",
+   "file": "assets/voice/woman/ko-eaddf8d3.mp3",
    "lang": "ko",
    "text": "다람쥐",
    "group": "한글 batchim",
@@ -1662,7 +1662,7 @@
   },
   {
    "id": "ko-427f0e47",
-   "file": "assets/voice/ko-427f0e47.mp3",
+   "file": "assets/voice/woman/ko-427f0e47.mp3",
    "lang": "ko",
    "text": "다",
    "group": "한글 batchim",
@@ -1670,7 +1670,7 @@
   },
   {
    "id": "ko-da86498f",
-   "file": "assets/voice/ko-da86498f.mp3",
+   "file": "assets/voice/woman/ko-da86498f.mp3",
    "lang": "ko",
    "text": "람",
    "group": "한글 batchim",
@@ -1678,7 +1678,7 @@
   },
   {
    "id": "ko-8f3f93eb",
-   "file": "assets/voice/ko-8f3f93eb.mp3",
+   "file": "assets/voice/woman/ko-8f3f93eb.mp3",
    "lang": "ko",
    "text": "쥐",
    "group": "한글 batchim",
@@ -1686,7 +1686,7 @@
   },
   {
    "id": "ko-30837261",
-   "file": "assets/voice/ko-30837261.mp3",
+   "file": "assets/voice/woman/ko-30837261.mp3",
    "lang": "ko",
    "text": "하나를 찾아요",
    "group": "숫자 찾기",
@@ -1694,7 +1694,7 @@
   },
   {
    "id": "ko-8387a091",
-   "file": "assets/voice/ko-8387a091.mp3",
+   "file": "assets/voice/woman/ko-8387a091.mp3",
    "lang": "ko",
    "text": "하나",
    "group": "숫자 찾기",
@@ -1702,7 +1702,7 @@
   },
   {
    "id": "ko-934be2a3",
-   "file": "assets/voice/ko-934be2a3.mp3",
+   "file": "assets/voice/woman/ko-934be2a3.mp3",
    "lang": "ko",
    "text": "둘을 찾아요",
    "group": "숫자 찾기",
@@ -1710,7 +1710,7 @@
   },
   {
    "id": "ko-86875853",
-   "file": "assets/voice/ko-86875853.mp3",
+   "file": "assets/voice/woman/ko-86875853.mp3",
    "lang": "ko",
    "text": "둘",
    "group": "숫자 찾기",
@@ -1718,7 +1718,7 @@
   },
   {
    "id": "ko-0979c94c",
-   "file": "assets/voice/ko-0979c94c.mp3",
+   "file": "assets/voice/woman/ko-0979c94c.mp3",
    "lang": "ko",
    "text": "셋을 찾아요",
    "group": "숫자 찾기",
@@ -1726,7 +1726,7 @@
   },
   {
    "id": "ko-98330a16",
-   "file": "assets/voice/ko-98330a16.mp3",
+   "file": "assets/voice/woman/ko-98330a16.mp3",
    "lang": "ko",
    "text": "셋",
    "group": "숫자 찾기",
@@ -1734,7 +1734,7 @@
   },
   {
    "id": "ko-d286fc88",
-   "file": "assets/voice/ko-d286fc88.mp3",
+   "file": "assets/voice/woman/ko-d286fc88.mp3",
    "lang": "ko",
    "text": "넷을 찾아요",
    "group": "숫자 찾기",
@@ -1742,7 +1742,7 @@
   },
   {
    "id": "ko-7382816a",
-   "file": "assets/voice/ko-7382816a.mp3",
+   "file": "assets/voice/woman/ko-7382816a.mp3",
    "lang": "ko",
    "text": "넷",
    "group": "숫자 찾기",
@@ -1750,7 +1750,7 @@
   },
   {
    "id": "ko-d6b56456",
-   "file": "assets/voice/ko-d6b56456.mp3",
+   "file": "assets/voice/woman/ko-d6b56456.mp3",
    "lang": "ko",
    "text": "다섯을 찾아요",
    "group": "숫자 찾기",
@@ -1758,7 +1758,7 @@
   },
   {
    "id": "ko-173380b8",
-   "file": "assets/voice/ko-173380b8.mp3",
+   "file": "assets/voice/woman/ko-173380b8.mp3",
    "lang": "ko",
    "text": "다섯",
    "group": "숫자 찾기",
@@ -1766,7 +1766,7 @@
   },
   {
    "id": "ko-1b74bede",
-   "file": "assets/voice/ko-1b74bede.mp3",
+   "file": "assets/voice/woman/ko-1b74bede.mp3",
    "lang": "ko",
    "text": "여섯을 찾아요",
    "group": "숫자 찾기",
@@ -1774,7 +1774,7 @@
   },
   {
    "id": "ko-bd3c7e80",
-   "file": "assets/voice/ko-bd3c7e80.mp3",
+   "file": "assets/voice/woman/ko-bd3c7e80.mp3",
    "lang": "ko",
    "text": "여섯",
    "group": "숫자 찾기",
@@ -1782,7 +1782,7 @@
   },
   {
    "id": "ko-9bb50568",
-   "file": "assets/voice/ko-9bb50568.mp3",
+   "file": "assets/voice/woman/ko-9bb50568.mp3",
    "lang": "ko",
    "text": "일곱을 찾아요",
    "group": "숫자 찾기",
@@ -1790,7 +1790,7 @@
   },
   {
    "id": "ko-9564490a",
-   "file": "assets/voice/ko-9564490a.mp3",
+   "file": "assets/voice/woman/ko-9564490a.mp3",
    "lang": "ko",
    "text": "일곱",
    "group": "숫자 찾기",
@@ -1798,7 +1798,7 @@
   },
   {
    "id": "ko-0f78058e",
-   "file": "assets/voice/ko-0f78058e.mp3",
+   "file": "assets/voice/woman/ko-0f78058e.mp3",
    "lang": "ko",
    "text": "여덟을 찾아요",
    "group": "숫자 찾기",
@@ -1806,7 +1806,7 @@
   },
   {
    "id": "ko-2db7f8d0",
-   "file": "assets/voice/ko-2db7f8d0.mp3",
+   "file": "assets/voice/woman/ko-2db7f8d0.mp3",
    "lang": "ko",
    "text": "여덟",
    "group": "숫자 찾기",
@@ -1814,7 +1814,7 @@
   },
   {
    "id": "ko-1e0f6288",
-   "file": "assets/voice/ko-1e0f6288.mp3",
+   "file": "assets/voice/woman/ko-1e0f6288.mp3",
    "lang": "ko",
    "text": "아홉을 찾아요",
    "group": "숫자 찾기",
@@ -1822,7 +1822,7 @@
   },
   {
    "id": "ko-21d1eb6a",
-   "file": "assets/voice/ko-21d1eb6a.mp3",
+   "file": "assets/voice/woman/ko-21d1eb6a.mp3",
    "lang": "ko",
    "text": "아홉",
    "group": "숫자 찾기",
@@ -1830,7 +1830,7 @@
   },
   {
    "id": "ko-eb2ee3df",
-   "file": "assets/voice/ko-eb2ee3df.mp3",
+   "file": "assets/voice/woman/ko-eb2ee3df.mp3",
    "lang": "ko",
    "text": "열을 찾아요",
    "group": "숫자 찾기",
@@ -1838,7 +1838,7 @@
   },
   {
    "id": "ko-333a4a17",
-   "file": "assets/voice/ko-333a4a17.mp3",
+   "file": "assets/voice/woman/ko-333a4a17.mp3",
    "lang": "ko",
    "text": "열",
    "group": "숫자 찾기",
@@ -1846,7 +1846,7 @@
   },
   {
    "id": "ko-4a85ea23",
-   "file": "assets/voice/ko-4a85ea23.mp3",
+   "file": "assets/voice/woman/ko-4a85ea23.mp3",
    "lang": "ko",
    "text": "하나부터 셋까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -1854,7 +1854,7 @@
   },
   {
    "id": "ko-e5f81e18",
-   "file": "assets/voice/ko-e5f81e18.mp3",
+   "file": "assets/voice/woman/ko-e5f81e18.mp3",
    "lang": "ko",
    "text": "하나, 둘, 셋",
    "group": "숫자 차례로",
@@ -1862,7 +1862,7 @@
   },
   {
    "id": "ko-69dc111d",
-   "file": "assets/voice/ko-69dc111d.mp3",
+   "file": "assets/voice/woman/ko-69dc111d.mp3",
    "lang": "ko",
    "text": "둘부터 넷까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -1870,7 +1870,7 @@
   },
   {
    "id": "ko-1698061d",
-   "file": "assets/voice/ko-1698061d.mp3",
+   "file": "assets/voice/woman/ko-1698061d.mp3",
    "lang": "ko",
    "text": "둘, 셋, 넷",
    "group": "숫자 차례로",
@@ -1878,7 +1878,7 @@
   },
   {
    "id": "ko-1aa3e19c",
-   "file": "assets/voice/ko-1aa3e19c.mp3",
+   "file": "assets/voice/woman/ko-1aa3e19c.mp3",
    "lang": "ko",
    "text": "셋부터 다섯까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -1886,7 +1886,7 @@
   },
   {
    "id": "ko-5c2d8f9e",
-   "file": "assets/voice/ko-5c2d8f9e.mp3",
+   "file": "assets/voice/woman/ko-5c2d8f9e.mp3",
    "lang": "ko",
    "text": "셋, 넷, 다섯",
    "group": "숫자 차례로",
@@ -1894,7 +1894,7 @@
   },
   {
    "id": "ko-c90a7b20",
-   "file": "assets/voice/ko-c90a7b20.mp3",
+   "file": "assets/voice/woman/ko-c90a7b20.mp3",
    "lang": "ko",
    "text": "넷부터 여섯까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -1902,7 +1902,7 @@
   },
   {
    "id": "ko-826552e2",
-   "file": "assets/voice/ko-826552e2.mp3",
+   "file": "assets/voice/woman/ko-826552e2.mp3",
    "lang": "ko",
    "text": "넷, 다섯, 여섯",
    "group": "숫자 차례로",
@@ -1910,7 +1910,7 @@
   },
   {
    "id": "ko-4420b29c",
-   "file": "assets/voice/ko-4420b29c.mp3",
+   "file": "assets/voice/woman/ko-4420b29c.mp3",
    "lang": "ko",
    "text": "다섯부터 일곱까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -1918,7 +1918,7 @@
   },
   {
    "id": "ko-fff89532",
-   "file": "assets/voice/ko-fff89532.mp3",
+   "file": "assets/voice/woman/ko-fff89532.mp3",
    "lang": "ko",
    "text": "다섯, 여섯, 일곱",
    "group": "숫자 차례로",
@@ -1926,7 +1926,7 @@
   },
   {
    "id": "ko-ba07188e",
-   "file": "assets/voice/ko-ba07188e.mp3",
+   "file": "assets/voice/woman/ko-ba07188e.mp3",
    "lang": "ko",
    "text": "여섯부터 여덟까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -1934,7 +1934,7 @@
   },
   {
    "id": "ko-c77ace3a",
-   "file": "assets/voice/ko-c77ace3a.mp3",
+   "file": "assets/voice/woman/ko-c77ace3a.mp3",
    "lang": "ko",
    "text": "여섯, 일곱, 여덟",
    "group": "숫자 차례로",
@@ -1942,7 +1942,7 @@
   },
   {
    "id": "ko-a5f76912",
-   "file": "assets/voice/ko-a5f76912.mp3",
+   "file": "assets/voice/woman/ko-a5f76912.mp3",
    "lang": "ko",
    "text": "일곱부터 아홉까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -1950,7 +1950,7 @@
   },
   {
    "id": "ko-c7d8e690",
-   "file": "assets/voice/ko-c7d8e690.mp3",
+   "file": "assets/voice/woman/ko-c7d8e690.mp3",
    "lang": "ko",
    "text": "일곱, 여덟, 아홉",
    "group": "숫자 차례로",
@@ -1958,7 +1958,7 @@
   },
   {
    "id": "ko-8b74032f",
-   "file": "assets/voice/ko-8b74032f.mp3",
+   "file": "assets/voice/woman/ko-8b74032f.mp3",
    "lang": "ko",
    "text": "여덟부터 열까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -1966,7 +1966,7 @@
   },
   {
    "id": "ko-2ee39d59",
-   "file": "assets/voice/ko-2ee39d59.mp3",
+   "file": "assets/voice/woman/ko-2ee39d59.mp3",
    "lang": "ko",
    "text": "여덟, 아홉, 열",
    "group": "숫자 차례로",
@@ -1974,7 +1974,7 @@
   },
   {
    "id": "ko-2ffa82f7",
-   "file": "assets/voice/ko-2ffa82f7.mp3",
+   "file": "assets/voice/woman/ko-2ffa82f7.mp3",
    "lang": "ko",
    "text": "하나부터 넷까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -1982,7 +1982,7 @@
   },
   {
    "id": "ko-27b75239",
-   "file": "assets/voice/ko-27b75239.mp3",
+   "file": "assets/voice/woman/ko-27b75239.mp3",
    "lang": "ko",
    "text": "하나, 둘, 셋, 넷",
    "group": "숫자 차례로",
@@ -1990,7 +1990,7 @@
   },
   {
    "id": "ko-57823733",
-   "file": "assets/voice/ko-57823733.mp3",
+   "file": "assets/voice/woman/ko-57823733.mp3",
    "lang": "ko",
    "text": "둘부터 다섯까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -1998,7 +1998,7 @@
   },
   {
    "id": "ko-f67faf58",
-   "file": "assets/voice/ko-f67faf58.mp3",
+   "file": "assets/voice/woman/ko-f67faf58.mp3",
    "lang": "ko",
    "text": "둘, 셋, 넷, 다섯",
    "group": "숫자 차례로",
@@ -2006,7 +2006,7 @@
   },
   {
    "id": "ko-496bde44",
-   "file": "assets/voice/ko-496bde44.mp3",
+   "file": "assets/voice/woman/ko-496bde44.mp3",
    "lang": "ko",
    "text": "셋부터 여섯까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -2014,7 +2014,7 @@
   },
   {
    "id": "ko-d5c6bd7f",
-   "file": "assets/voice/ko-d5c6bd7f.mp3",
+   "file": "assets/voice/woman/ko-d5c6bd7f.mp3",
    "lang": "ko",
    "text": "셋, 넷, 다섯, 여섯",
    "group": "숫자 차례로",
@@ -2022,7 +2022,7 @@
   },
   {
    "id": "ko-186c2322",
-   "file": "assets/voice/ko-186c2322.mp3",
+   "file": "assets/voice/woman/ko-186c2322.mp3",
    "lang": "ko",
    "text": "넷부터 일곱까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -2030,7 +2030,7 @@
   },
   {
    "id": "ko-b57710d5",
-   "file": "assets/voice/ko-b57710d5.mp3",
+   "file": "assets/voice/woman/ko-b57710d5.mp3",
    "lang": "ko",
    "text": "넷, 다섯, 여섯, 일곱",
    "group": "숫자 차례로",
@@ -2038,7 +2038,7 @@
   },
   {
    "id": "ko-00cb3f26",
-   "file": "assets/voice/ko-00cb3f26.mp3",
+   "file": "assets/voice/woman/ko-00cb3f26.mp3",
    "lang": "ko",
    "text": "다섯부터 여덟까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -2046,7 +2046,7 @@
   },
   {
    "id": "ko-43c29f7b",
-   "file": "assets/voice/ko-43c29f7b.mp3",
+   "file": "assets/voice/woman/ko-43c29f7b.mp3",
    "lang": "ko",
    "text": "다섯, 여섯, 일곱, 여덟",
    "group": "숫자 차례로",
@@ -2054,7 +2054,7 @@
   },
   {
    "id": "ko-28355414",
-   "file": "assets/voice/ko-28355414.mp3",
+   "file": "assets/voice/woman/ko-28355414.mp3",
    "lang": "ko",
    "text": "여섯부터 아홉까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -2062,7 +2062,7 @@
   },
   {
    "id": "ko-c9490d1d",
-   "file": "assets/voice/ko-c9490d1d.mp3",
+   "file": "assets/voice/woman/ko-c9490d1d.mp3",
    "lang": "ko",
    "text": "여섯, 일곱, 여덟, 아홉",
    "group": "숫자 차례로",
@@ -2070,7 +2070,7 @@
   },
   {
    "id": "ko-0392d219",
-   "file": "assets/voice/ko-0392d219.mp3",
+   "file": "assets/voice/woman/ko-0392d219.mp3",
    "lang": "ko",
    "text": "일곱부터 열까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -2078,7 +2078,7 @@
   },
   {
    "id": "ko-d7af2858",
-   "file": "assets/voice/ko-d7af2858.mp3",
+   "file": "assets/voice/woman/ko-d7af2858.mp3",
    "lang": "ko",
    "text": "일곱, 여덟, 아홉, 열",
    "group": "숫자 차례로",
@@ -2086,7 +2086,7 @@
   },
   {
    "id": "ko-1285f261",
-   "file": "assets/voice/ko-1285f261.mp3",
+   "file": "assets/voice/woman/ko-1285f261.mp3",
    "lang": "ko",
    "text": "하나부터 다섯까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -2094,7 +2094,7 @@
   },
   {
    "id": "ko-6e47149c",
-   "file": "assets/voice/ko-6e47149c.mp3",
+   "file": "assets/voice/woman/ko-6e47149c.mp3",
    "lang": "ko",
    "text": "하나, 둘, 셋, 넷, 다섯",
    "group": "숫자 차례로",
@@ -2102,7 +2102,7 @@
   },
   {
    "id": "ko-875e8adb",
-   "file": "assets/voice/ko-875e8adb.mp3",
+   "file": "assets/voice/woman/ko-875e8adb.mp3",
    "lang": "ko",
    "text": "둘부터 여섯까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -2110,7 +2110,7 @@
   },
   {
    "id": "ko-307bbaa5",
-   "file": "assets/voice/ko-307bbaa5.mp3",
+   "file": "assets/voice/woman/ko-307bbaa5.mp3",
    "lang": "ko",
    "text": "둘, 셋, 넷, 다섯, 여섯",
    "group": "숫자 차례로",
@@ -2118,7 +2118,7 @@
   },
   {
    "id": "ko-7ed8c78e",
-   "file": "assets/voice/ko-7ed8c78e.mp3",
+   "file": "assets/voice/woman/ko-7ed8c78e.mp3",
    "lang": "ko",
    "text": "셋부터 일곱까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -2126,7 +2126,7 @@
   },
   {
    "id": "ko-338cb6cc",
-   "file": "assets/voice/ko-338cb6cc.mp3",
+   "file": "assets/voice/woman/ko-338cb6cc.mp3",
    "lang": "ko",
    "text": "셋, 넷, 다섯, 여섯, 일곱",
    "group": "숫자 차례로",
@@ -2134,7 +2134,7 @@
   },
   {
    "id": "ko-abac9f10",
-   "file": "assets/voice/ko-abac9f10.mp3",
+   "file": "assets/voice/woman/ko-abac9f10.mp3",
    "lang": "ko",
    "text": "넷부터 여덟까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -2142,7 +2142,7 @@
   },
   {
    "id": "ko-80bb4d18",
-   "file": "assets/voice/ko-80bb4d18.mp3",
+   "file": "assets/voice/woman/ko-80bb4d18.mp3",
    "lang": "ko",
    "text": "넷, 다섯, 여섯, 일곱, 여덟",
    "group": "숫자 차례로",
@@ -2150,7 +2150,7 @@
   },
   {
    "id": "ko-811f661c",
-   "file": "assets/voice/ko-811f661c.mp3",
+   "file": "assets/voice/woman/ko-811f661c.mp3",
    "lang": "ko",
    "text": "다섯부터 아홉까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -2158,7 +2158,7 @@
   },
   {
    "id": "ko-23dcf1c8",
-   "file": "assets/voice/ko-23dcf1c8.mp3",
+   "file": "assets/voice/woman/ko-23dcf1c8.mp3",
    "lang": "ko",
    "text": "다섯, 여섯, 일곱, 여덟, 아홉",
    "group": "숫자 차례로",
@@ -2166,7 +2166,7 @@
   },
   {
    "id": "ko-269124df",
-   "file": "assets/voice/ko-269124df.mp3",
+   "file": "assets/voice/woman/ko-269124df.mp3",
    "lang": "ko",
    "text": "여섯부터 열까지 차례로 잡아요",
    "group": "숫자 차례로",
@@ -2174,7 +2174,7 @@
   },
   {
    "id": "ko-97f94837",
-   "file": "assets/voice/ko-97f94837.mp3",
+   "file": "assets/voice/woman/ko-97f94837.mp3",
    "lang": "ko",
    "text": "여섯, 일곱, 여덟, 아홉, 열",
    "group": "숫자 차례로",
@@ -2182,7 +2182,7 @@
   },
   {
    "id": "ko-c4232122",
-   "file": "assets/voice/ko-c4232122.mp3",
+   "file": "assets/voice/woman/ko-c4232122.mp3",
    "lang": "ko",
    "text": "하나 더하기 하나는?",
    "group": "숫자 더하기",
@@ -2190,7 +2190,7 @@
   },
   {
    "id": "ko-403c2689",
-   "file": "assets/voice/ko-403c2689.mp3",
+   "file": "assets/voice/woman/ko-403c2689.mp3",
    "lang": "ko",
    "text": "하나 더하기 하나는 둘",
    "group": "숫자 더하기",
@@ -2198,7 +2198,7 @@
   },
   {
    "id": "ko-3df81980",
-   "file": "assets/voice/ko-3df81980.mp3",
+   "file": "assets/voice/woman/ko-3df81980.mp3",
    "lang": "ko",
    "text": "하나 더하기 둘은?",
    "group": "숫자 더하기",
@@ -2206,7 +2206,7 @@
   },
   {
    "id": "ko-6142da72",
-   "file": "assets/voice/ko-6142da72.mp3",
+   "file": "assets/voice/woman/ko-6142da72.mp3",
    "lang": "ko",
    "text": "하나 더하기 둘은 셋",
    "group": "숫자 더하기",
@@ -2214,7 +2214,7 @@
   },
   {
    "id": "ko-a28f190c",
-   "file": "assets/voice/ko-a28f190c.mp3",
+   "file": "assets/voice/woman/ko-a28f190c.mp3",
    "lang": "ko",
    "text": "둘 더하기 하나는?",
    "group": "숫자 더하기",
@@ -2222,7 +2222,7 @@
   },
   {
    "id": "ko-27a9c3be",
-   "file": "assets/voice/ko-27a9c3be.mp3",
+   "file": "assets/voice/woman/ko-27a9c3be.mp3",
    "lang": "ko",
    "text": "둘 더하기 하나는 셋",
    "group": "숫자 더하기",
@@ -2230,7 +2230,7 @@
   },
   {
    "id": "ko-555962b1",
-   "file": "assets/voice/ko-555962b1.mp3",
+   "file": "assets/voice/woman/ko-555962b1.mp3",
    "lang": "ko",
    "text": "하나 더하기 셋은?",
    "group": "숫자 더하기",
@@ -2238,7 +2238,7 @@
   },
   {
    "id": "ko-724c44f1",
-   "file": "assets/voice/ko-724c44f1.mp3",
+   "file": "assets/voice/woman/ko-724c44f1.mp3",
    "lang": "ko",
    "text": "하나 더하기 셋은 넷",
    "group": "숫자 더하기",
@@ -2246,7 +2246,7 @@
   },
   {
    "id": "ko-9b7fb02e",
-   "file": "assets/voice/ko-9b7fb02e.mp3",
+   "file": "assets/voice/woman/ko-9b7fb02e.mp3",
    "lang": "ko",
    "text": "둘 더하기 둘은?",
    "group": "숫자 더하기",
@@ -2254,7 +2254,7 @@
   },
   {
    "id": "ko-e24ed8f8",
-   "file": "assets/voice/ko-e24ed8f8.mp3",
+   "file": "assets/voice/woman/ko-e24ed8f8.mp3",
    "lang": "ko",
    "text": "둘 더하기 둘은 넷",
    "group": "숫자 더하기",
@@ -2262,7 +2262,7 @@
   },
   {
    "id": "ko-3ea08903",
-   "file": "assets/voice/ko-3ea08903.mp3",
+   "file": "assets/voice/woman/ko-3ea08903.mp3",
    "lang": "ko",
    "text": "셋 더하기 하나는?",
    "group": "숫자 더하기",
@@ -2270,7 +2270,7 @@
   },
   {
    "id": "ko-5a3433c7",
-   "file": "assets/voice/ko-5a3433c7.mp3",
+   "file": "assets/voice/woman/ko-5a3433c7.mp3",
    "lang": "ko",
    "text": "셋 더하기 하나는 넷",
    "group": "숫자 더하기",
@@ -2278,7 +2278,7 @@
   },
   {
    "id": "ko-8a548c55",
-   "file": "assets/voice/ko-8a548c55.mp3",
+   "file": "assets/voice/woman/ko-8a548c55.mp3",
    "lang": "ko",
    "text": "하나 더하기 넷은?",
    "group": "숫자 더하기",
@@ -2286,7 +2286,7 @@
   },
   {
    "id": "ko-586bc421",
-   "file": "assets/voice/ko-586bc421.mp3",
+   "file": "assets/voice/woman/ko-586bc421.mp3",
    "lang": "ko",
    "text": "하나 더하기 넷은 다섯",
    "group": "숫자 더하기",
@@ -2294,7 +2294,7 @@
   },
   {
    "id": "ko-5c90f513",
-   "file": "assets/voice/ko-5c90f513.mp3",
+   "file": "assets/voice/woman/ko-5c90f513.mp3",
    "lang": "ko",
    "text": "둘 더하기 셋은?",
    "group": "숫자 더하기",
@@ -2302,7 +2302,7 @@
   },
   {
    "id": "ko-2b9ff54f",
-   "file": "assets/voice/ko-2b9ff54f.mp3",
+   "file": "assets/voice/woman/ko-2b9ff54f.mp3",
    "lang": "ko",
    "text": "둘 더하기 셋은 다섯",
    "group": "숫자 더하기",
@@ -2310,7 +2310,7 @@
   },
   {
    "id": "ko-5f4f433b",
-   "file": "assets/voice/ko-5f4f433b.mp3",
+   "file": "assets/voice/woman/ko-5f4f433b.mp3",
    "lang": "ko",
    "text": "셋 더하기 둘은?",
    "group": "숫자 더하기",
@@ -2318,7 +2318,7 @@
   },
   {
    "id": "ko-982e6657",
-   "file": "assets/voice/ko-982e6657.mp3",
+   "file": "assets/voice/woman/ko-982e6657.mp3",
    "lang": "ko",
    "text": "셋 더하기 둘은 다섯",
    "group": "숫자 더하기",
@@ -2326,7 +2326,7 @@
   },
   {
    "id": "ko-36386457",
-   "file": "assets/voice/ko-36386457.mp3",
+   "file": "assets/voice/woman/ko-36386457.mp3",
    "lang": "ko",
    "text": "넷 더하기 하나는?",
    "group": "숫자 더하기",
@@ -2334,7 +2334,7 @@
   },
   {
    "id": "ko-6ffb023b",
-   "file": "assets/voice/ko-6ffb023b.mp3",
+   "file": "assets/voice/woman/ko-6ffb023b.mp3",
    "lang": "ko",
    "text": "넷 더하기 하나는 다섯",
    "group": "숫자 더하기",
@@ -2342,7 +2342,7 @@
   },
   {
    "id": "ko-87975b73",
-   "file": "assets/voice/ko-87975b73.mp3",
+   "file": "assets/voice/woman/ko-87975b73.mp3",
    "lang": "ko",
    "text": "하나 더하기 다섯은?",
    "group": "숫자 더하기",
@@ -2350,7 +2350,7 @@
   },
   {
    "id": "ko-e6d4bd97",
-   "file": "assets/voice/ko-e6d4bd97.mp3",
+   "file": "assets/voice/woman/ko-e6d4bd97.mp3",
    "lang": "ko",
    "text": "하나 더하기 다섯은 여섯",
    "group": "숫자 더하기",
@@ -2358,7 +2358,7 @@
   },
   {
    "id": "ko-fb225247",
-   "file": "assets/voice/ko-fb225247.mp3",
+   "file": "assets/voice/woman/ko-fb225247.mp3",
    "lang": "ko",
    "text": "둘 더하기 넷은?",
    "group": "숫자 더하기",
@@ -2366,7 +2366,7 @@
   },
   {
    "id": "ko-a29ab823",
-   "file": "assets/voice/ko-a29ab823.mp3",
+   "file": "assets/voice/woman/ko-a29ab823.mp3",
    "lang": "ko",
    "text": "둘 더하기 넷은 여섯",
    "group": "숫자 더하기",
@@ -2374,7 +2374,7 @@
   },
   {
    "id": "ko-fc6756b6",
-   "file": "assets/voice/ko-fc6756b6.mp3",
+   "file": "assets/voice/woman/ko-fc6756b6.mp3",
    "lang": "ko",
    "text": "셋 더하기 셋은?",
    "group": "숫자 더하기",
@@ -2382,7 +2382,7 @@
   },
   {
    "id": "ko-9874c84a",
-   "file": "assets/voice/ko-9874c84a.mp3",
+   "file": "assets/voice/woman/ko-9874c84a.mp3",
    "lang": "ko",
    "text": "셋 더하기 셋은 여섯",
    "group": "숫자 더하기",
@@ -2390,7 +2390,7 @@
   },
   {
    "id": "ko-d057b71f",
-   "file": "assets/voice/ko-d057b71f.mp3",
+   "file": "assets/voice/woman/ko-d057b71f.mp3",
    "lang": "ko",
    "text": "넷 더하기 둘은?",
    "group": "숫자 더하기",
@@ -2398,7 +2398,7 @@
   },
   {
    "id": "ko-7e40cdeb",
-   "file": "assets/voice/ko-7e40cdeb.mp3",
+   "file": "assets/voice/woman/ko-7e40cdeb.mp3",
    "lang": "ko",
    "text": "넷 더하기 둘은 여섯",
    "group": "숫자 더하기",
@@ -2406,7 +2406,7 @@
   },
   {
    "id": "ko-eab7520d",
-   "file": "assets/voice/ko-eab7520d.mp3",
+   "file": "assets/voice/woman/ko-eab7520d.mp3",
    "lang": "ko",
    "text": "다섯 더하기 하나는?",
    "group": "숫자 더하기",
@@ -2414,7 +2414,7 @@
   },
   {
    "id": "ko-a89252f1",
-   "file": "assets/voice/ko-a89252f1.mp3",
+   "file": "assets/voice/woman/ko-a89252f1.mp3",
    "lang": "ko",
    "text": "다섯 더하기 하나는 여섯",
    "group": "숫자 더하기",
@@ -2422,7 +2422,7 @@
   },
   {
    "id": "ko-7f1acf6b",
-   "file": "assets/voice/ko-7f1acf6b.mp3",
+   "file": "assets/voice/woman/ko-7f1acf6b.mp3",
    "lang": "ko",
    "text": "하나 더하기 여섯은?",
    "group": "숫자 더하기",
@@ -2430,7 +2430,7 @@
   },
   {
    "id": "ko-39720e11",
-   "file": "assets/voice/ko-39720e11.mp3",
+   "file": "assets/voice/woman/ko-39720e11.mp3",
    "lang": "ko",
    "text": "하나 더하기 여섯은 일곱",
    "group": "숫자 더하기",
@@ -2438,7 +2438,7 @@
   },
   {
    "id": "ko-744f7139",
-   "file": "assets/voice/ko-744f7139.mp3",
+   "file": "assets/voice/woman/ko-744f7139.mp3",
    "lang": "ko",
    "text": "둘 더하기 다섯은?",
    "group": "숫자 더하기",
@@ -2446,7 +2446,7 @@
   },
   {
    "id": "ko-89119e6b",
-   "file": "assets/voice/ko-89119e6b.mp3",
+   "file": "assets/voice/woman/ko-89119e6b.mp3",
    "lang": "ko",
    "text": "둘 더하기 다섯은 일곱",
    "group": "숫자 더하기",
@@ -2454,7 +2454,7 @@
   },
   {
    "id": "ko-a1b1763a",
-   "file": "assets/voice/ko-a1b1763a.mp3",
+   "file": "assets/voice/woman/ko-a1b1763a.mp3",
    "lang": "ko",
    "text": "셋 더하기 넷은?",
    "group": "숫자 더하기",
@@ -2462,7 +2462,7 @@
   },
   {
    "id": "ko-33b9fc24",
-   "file": "assets/voice/ko-33b9fc24.mp3",
+   "file": "assets/voice/woman/ko-33b9fc24.mp3",
    "lang": "ko",
    "text": "셋 더하기 넷은 일곱",
    "group": "숫자 더하기",
@@ -2470,7 +2470,7 @@
   },
   {
    "id": "ko-c527603a",
-   "file": "assets/voice/ko-c527603a.mp3",
+   "file": "assets/voice/woman/ko-c527603a.mp3",
    "lang": "ko",
    "text": "넷 더하기 셋은?",
    "group": "숫자 더하기",
@@ -2478,7 +2478,7 @@
   },
   {
    "id": "ko-f9141224",
-   "file": "assets/voice/ko-f9141224.mp3",
+   "file": "assets/voice/woman/ko-f9141224.mp3",
    "lang": "ko",
    "text": "넷 더하기 셋은 일곱",
    "group": "숫자 더하기",
@@ -2486,7 +2486,7 @@
   },
   {
    "id": "ko-21d016e9",
-   "file": "assets/voice/ko-21d016e9.mp3",
+   "file": "assets/voice/woman/ko-21d016e9.mp3",
    "lang": "ko",
    "text": "다섯 더하기 둘은?",
    "group": "숫자 더하기",
@@ -2494,7 +2494,7 @@
   },
   {
    "id": "ko-1c63d03b",
-   "file": "assets/voice/ko-1c63d03b.mp3",
+   "file": "assets/voice/woman/ko-1c63d03b.mp3",
    "lang": "ko",
    "text": "다섯 더하기 둘은 일곱",
    "group": "숫자 더하기",
@@ -2502,7 +2502,7 @@
   },
   {
    "id": "ko-9dd11125",
-   "file": "assets/voice/ko-9dd11125.mp3",
+   "file": "assets/voice/woman/ko-9dd11125.mp3",
    "lang": "ko",
    "text": "여섯 더하기 하나는?",
    "group": "숫자 더하기",
@@ -2510,7 +2510,7 @@
   },
   {
    "id": "ko-a1835477",
-   "file": "assets/voice/ko-a1835477.mp3",
+   "file": "assets/voice/woman/ko-a1835477.mp3",
    "lang": "ko",
    "text": "여섯 더하기 하나는 일곱",
    "group": "숫자 더하기",
@@ -2518,7 +2518,7 @@
   },
   {
    "id": "ko-b1504255",
-   "file": "assets/voice/ko-b1504255.mp3",
+   "file": "assets/voice/woman/ko-b1504255.mp3",
    "lang": "ko",
    "text": "하나 더하기 일곱은?",
    "group": "숫자 더하기",
@@ -2526,7 +2526,7 @@
   },
   {
    "id": "ko-a26c11d9",
-   "file": "assets/voice/ko-a26c11d9.mp3",
+   "file": "assets/voice/woman/ko-a26c11d9.mp3",
    "lang": "ko",
    "text": "하나 더하기 일곱은 여덟",
    "group": "숫자 더하기",
@@ -2534,7 +2534,7 @@
   },
   {
    "id": "ko-fa4420a1",
-   "file": "assets/voice/ko-fa4420a1.mp3",
+   "file": "assets/voice/woman/ko-fa4420a1.mp3",
    "lang": "ko",
    "text": "둘 더하기 여섯은?",
    "group": "숫자 더하기",
@@ -2542,7 +2542,7 @@
   },
   {
    "id": "ko-1180f40d",
-   "file": "assets/voice/ko-1180f40d.mp3",
+   "file": "assets/voice/woman/ko-1180f40d.mp3",
    "lang": "ko",
    "text": "둘 더하기 여섯은 여덟",
    "group": "숫자 더하기",
@@ -2550,7 +2550,7 @@
   },
   {
    "id": "ko-06c8db52",
-   "file": "assets/voice/ko-06c8db52.mp3",
+   "file": "assets/voice/woman/ko-06c8db52.mp3",
    "lang": "ko",
    "text": "셋 더하기 다섯은?",
    "group": "숫자 더하기",
@@ -2558,7 +2558,7 @@
   },
   {
    "id": "ko-184d711e",
-   "file": "assets/voice/ko-184d711e.mp3",
+   "file": "assets/voice/woman/ko-184d711e.mp3",
    "lang": "ko",
    "text": "셋 더하기 다섯은 여덟",
    "group": "숫자 더하기",
@@ -2566,7 +2566,7 @@
   },
   {
    "id": "ko-26c050b6",
-   "file": "assets/voice/ko-26c050b6.mp3",
+   "file": "assets/voice/woman/ko-26c050b6.mp3",
    "lang": "ko",
    "text": "넷 더하기 넷은?",
    "group": "숫자 더하기",
@@ -2574,7 +2574,7 @@
   },
   {
    "id": "ko-559bcb1a",
-   "file": "assets/voice/ko-559bcb1a.mp3",
+   "file": "assets/voice/woman/ko-559bcb1a.mp3",
    "lang": "ko",
    "text": "넷 더하기 넷은 여덟",
    "group": "숫자 더하기",
@@ -2582,7 +2582,7 @@
   },
   {
    "id": "ko-488727d8",
-   "file": "assets/voice/ko-488727d8.mp3",
+   "file": "assets/voice/woman/ko-488727d8.mp3",
    "lang": "ko",
    "text": "다섯 더하기 셋은?",
    "group": "숫자 더하기",
@@ -2590,7 +2590,7 @@
   },
   {
    "id": "ko-08e086cc",
-   "file": "assets/voice/ko-08e086cc.mp3",
+   "file": "assets/voice/woman/ko-08e086cc.mp3",
    "lang": "ko",
    "text": "다섯 더하기 셋은 여덟",
    "group": "숫자 더하기",
@@ -2598,7 +2598,7 @@
   },
   {
    "id": "ko-28512261",
-   "file": "assets/voice/ko-28512261.mp3",
+   "file": "assets/voice/woman/ko-28512261.mp3",
    "lang": "ko",
    "text": "여섯 더하기 둘은?",
    "group": "숫자 더하기",
@@ -2606,7 +2606,7 @@
   },
   {
    "id": "ko-2df224cd",
-   "file": "assets/voice/ko-2df224cd.mp3",
+   "file": "assets/voice/woman/ko-2df224cd.mp3",
    "lang": "ko",
    "text": "여섯 더하기 둘은 여덟",
    "group": "숫자 더하기",
@@ -2614,7 +2614,7 @@
   },
   {
    "id": "ko-63cd8cb7",
-   "file": "assets/voice/ko-63cd8cb7.mp3",
+   "file": "assets/voice/woman/ko-63cd8cb7.mp3",
    "lang": "ko",
    "text": "일곱 더하기 하나는?",
    "group": "숫자 더하기",
@@ -2622,7 +2622,7 @@
   },
   {
    "id": "ko-d80f4f83",
-   "file": "assets/voice/ko-d80f4f83.mp3",
+   "file": "assets/voice/woman/ko-d80f4f83.mp3",
    "lang": "ko",
    "text": "일곱 더하기 하나는 여덟",
    "group": "숫자 더하기",
@@ -2630,7 +2630,7 @@
   },
   {
    "id": "ko-b2af151b",
-   "file": "assets/voice/ko-b2af151b.mp3",
+   "file": "assets/voice/woman/ko-b2af151b.mp3",
    "lang": "ko",
    "text": "하나 더하기 여덟은?",
    "group": "숫자 더하기",
@@ -2638,7 +2638,7 @@
   },
   {
    "id": "ko-34df15d1",
-   "file": "assets/voice/ko-34df15d1.mp3",
+   "file": "assets/voice/woman/ko-34df15d1.mp3",
    "lang": "ko",
    "text": "하나 더하기 여덟은 아홉",
    "group": "숫자 더하기",
@@ -2646,7 +2646,7 @@
   },
   {
    "id": "ko-655e107f",
-   "file": "assets/voice/ko-655e107f.mp3",
+   "file": "assets/voice/woman/ko-655e107f.mp3",
    "lang": "ko",
    "text": "둘 더하기 일곱은?",
    "group": "숫자 더하기",
@@ -2654,7 +2654,7 @@
   },
   {
    "id": "ko-10833d15",
-   "file": "assets/voice/ko-10833d15.mp3",
+   "file": "assets/voice/woman/ko-10833d15.mp3",
    "lang": "ko",
    "text": "둘 더하기 일곱은 아홉",
    "group": "숫자 더하기",
@@ -2662,7 +2662,7 @@
   },
   {
    "id": "ko-c294a3aa",
-   "file": "assets/voice/ko-c294a3aa.mp3",
+   "file": "assets/voice/woman/ko-c294a3aa.mp3",
    "lang": "ko",
    "text": "셋 더하기 여섯은?",
    "group": "숫자 더하기",
@@ -2670,7 +2670,7 @@
   },
   {
    "id": "ko-2fe86b44",
-   "file": "assets/voice/ko-2fe86b44.mp3",
+   "file": "assets/voice/woman/ko-2fe86b44.mp3",
    "lang": "ko",
    "text": "셋 더하기 여섯은 아홉",
    "group": "숫자 더하기",
@@ -2678,7 +2678,7 @@
   },
   {
    "id": "ko-d620c69e",
-   "file": "assets/voice/ko-d620c69e.mp3",
+   "file": "assets/voice/woman/ko-d620c69e.mp3",
    "lang": "ko",
    "text": "넷 더하기 다섯은?",
    "group": "숫자 더하기",
@@ -2686,7 +2686,7 @@
   },
   {
    "id": "ko-6de4abe8",
-   "file": "assets/voice/ko-6de4abe8.mp3",
+   "file": "assets/voice/woman/ko-6de4abe8.mp3",
    "lang": "ko",
    "text": "넷 더하기 다섯은 아홉",
    "group": "숫자 더하기",
@@ -2694,7 +2694,7 @@
   },
   {
    "id": "ko-387fd9ec",
-   "file": "assets/voice/ko-387fd9ec.mp3",
+   "file": "assets/voice/woman/ko-387fd9ec.mp3",
    "lang": "ko",
    "text": "다섯 더하기 넷은?",
    "group": "숫자 더하기",
@@ -2702,7 +2702,7 @@
   },
   {
    "id": "ko-69892982",
-   "file": "assets/voice/ko-69892982.mp3",
+   "file": "assets/voice/woman/ko-69892982.mp3",
    "lang": "ko",
    "text": "다섯 더하기 넷은 아홉",
    "group": "숫자 더하기",
@@ -2710,7 +2710,7 @@
   },
   {
    "id": "ko-85c47350",
-   "file": "assets/voice/ko-85c47350.mp3",
+   "file": "assets/voice/woman/ko-85c47350.mp3",
    "lang": "ko",
    "text": "여섯 더하기 셋은?",
    "group": "숫자 더하기",
@@ -2718,7 +2718,7 @@
   },
   {
    "id": "ko-48cc8736",
-   "file": "assets/voice/ko-48cc8736.mp3",
+   "file": "assets/voice/woman/ko-48cc8736.mp3",
    "lang": "ko",
    "text": "여섯 더하기 셋은 아홉",
    "group": "숫자 더하기",
@@ -2726,7 +2726,7 @@
   },
   {
    "id": "ko-98d386bf",
-   "file": "assets/voice/ko-98d386bf.mp3",
+   "file": "assets/voice/woman/ko-98d386bf.mp3",
    "lang": "ko",
    "text": "일곱 더하기 둘은?",
    "group": "숫자 더하기",
@@ -2734,7 +2734,7 @@
   },
   {
    "id": "ko-83c92655",
-   "file": "assets/voice/ko-83c92655.mp3",
+   "file": "assets/voice/woman/ko-83c92655.mp3",
    "lang": "ko",
    "text": "일곱 더하기 둘은 아홉",
    "group": "숫자 더하기",
@@ -2742,7 +2742,7 @@
   },
   {
    "id": "ko-33186d75",
-   "file": "assets/voice/ko-33186d75.mp3",
+   "file": "assets/voice/woman/ko-33186d75.mp3",
    "lang": "ko",
    "text": "여덟 더하기 하나는?",
    "group": "숫자 더하기",
@@ -2750,7 +2750,7 @@
   },
   {
    "id": "ko-14e764e7",
-   "file": "assets/voice/ko-14e764e7.mp3",
+   "file": "assets/voice/woman/ko-14e764e7.mp3",
    "lang": "ko",
    "text": "여덟 더하기 하나는 아홉",
    "group": "숫자 더하기",
@@ -2758,7 +2758,7 @@
   },
   {
    "id": "ko-b76142b5",
-   "file": "assets/voice/ko-b76142b5.mp3",
+   "file": "assets/voice/woman/ko-b76142b5.mp3",
    "lang": "ko",
    "text": "하나 더하기 아홉은?",
    "group": "숫자 더하기",
@@ -2766,7 +2766,7 @@
   },
   {
    "id": "ko-fe2b1d84",
-   "file": "assets/voice/ko-fe2b1d84.mp3",
+   "file": "assets/voice/woman/ko-fe2b1d84.mp3",
    "lang": "ko",
    "text": "하나 더하기 아홉은 열",
    "group": "숫자 더하기",
@@ -2774,7 +2774,7 @@
   },
   {
    "id": "ko-c298c411",
-   "file": "assets/voice/ko-c298c411.mp3",
+   "file": "assets/voice/woman/ko-c298c411.mp3",
    "lang": "ko",
    "text": "둘 더하기 여덟은?",
    "group": "숫자 더하기",
@@ -2782,7 +2782,7 @@
   },
   {
    "id": "ko-486d6fd8",
-   "file": "assets/voice/ko-486d6fd8.mp3",
+   "file": "assets/voice/woman/ko-486d6fd8.mp3",
    "lang": "ko",
    "text": "둘 더하기 여덟은 열",
    "group": "숫자 더하기",
@@ -2790,7 +2790,7 @@
   },
   {
    "id": "ko-b5a78460",
-   "file": "assets/voice/ko-b5a78460.mp3",
+   "file": "assets/voice/woman/ko-b5a78460.mp3",
    "lang": "ko",
    "text": "셋 더하기 일곱은?",
    "group": "숫자 더하기",
@@ -2798,7 +2798,7 @@
   },
   {
    "id": "ko-9c96a59b",
-   "file": "assets/voice/ko-9c96a59b.mp3",
+   "file": "assets/voice/woman/ko-9c96a59b.mp3",
    "lang": "ko",
    "text": "셋 더하기 일곱은 열",
    "group": "숫자 더하기",
@@ -2806,7 +2806,7 @@
   },
   {
    "id": "ko-a98976c6",
-   "file": "assets/voice/ko-a98976c6.mp3",
+   "file": "assets/voice/woman/ko-a98976c6.mp3",
    "lang": "ko",
    "text": "넷 더하기 여섯은?",
    "group": "숫자 더하기",
@@ -2814,7 +2814,7 @@
   },
   {
    "id": "ko-174985c9",
-   "file": "assets/voice/ko-174985c9.mp3",
+   "file": "assets/voice/woman/ko-174985c9.mp3",
    "lang": "ko",
    "text": "넷 더하기 여섯은 열",
    "group": "숫자 더하기",
@@ -2822,7 +2822,7 @@
   },
   {
    "id": "ko-de4cd978",
-   "file": "assets/voice/ko-de4cd978.mp3",
+   "file": "assets/voice/woman/ko-de4cd978.mp3",
    "lang": "ko",
    "text": "다섯 더하기 다섯은?",
    "group": "숫자 더하기",
@@ -2830,7 +2830,7 @@
   },
   {
    "id": "ko-6ff73e33",
-   "file": "assets/voice/ko-6ff73e33.mp3",
+   "file": "assets/voice/woman/ko-6ff73e33.mp3",
    "lang": "ko",
    "text": "다섯 더하기 다섯은 열",
    "group": "숫자 더하기",
@@ -2838,7 +2838,7 @@
   },
   {
    "id": "ko-629d8af4",
-   "file": "assets/voice/ko-629d8af4.mp3",
+   "file": "assets/voice/woman/ko-629d8af4.mp3",
    "lang": "ko",
    "text": "여섯 더하기 넷은?",
    "group": "숫자 더하기",
@@ -2846,7 +2846,7 @@
   },
   {
    "id": "ko-502cfd97",
-   "file": "assets/voice/ko-502cfd97.mp3",
+   "file": "assets/voice/woman/ko-502cfd97.mp3",
    "lang": "ko",
    "text": "여섯 더하기 넷은 열",
    "group": "숫자 더하기",
@@ -2854,7 +2854,7 @@
   },
   {
    "id": "ko-bd95da5a",
-   "file": "assets/voice/ko-bd95da5a.mp3",
+   "file": "assets/voice/woman/ko-bd95da5a.mp3",
    "lang": "ko",
    "text": "일곱 더하기 셋은?",
    "group": "숫자 더하기",
@@ -2862,7 +2862,7 @@
   },
   {
    "id": "ko-1234bac5",
-   "file": "assets/voice/ko-1234bac5.mp3",
+   "file": "assets/voice/woman/ko-1234bac5.mp3",
    "lang": "ko",
    "text": "일곱 더하기 셋은 열",
    "group": "숫자 더하기",
@@ -2870,7 +2870,7 @@
   },
   {
    "id": "ko-0efd5f11",
-   "file": "assets/voice/ko-0efd5f11.mp3",
+   "file": "assets/voice/woman/ko-0efd5f11.mp3",
    "lang": "ko",
    "text": "여덟 더하기 둘은?",
    "group": "숫자 더하기",
@@ -2878,7 +2878,7 @@
   },
   {
    "id": "ko-8c50b2d8",
-   "file": "assets/voice/ko-8c50b2d8.mp3",
+   "file": "assets/voice/woman/ko-8c50b2d8.mp3",
    "lang": "ko",
    "text": "여덟 더하기 둘은 열",
    "group": "숫자 더하기",
@@ -2886,7 +2886,7 @@
   },
   {
    "id": "ko-9693a657",
-   "file": "assets/voice/ko-9693a657.mp3",
+   "file": "assets/voice/woman/ko-9693a657.mp3",
    "lang": "ko",
    "text": "아홉 더하기 하나는?",
    "group": "숫자 더하기",
@@ -2894,7 +2894,7 @@
   },
   {
    "id": "ko-ab12a266",
-   "file": "assets/voice/ko-ab12a266.mp3",
+   "file": "assets/voice/woman/ko-ab12a266.mp3",
    "lang": "ko",
    "text": "아홉 더하기 하나는 열",
    "group": "숫자 더하기",
@@ -3894,7 +3894,7 @@
   },
   {
    "id": "ko-19f23590",
-   "file": "assets/voice/ko-19f23590.mp3",
+   "file": "assets/voice/woman/ko-19f23590.mp3",
    "lang": "ko",
    "text": "참 잘했어요!",
    "group": "칭찬",
@@ -3902,7 +3902,7 @@
   },
   {
    "id": "ko-ee949870",
-   "file": "assets/voice/ko-ee949870.mp3",
+   "file": "assets/voice/woman/ko-ee949870.mp3",
    "lang": "ko",
    "text": "최고예요!",
    "group": "칭찬",
@@ -3910,7 +3910,7 @@
   },
   {
    "id": "ko-7331fd21",
-   "file": "assets/voice/ko-7331fd21.mp3",
+   "file": "assets/voice/woman/ko-7331fd21.mp3",
    "lang": "ko",
    "text": "멋져요!",
    "group": "칭찬",
@@ -3918,7 +3918,7 @@
   },
   {
    "id": "ko-4ddf6021",
-   "file": "assets/voice/ko-4ddf6021.mp3",
+   "file": "assets/voice/woman/ko-4ddf6021.mp3",
    "lang": "ko",
    "text": "딩동댕!",
    "group": "칭찬",
@@ -3926,7 +3926,7 @@
   },
   {
    "id": "ko-6229810a",
-   "file": "assets/voice/ko-6229810a.mp3",
+   "file": "assets/voice/woman/ko-6229810a.mp3",
    "lang": "ko",
    "text": "와, 대단해요!",
    "group": "칭찬",
@@ -3934,17 +3934,17 @@
   },
   {
    "id": "ko-8b459212",
-   "file": "assets/voice/ko-8b459212.mp3",
+   "file": "assets/voice/woman/ko-8b459212.mp3",
    "lang": "ko",
    "text": "맞았어요!",
    "group": "칭찬",
    "style": "teacher"
   },
   {
-   "id": "ko-8e6074fd",
-   "file": "assets/voice/ko-8e6074fd.mp3",
+   "id": "ko-6a44918c",
+   "file": "assets/voice/woman/ko-6a44918c.mp3",
    "lang": "ko",
-   "text": "10문제 모두 맞혔어요! 정말 잘했어요!",
+   "text": "열 문제 모두 맞혔어요! 정말 잘했어요!",
    "group": "끝",
    "style": "cheer"
   },

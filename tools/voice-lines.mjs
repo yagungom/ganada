@@ -4,14 +4,14 @@
 //  목소리 만들기는 아빠표 게임 포털 저장소(yagungom/appagames)의 docs/VOICE.md 를 보세요
 import { writeFileSync } from 'node:fs';
 import { voiceId } from '../js/voice.js';
-import { voiceLines } from '../js/words.js';
+import { voiceLines, finishSpeech } from '../js/words.js';
 import { RULES } from '../js/config.js';
 
 const GAME = { repo: 'ganada', title: '가나다 글자 잡기' };
 // style: 목소리 분위기 (스크립트가 TTS 지시문으로 바꿔 씀) — teacher = 밝고 또박또박한 선생님
 const lines = [
   ...voiceLines().map((l) => ({ ...l, style: 'teacher' })),
-  { group: '끝', lang: 'ko', text: `${RULES.QUESTIONS}문제 모두 맞혔어요! 정말 잘했어요!`, style: 'cheer' },
+  { group: '끝', lang: 'ko', text: finishSpeech(RULES.QUESTIONS), style: 'cheer' },
   { group: '설정 들어 보기', lang: 'ko', text: '사과를 찾아요', style: 'teacher' },
   { group: '설정 들어 보기', lang: 'en', text: 'Apple!', style: 'teacher' },
 ];
@@ -19,7 +19,7 @@ const lines = [
 const seen = new Map();
 for (const l of lines) {
   const id = voiceId(l.lang, l.text);
-  if (!seen.has(id)) seen.set(id, { id, file: `assets/voice/${id}.mp3`, lang: l.lang.slice(0, 2), text: l.text.replace(/\s+/g, ' ').trim(), group: l.group, style: l.style });
+  if (!seen.has(id)) seen.set(id, { id, file: `assets/voice/${l.lang.startsWith('ko') ? 'woman/' : ''}${id}.mp3`, lang: l.lang.slice(0, 2), text: l.text.replace(/\s+/g, ' ').trim(), group: l.group, style: l.style });
 }
 const list = [...seen.values()];
 const chars = list.reduce((n, l) => n + l.text.length, 0);
