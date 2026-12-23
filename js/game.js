@@ -13,7 +13,7 @@ const rnd = (a, b) => a + Math.random() * (b - a);
 const lerp = (a, b, t) => a + (b - a) * t;
 const easeOut = (t) => 1 - Math.pow(1 - clamp(t, 0, 1), 3);
 const INK = '#2b2140';
-const FONT = 'system-ui, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif';
+const FONT = 'Pretendard, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif';
 const EMOJI = '"Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif';
 const font = (px, w = 900) => `${w} ${Math.round(px)}px ${FONT}`;
 const efont = (px) => `${Math.round(px)}px ${EMOJI}`;
@@ -98,13 +98,25 @@ export class Engine {
   resume() { this.paused = false; this._last = performance.now(); }
   stop() { this.state = 'idle'; this.paused = false; this.hold = false; this.bubbles = []; this.balloons = []; this.speaker?.stop(); }
 
-  // 시작 화면 뒤: 글자 방울만 둥둥 (소리 없음)
+  // 첫 화면·팝업 뒤: 글자 방울이 제목 둘레에서 둥둥, 가끔 하나씩 통 (소리 없음)
   startDemo() {
     this.stop();
-    this.state = 'demo'; this.q = null; this.zone = null;
-    this.bubbles = DEMO_CHARS.slice().sort(() => Math.random() - 0.5).slice(0, 9).map((ch, i) => this._bubble(ch, false, -1, i));
-    this._placeAll();
-    for (const b of this.bubbles) b.born = this.t - 1;
+    this.state = 'demo'; this.q = null; this.zone = null; this.demoT = 0;
+    this.bubbles = DEMO_CHARS.slice().sort(() => Math.random() - 0.5).slice(0, 8).map((ch, i) => this._bubble(ch, false, -1, i));
+    for (const b of this.bubbles) b.born = this.t + Math.random() * 0.5;
+    this._demo(0);
+  }
+  _demo(dt) {
+    const W = this.W, H = this.H, wide = W > H, r = wide ? Math.min(W * 0.062, H * 0.11) : Math.min(W * 0.13, H * 0.062);
+    const spots = wide
+      ? [[0.075, 0.3], [0.2, 0.47], [0.075, 0.64], [0.2, 0.84], [0.925, 0.3], [0.8, 0.47], [0.925, 0.64], [0.8, 0.84]]
+      : [[0.16, 0.14], [0.5, 0.13], [0.84, 0.15], [0.3, 0.255], [0.7, 0.26], [0.17, 0.9], [0.5, 0.93], [0.83, 0.9]];
+    this.demoT += dt;
+    if (this.demoT > 1.4) { this.demoT = 0; const b = this.bubbles[Math.floor(Math.random() * this.bubbles.length)]; b.wob = 0.55; this._spark({ x: b.x, y: b.y }, b.tint[1], 10); }
+    this.bubbles.forEach((b, i) => {
+      b.r = r * (i % 2 ? 1.08 : 0.94) * (1 + Math.sin((b.wob / 0.55) * Math.PI) * 0.18); b.wob = Math.max(0, b.wob - dt);
+      b.x = W * spots[i][0] + Math.sin(this.t * 0.7 + b.phase) * r * 0.25; b.y = H * spots[i][1] + Math.cos(this.t * 0.9 + b.phase * 2) * r * 0.28;
+    });
   }
 
   // 카메라 대기실: 과목 풍선 세 개 중 하나를 손으로 톡 = 시작
@@ -178,10 +190,7 @@ export class Engine {
     const L = this.L, W = this.W, m = 12;
     const r = this._bubbleR();
     const full = { x0: m + r, x1: W - m - r, y0: L.playTop + r, y1: L.playBottom - r };
-    if (!this.camera || this.state === 'demo') {
-      if (this.state === 'demo') return { x0: r + 10, x1: W - r - 10, y0: r + 10, y1: this.H - r - 10 };
-      return full;
-    }
+    if (!this.camera) return full;
     if (!this.bodies.length) return this.zone || { x0: W * 0.25, x1: W * 0.75, y0: L.playTop + r, y1: Math.max(L.playTop + r + 120, this.H * 0.68) };
     let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
     for (const b of this.bodies) {
@@ -197,7 +206,6 @@ export class Engine {
     return { x0, x1, y0, y1 };
   }
   _bubbleR() {
-    if (this.state === 'demo') return 56;
     if (this.camera && this.bodies.length) {
       const b = this.bodies.reduce((s, q) => s + q.b, 0) / this.bodies.length;
       return clamp(b * 0.5, 42, 82) * this.mode.size;
@@ -240,7 +248,7 @@ export class Engine {
     for (const key of ['x0', 'x1', 'y0', 'y1']) this.zone[key] = lerp(this.zone[key], target[key], k);
     const Z = this.zone, zw = Math.max(1, Z.x1 - Z.x0), zh = Math.max(1, Z.y1 - Z.y0);
     const R = this._bubbleR();
-    const speed = (this.state === 'demo' ? 0.05 : 0.035) * this.mode.speed;
+    const speed = 0.035 * this.mode.speed;
     const live = this.bubbles.filter((b) => b.state === 'idle');
     for (const b of live) {
       b.r = lerp(b.r, R, 1 - Math.exp(-dt * 4));
@@ -262,7 +270,7 @@ export class Engine {
           a.x -= nx * push; a.y -= ny * push; b.x += nx * push; b.y += ny * push;
         }
       }
-      if (this.camera && this.state !== 'demo') {
+      if (this.camera) {
         for (const body of this.bodies) {
           const lim = body.b * 0.85 + a.r * 0.4;
           if (this._inBody(body, a.x, a.y, a.r)) a.x += Math.sign(a.x - body.scx || (a.u - 0.5) || 1) * Math.min(1, dt * 4) * (lim - Math.abs(a.x - body.scx) + 2);
@@ -375,7 +383,8 @@ export class Engine {
     this._updateFx(dt);
     this._updateBalloons(dt, newPose);
     if (this.paused) return;
-    if (this.state === 'demo' || this.state === 'ask' || this.state === 'play' || this.state === 'done') this._updateBubbles(dt);
+    if (this.state === 'demo') this._demo(dt);
+    else if (this.state === 'ask' || this.state === 'play' || this.state === 'done') this._updateBubbles(dt);
     if (!this.active) return;
 
     // 카메라: 아무도 안 보이면 잠깐 멈춤 (시간도 멈춤)
@@ -677,17 +686,17 @@ export class Engine {
 
   _card(x, y, w, h) {
     const c = this.c;
-    c.save(); c.strokeStyle = INK; c.lineWidth = 5;
-    c.beginPath(); c.roundRect(x, y + 6, w, h, 28); c.fillStyle = INK; c.fill();
-    c.beginPath(); c.roundRect(x, y, w, h, 28); c.fillStyle = '#fffaf2'; c.fill(); c.stroke(); c.restore();
+    c.save();
+    c.beginPath(); c.roundRect(x, y + 7, w, h, 28); c.fillStyle = '#bcd0ea'; c.fill();
+    c.beginPath(); c.roundRect(x, y, w, h, 28); c.fillStyle = '#fff'; c.fill(); c.restore();
   }
   _pill(x, y, text, bg, fg, size = 24) {
     const c = this.c;
-    c.save(); c.font = font(size);
-    const w = c.measureText(text).width + size * 1.1, h = size * 1.7;
-    c.fillStyle = INK; c.beginPath(); c.roundRect(x - w / 2, y - h / 2 + 4, w, h, h / 2); c.fill();
-    c.fillStyle = bg; c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.roundRect(x - w / 2, y - h / 2, w, h, h / 2); c.fill(); c.stroke();
-    c.fillStyle = fg; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(text, x, y + size * 0.04);
+    c.save(); c.font = font(size); c.textAlign = 'center'; c.textBaseline = 'middle';
+    const w = c.measureText(text).width + size * 1.1, h = size * 1.6;
+    c.fillStyle = 'rgba(24,52,110,0.28)'; c.beginPath(); c.roundRect(x - w / 2, y - h / 2 + 4, w, h, h / 2); c.fill();
+    c.fillStyle = bg; c.beginPath(); c.roundRect(x - w / 2, y - h / 2, w, h, h / 2); c.fill();
+    c.fillStyle = fg; c.fillText(text, x, y + 1);
     c.restore();
   }
   _pillLeft(x, y, text, bg, fg, size) {
@@ -703,14 +712,14 @@ export class Engine {
     const size = L.portrait ? 26 : 22;
     if (L.portrait) {
       const y = L.panel.y + L.panel.h + 34;
-      this._pillLeft(20, y, `${sub.short} ${this.qi + 1}/${this.questions.length}`, '#fffaf2', INK, size);
+      this._pillLeft(20, y, `${sub.short} ${this.qi + 1}/${this.questions.length}`, '#fff', INK, size);
       return;
     }
     // 가로: 카드 왼쪽에 자리가 있을 때만
-    if (L.panel.x < 190) { this._pillLeft(14, L.playTop + 16, `${this.qi + 1}/${this.questions.length}`, '#fffaf2', INK, size); return; }
-    this._pillLeft(16, 34, `${sub.short} ${this.qi + 1}/${this.questions.length}`, '#fffaf2', INK, size);
+    if (L.panel.x < 190) { this._pillLeft(14, L.playTop + 16, `${this.qi + 1}/${this.questions.length}`, '#fff', INK, size); return; }
+    this._pillLeft(16, 34, `${sub.short} ${this.qi + 1}/${this.questions.length}`, '#fff', INK, size);
     const t = this.times.reduce((a, b) => a + b, 0) + (this.state === 'play' ? this.qT : 0);
-    this._pillLeft(16, 84, `⏱ ${t.toFixed(1)}초`, '#ffffff', '#5a4d72', size * 0.9);
+    this._pillLeft(16, 84, `${t.toFixed(1)}초`, '#ffffff', '#5a4d72', size * 0.9);
     // 진행 점 10개
     const c = this.c;
     for (let i = 0; i < this.questions.length; i++) {
@@ -764,27 +773,27 @@ export class Engine {
       c.font = font(170); c.textAlign = 'center'; c.textBaseline = 'middle';
       c.lineWidth = 16; c.strokeStyle = INK; c.strokeText(String(n), 0, 0); c.fillStyle = '#ffd93d'; c.fillText(String(n), 0, 0);
       c.restore();
-      this._pill(W / 2, H * 0.47 + 140, `${SUBJECTS[this.subject].short} ${SUBJECTS[this.subject].label} · ${this.mode.emoji} ${this.mode.label}`, '#fffaf2', INK, 28);
+      this._pill(W / 2, H * 0.47 + 140, `${SUBJECTS[this.subject].short} ${SUBJECTS[this.subject].label} · ${this.mode.label}`, '#fff', INK, 28);
     }
     if (this.state === 'lobby') {
       if (this.camera) {
         const n = this.bodies.length;
-        this._pill(W / 2, 70, '하고 싶은 풍선을 손으로 톡!', '#fffaf2', INK, 34);
-        this._pill(W / 2, H - 52, n ? `${n}명 보여요 · 같이 해도 돼요` : '2~3걸음 뒤에 서 주세요', '#fffaf2', INK, 26);
+        this._pill(W / 2, 70, '하고 싶은 풍선을 손으로 톡!', '#fff', INK, 34);
+        this._pill(W / 2, H - 52, n ? `${n}명 보여요 · 같이 해도 돼요` : '2~3걸음 뒤에 서 주세요', '#fff', INK, 26);
       }
     }
-    if (this.state === 'over') {
-      const L = this.L, y = L.portrait ? H * 0.28 : this.camera ? 80 : H * 0.3;
-      this._pill(W / 2, y, `🎉 ${RULES.QUESTIONS}문제 모두 맞혔어요!`, '#ffd93d', INK, L.portrait ? 40 : 44);
-      if (this.camera) this._pill(W / 2, H * 0.42 + 120, '풍선을 톡 치면 한 판 더!', '#fffaf2', INK, 24);
+    if (this.state === 'over' && this.camera) { // 폰은 결과 팝업이 가운데에 뜸
+      const L = this.L, y = L.portrait ? H * 0.28 : 80;
+      this._pill(W / 2, y, `${RULES.QUESTIONS}문제 모두 맞혔어요!`, '#ffd93d', INK, L.portrait ? 40 : 44);
+      this._pill(W / 2, H * 0.42 + 120, '풍선을 톡 치면 한 판 더!', '#fff', INK, 24);
     }
     if (this.hold) {
       c.save(); c.fillStyle = 'rgba(20,12,50,0.55)'; c.fillRect(0, 0, W, H);
-      this._pill(W / 2, H / 2, '🙋 화면 안에 서 주세요', '#fffaf2', INK, 40); c.restore();
+      this._pill(W / 2, H / 2, '화면 안에 서 주세요', '#fff', INK, 40); c.restore();
     }
     if (this.camera && this.input?.close?.on && ['lobby', 'play', 'ask', 'countdown'].includes(this.state)) {
       const cl = this.input.close, v = this.view;
-      this._pill(clamp(v.ox + cl.x / this.W * v.w, 200, W - 200), clamp(v.oy + cl.y / this.H * v.h, 260, H - 160), '🙅 한 걸음 뒤로!', '#ffd93d', INK, 30);
+      this._pill(clamp(v.ox + cl.x / this.W * v.w, 200, W - 200), clamp(v.oy + cl.y / this.H * v.h, 260, H - 160), '한 걸음 뒤로!', '#ffd93d', INK, 30);
     }
     if (this.paused) { c.save(); c.fillStyle = 'rgba(20,12,50,0.3)'; c.fillRect(0, 0, W, H); c.restore(); }
   }
