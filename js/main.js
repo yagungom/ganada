@@ -276,7 +276,7 @@ $('#btn-resume').addEventListener('click', () => { engine.resume(); show('play')
 $('#btn-quit').addEventListener('click', () => goTitle());
 
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) { if (engine.active) { engine.pause(); show('pause'); } }
+  if (document.hidden) { if (engine.active && !engine.lesson) { engine.pause(); show('pause'); } }
   else if (engine.input) requestWake();
 });
 

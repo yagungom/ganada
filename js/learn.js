@@ -21,7 +21,7 @@ export function startLearn(G, opts) {
   const coach = G.coach = new Coach({
     ...opts, key: KEY, input: touch ? 'touch' : 'camera', low: true, here: () => touch || G.bodies.length > 0,
     steps: [
-      { ...common, id: 'catch', say: touch ? '글자 방울을 톡 눌러요!' : '글자 방울을 손으로 잡아요!', enter: start(0, true), finger: touch ? () => { const b = next(); return b ? { x: b.x / G.W, y: b.y / G.H } : null; } : null, help: () => G._complete() },
+      { ...common, id: touch ? 'catch-touch' : 'catch', say: touch ? '글자 방울을 톡 눌러요!' : '글자 방울을 손으로 잡아요!', enter: start(0, true), finger: touch ? () => { const b = next(); return b ? { x: b.x / G.W, y: b.y / G.H } : null; } : null, help: () => G._complete() },
       { ...common, id: 'find', say: '잘 듣고 맞는 글자를 찾아요!', enter: start(1, false), kid: touch ? null : reach, help: () => G._complete(), tick(dt, t) { if (t > ask) { ask += ASK_AGAIN; real?.say(G.q.ask); } if (t > 12 && !G.hintOn) G.hintOn = true; } },
     ],
   });
