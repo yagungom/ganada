@@ -7,6 +7,7 @@ import { SCREEN, RULES, MODES, SUBJECTS, PERSON_VIEW, MAX_PLAYERS } from './conf
 import { makeRound, randomPraise, finishSpeech } from './words.js';
 import { bodiesFrom, segDist2 } from './players.js';
 import { ART, loadArt, drawPic } from './art.js';
+import { Juice } from './juice.js';
 
 const clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
 const rnd = (a, b) => a + Math.random() * (b - a);
@@ -43,6 +44,7 @@ export class Engine {
     this.zone = null;
     this.debug = false; this.t = 0; this.shake = 0;
     this.bgCache = null;
+    this.juice = new Juice({ ink: INK, font }); // 잡기·성공 순간 손맛 (js/juice.js)
     loadArt(() => { this.bgCache = null; });
     this._bindTouch();
     this._last = performance.now();
@@ -284,7 +286,9 @@ export class Engine {
       b.wob = Math.max(0, b.wob - dt); b.wrongCd = Math.max(0, b.wrongCd - dt);
       if (b.state === 'fly') {
         b.flyT += dt / 0.38;
-        if (b.flyT >= 1) { b.state = 'gone'; this.slotFx[b.idx] = 1; this._spark(this.slotXY(b.idx), b.tint[1], 12); }
+        if (b.flyT >= 1) { b.state = 'gone'; this.slotFx[b.idx] = 1; const s = this.slotXY(b.idx); this.juice.hit(s.x, s.y, { c: b.tint[1], p: 0.35, r: this.L.slot * 0.62, pow: false }); this.sound.pow(0.2);
+          if (this.state === 'done' && b.idx === this.q.slots.length - 1) { this.juice.kick(0.5, Math.PI / 2); this.juice.cheer(); } // 마지막 글자가 꽂히면 와아
+        }
       } else if (b.state === 'burst') b.burstT += dt / 0.35;
     }
     this.bubbles = this.bubbles.filter((b) => b.state !== 'gone' && !(b.state === 'burst' && b.burstT >= 1));
@@ -321,7 +325,8 @@ export class Engine {
     if (this._isNext(b)) {
       b.state = 'fly'; b.flyT = 0; b.fx0 = b.x; b.fy0 = b.y;
       this.sound.correct(this.filled);
-      this._spark(b, b.tint[1], 16); this.shake = Math.max(this.shake, 3);
+      this.sound.pow(0.4); this.juice.hit(b.x, b.y, { c: b.tint[1], p: 0.55 });
+      if (this.touchPlay) this.juice.buzz();
       this.filled++; this.idleT = 0; this.repeatT = 0; this.qMiss = 0; this.hintOn = false;
       if (this.filled >= this.q.slots.length) this._complete();
       else this.speaker?.say(this.q.say(b.ch));
@@ -356,8 +361,6 @@ export class Engine {
     this.state = 'done'; this.doneT = 0;
     this.sound.done();
     for (const b of this.bubbles) if (b.state === 'idle') { b.state = 'burst'; b.burstT = 0; }
-    const L = this.L;
-    this._sparkRing(L.panel.x + L.panel.w / 2, L.panel.y + L.panel.h / 2);
     this.praise = randomPraise();
     this.speaker?.say([...this.q.done, { text: this.praise, lang: 'ko' }]);
     if (!this.lesson) this.emit('progress', this.qi + 1);
@@ -430,18 +433,12 @@ export class Engine {
       this.fx.push({ kind: 'spark', x: p.x, y: p.y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 120, color, age: 0, life: rnd(0.4, 0.8), r: rnd(3, 7) });
     }
   }
-  _sparkRing(x, y) {
-    const cols = ['#ff6b6b', '#ffd93d', '#3ecfb2', '#4d96ff', '#9b5de5'];
-    for (let i = 0; i < 28; i++) {
-      const a = (i / 28) * Math.PI * 2, v = rnd(260, 480);
-      this.fx.push({ kind: 'star', x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v * 0.7, color: cols[i % cols.length], age: 0, life: rnd(0.7, 1.1), r: rnd(8, 14) });
-    }
-  }
   _confetti() {
     const cols = ['#ff6b6b', '#ffd93d', '#3ecfb2', '#4d96ff', '#9b5de5', '#ff9a3c'];
     for (let i = 0; i < 110; i++) this.fx.push({ kind: 'conf', x: rnd(0, this.W), y: rnd(-240, -10), vx: rnd(-60, 60), vy: rnd(120, 300), rot: rnd(0, 6), vr: rnd(-6, 6), color: cols[i % cols.length], age: 0, life: 3.4 });
   }
   _updateFx(dt) {
+    this.juice.update(dt);
     for (const f of this.fx) {
       f.age += dt;
       if (f.kind === 'spark') { f.x += f.vx * dt; f.y += f.vy * dt; f.vy += 700 * dt; }
@@ -469,7 +466,7 @@ export class Engine {
   }
   popBalloon(b) {
     if (b.popped || this.balloons.some((q) => q.popped)) return;
-    b.popped = 0.001; this.sound.pop(); this._spark(b, b.color, 18);
+    b.popped = 0.001; this.sound.pop(); this.sound.pow(0.5); this.juice.hit(b.x, b.y, { c: b.color, p: 0.7 });
     this.emit('balloon', b.action);
   }
 
@@ -507,6 +504,7 @@ export class Engine {
   draw() {
     const c = this.c;
     c.save();
+    this.juice.fit(this.W, this.H); this.juice.push(c);
     if (this.shake > 0) c.translate(rnd(-this.shake, this.shake), rnd(-this.shake, this.shake) * 0.6);
     this._drawBg();
     if (this.camera && this.input?.hasFrame) {
@@ -517,7 +515,7 @@ export class Engine {
     if (this.q && ['ask', 'play', 'done'].includes(this.state)) this._drawPanel();
     this._drawHud();
     this._drawBalloons();
-    this._drawFx();
+    this._drawFx(); this.juice.draw(c);
     this._drawOverlay();
     c.restore();
     if (this.debug) this._drawDebug();
