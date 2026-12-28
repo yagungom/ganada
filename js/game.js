@@ -89,12 +89,12 @@ export class Engine {
       const x = (W - w) / 2, y = 12;
       panel = { x, y, w, h, picX: x + pad, picY: y + pad, slotX: x + pad + picW + gap, slotY: y + pad + (pic - slot) / 2 };
     }
-    return { portrait, pic, picW, slot, panel, playTop: panel.y + panel.h + 18, playBottom: H - (portrait ? 30 : 16) };
+    return { portrait, pic, picW, slot, panel, playTop: panel.y + panel.h + 18, playBottom: H - (portrait ? 30 : 16) - (this.lesson ? 90 : 0) };
   }
   slotXY(i) { const L = this.L; return { x: L.panel.slotX + i * (L.slot + 10) + L.slot / 2, y: L.panel.slotY + L.slot / 2 }; }
 
   // ───────── 흐름 ─────────
-  pause() { if (this.active) { this.paused = true; this.speaker?.stop(); } }
+  pause() { if (this.active && !this.lesson) { this.paused = true; this.speaker?.stop(); } }
   resume() { this.paused = false; this._last = performance.now(); }
   stop() { this.state = 'idle'; this.paused = false; this.hold = false; this.bubbles = []; this.balloons = []; this.speaker?.stop(); }
 
@@ -131,12 +131,14 @@ export class Engine {
   }
 
   // 한 판 시작
-  start(subject = this.subject) {
-    if (this.camera && !this.bodies.length && !(this.input.persons || []).length) { this.emit('need-people'); return false; }
+  //  처음이면 경기 대신 따라 하기부터 (js/learn.js). 다 하면 start(과목, true) 로 진짜 경기 시작
+  start(subject = this.subject, learned = false) {
+    if (!learned && this.camera && !this.bodies.length && !(this.input.persons || []).length) { this.emit('need-people'); return false; }
     this.setSubject(subject);
     this.questions = makeRound(this.subject, this.modeKey);
     this.qi = -1; this.q = null; this.times = []; this.misses = 0;
     this.balloons = []; this.bubbles = []; this.fx = []; this.slotFx = [];
+    if (!learned && this.wantLearn?.()) { this.state = 'learn'; this.paused = false; this.hold = false; this.speaker?.stop(); this.emit('learn'); return true; }
     this.state = 'countdown'; this.cd = RULES.COUNTDOWN_SEC; this._lastCd = -1;
     this.paused = false; this.hold = false; this.absentMs = 0; this.backMs = 0;
     this.speaker?.stop();
@@ -161,7 +163,7 @@ export class Engine {
     this._placeAll();
     this.bubbles.forEach((b, i) => { b.born = this.t + 0.25 + i * 0.07; });
     this.speaker?.say(this.q.ask);
-    this.emit('question', this.qi);
+    if (!this.lesson) this.emit('question', this.qi);
   }
 
   _finish() {
@@ -358,7 +360,7 @@ export class Engine {
     this._sparkRing(L.panel.x + L.panel.w / 2, L.panel.y + L.panel.h / 2);
     this.praise = randomPraise();
     this.speaker?.say([...this.q.done, { text: this.praise, lang: 'ko' }]);
-    this.emit('progress', this.qi + 1);
+    if (!this.lesson) this.emit('progress', this.qi + 1);
   }
 
   // ───────── 매 프레임 ─────────
@@ -385,10 +387,11 @@ export class Engine {
     if (this.paused) return;
     if (this.state === 'demo') this._demo(dt);
     else if (this.state === 'ask' || this.state === 'play' || this.state === 'done') this._updateBubbles(dt);
+    if (this.lesson) { this.coach?.update(dt); if (!this.lesson) return; }
     if (!this.active) return;
 
     // 카메라: 아무도 안 보이면 잠깐 멈춤 (시간도 멈춤)
-    if (this.camera && (this.state === 'play' || this.state === 'ask')) {
+    if (this.camera && !this.lesson && (this.state === 'play' || this.state === 'ask')) {
       const any = this.bodies.length > 0 && performance.now() - (this.seenAt || 0) < 700;
       if (!any) { this.absentMs += dt * 1000; this.backMs = 0; if (this.absentMs > RULES.ABSENT_PAUSE_MS) this.hold = true; }
       else { this.absentMs = 0; if (this.hold) { this.backMs += dt * 1000; if (this.backMs > RULES.RETURN_MS) this.hold = false; } }
@@ -412,6 +415,7 @@ export class Engine {
       if (this.repeatT >= RULES.REPEAT_SEC && this.filled === 0) { this.repeatT = 0; this.speaker?.say(this.q.ask); }
     } else if (this.state === 'done') {
       this.doneT += dt;
+      if (this.lesson) return; // 다음 문제는 따라 하기가 내 줌
       // 칭찬을 끝까지 듣고 다음 문제로 (말이 길면 조금 더 기다림)
       const talking = this.speaker?.speaking && this.doneT < RULES.DONE_SEC + 2.5;
       if (this.doneT >= RULES.DONE_SEC && !talking) this._nextQuestion();
@@ -636,7 +640,7 @@ export class Engine {
     }
     c.restore();
     // 다 맞히면 낱말과 칭찬
-    if (this.state === 'done') {
+    if (this.state === 'done' && !this.lesson) {
       const a = clamp(this.doneT / 0.3, 0, 1);
       c.save(); c.globalAlpha = a;
       const y = P.y + P.h + 44;
@@ -707,7 +711,7 @@ export class Engine {
 
   // 왼쪽 위: 몇 번째 문제 + 걸린 시간
   _drawHud() {
-    if (!['ask', 'play', 'done'].includes(this.state)) return;
+    if (this.lesson || !['ask', 'play', 'done'].includes(this.state)) return;
     const L = this.L, sub = SUBJECTS[this.subject];
     const size = L.portrait ? 26 : 22;
     if (L.portrait) {
